@@ -1,7 +1,7 @@
 {
   "city": "Hyderabad",
-  "updatedAt": "2026-11-28T15:12:28.972Z",
-  "totalCount": 19,
+  "updatedAt": "2026-11-28T15:22:07.181Z",
+  "totalCount": 51,
   "listings": [
     {
       "id": 1003,
@@ -19,6 +19,21 @@
       "phones": [
         "98490 12345"
       ]
+    },
+    {
+      "hash": "5bd83301911f",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTV9mcG5PZWRtZngxd0VqM0c2b2VrRzNadXNPX0FmcjZTSFUyUFR0NExxeU16MmFDcm5ZUnpVenhadURudk1PcVZlTzlXRjZwVmlQWk4xRVJDR2x2QWNtcmp0a0pVdTRqYzIxUHA0bjRZZG9QVWRoVlFJNFZsVVlJN3ROc0EybkRCMjBtaDNfTV9hN2JGdUNGeEJ0ZFpyc2tJN1RObEdiVWFsa1BFcTM2aFRWdWNSR0E3RVBCQ1ZZQ1Y0a2lZcFR3?oc=5",
+      "postedAt": "2026-11-28T09:52:37.000Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "890 sq.ft.",
+      "price": "₹18.50L",
+      "summary": "Apple India Leases 11,890 Sq. Ft. Retail Space in Hyderabad at Rs. 18.50 Lakh Monthly Rent - The Realty Today <a href=\" target=\"_bla...",
+      "phones": [],
+      "id": 1053
     },
     {
       "id": 1002,
@@ -39,6 +54,51 @@
       ]
     },
     {
+      "hash": "0c0352dfc34c",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSjJQZnZ3QUNuYTZXY2ktMk5pTmxzNUR3ektMbXgxMFhVRU9CZlF1dTR2UXM4d0xXMi04UjE5Zi1IWVIxQmoxM010R1FKN2o0X3ZHVC1wYWNGS0NEd2VPZ2tTSGZSR2tIU2lYOW5kU19iWHpCOEVrR0w3Y3o0MW9SYWl6Nnlqd1EtNUFuWjVDMmFUMHE5UmFXVEdsNTFvMVVBekNnRkRkTzVhZlc0d1JadjVZUXNlbG9fbENxZG1SbFc2Y3BkNzJzWU9FaGh1WjR1QVp0RXJpMUdwMFhRWTJUM0hWRkptS2FZU2Z0QjJnb0tjb3dQenRPc9IB_gFBVV95cUxPNnpyQ1NhZF9jN1FNTGZDRzZlVzlDQWdGMl9ram05VERSZWlXMnh1Szc3RWExSUVvcVMtWFlFdGJVR3VOR05SLUFqR0NVY0tfVTN1a3Vld1ZzeDQzQzdpbEhSaHBPU1NwRDF5eXJhYnlvZmRDOURXTVMtYW1HVjlxRnNBOXVLeXVKdm5OYmR1TVpaX1l5TGpPUkRTVkZPbUtZUEVRRWI0eFRfTmQxTFN3LUVHYkd2S29ma2t1TmNJTFpsbmM5YU44Qmp4di1TaGZXOVZRcVdOQjlBRUJZamtpUXVZVGpBeWZadjByUExXT2twTVhwdDB2WFhJS01LQQ?oc=5",
+      "postedAt": "2026-11-28T04:10:03.000Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "890 sq.ft.",
+      "price": "₹18.50L",
+      "summary": "Apple India leases 11,890 sq ft in Hyderabad's Lake Shore Mall for starting monthly rent of ₹18.50 lakh | Real Estate News - Hindust...",
+      "phones": [],
+      "id": 1052
+    },
+    {
+      "hash": "3ae1aed89cd6",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQWEJnakxPSFM2UGdVMWE3MXRNdjhpbFMwTWVha3kzaUNLQzQzSGhmdEo2ZDNIN0lueHVGSmUyX1VkTk56eUtEbkc1VThRQUNzYVd1bE9mVm5XU2stUWdyRVdoVnlLa0ZKUW5oUk9fWnB6WGo4QV83RVl6RWJfVkxVb09iMTBIdFdwcGNxeDlOYk9PZDUzRElydDhvQ1JqQVVuQzh3eFozQkR1MVFfMG5yTDFudjkzYXZ5VVBob2NGUjRzOUVTTzFGUmZReEpCOHIycnFMZ3o1eHpoRDlDQXY1NXg1dzlVb3EtdkxtSGZfR2FYU1FnTWtBVWJwLXVMTHI0SXZIRE5fT0t1cTQ4ZzhlMzdFS0xLMFRFandXbkU4RmRCYS1CaDRMYTZyeUkzcW9JZTZrWk1yOVM4aDE0UE9XVFBLUDZ1RjBQcGFPWFpFT1ZRSkNlQ1FuU3JmemEwVXpmVEtWWDZxMkhEMzRs?oc=5",
+      "postedAt": "2026-11-27T20:23:00.000Z",
+      "dateLabel": "27 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "TV on Rent in Hyderabad From Rentomojo in 2026: 32-Inch LED - GlobeNewswire <a href=\" target=\"_blank\">TV on Rent in Hyderabad From R...",
+      "phones": [],
+      "id": 1051
+    },
+    {
+      "hash": "292d3f99e29c",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFdEUWRSbFpxOGJZajlZeUxMTWNWRlNHMlpUSjRTMGdSc3Rzc2NITVF1ZUtYang3eFlaV0Z4VFBzdDJtYTM3dnRSRnZFRV9EMUJxQWlpdS01MmpvSGhKUXBBTXZDYlJTOHZ4OHFRMFFhVC1vdTNEMFVoX25NbWtaZUdxcGdxYlczMWJpRDgxckl3c3M2SXc?oc=5",
+      "postedAt": "2026-11-27T19:46:13.000Z",
+      "dateLabel": "27 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Hotel101 enters India with 625-room Hyderabad project - Daily Guardian <a href=\" target=\"_blank\">Hotel101 enters India with 625-room...",
+      "phones": [],
+      "id": 1050
+    },
+    {
       "id": 1001,
       "hash": "seed003",
       "source": "Direct",
@@ -56,6 +116,36 @@
       ]
     },
     {
+      "hash": "899ae082b89e",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1Vya1h4dmdZazRYX2UybmI3VnQyRnptcGRDaENwS1NaRWg2NjVBTXJWY09JbkhCMFF6OEkxUEtXNlE0UGZiMy1oSFo3Q05OZ0NDN1o4VTdFUmhWSl9QNHVLWmhiTHRUdF8yN1NzSmstS1gxNERkVDc4LS00MWR0TFJQRlgzNUJydnM2dkxzZTRaNE1BbHpXZ24ybXVtb1lRSUlSUGM3cjhWN0hpRVE?oc=5",
+      "postedAt": "2026-11-27T05:26:30.000Z",
+      "dateLabel": "27 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Sia-Tan Caktiong’s Hotel101 enters Indian market with P4.1B, 625-room Hyderabad project - Bilyonaryo Business <a href=\" target=\"_bla...",
+      "phones": [],
+      "id": 1049
+    },
+    {
+      "hash": "f6b0dfb63c75",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaLUktblM5VmFJSVJjVWx6UkJva2oxUFNWakhNdTZnaUttVGZneWNJTTJYSzExWTI1Y05BZ2syU2lEQ2pDWFNHTl9hQ0k5c3F5UXhoQV9zRmFoYXBlRE9qTENDWVBHZjJ3QThxc2xPdGFXaHd2YVo3bUtB?oc=5",
+      "postedAt": "2026-11-27T02:56:22.000Z",
+      "dateLabel": "27 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "Villa / Plot",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Manikonda Jagir land row: Officials face RTI appeals over 1,450-sq-yd plot - Hyderabad Mail <a href=\" target=\"_blank\">Manikonda Jagi...",
+      "phones": [],
+      "id": 1048
+    },
+    {
       "hash": "a92922961745",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1386",
@@ -66,11 +156,86 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "3 BHK Flat for Rent in Laxmi Nilayam, Madinaguda, Hyderabad NO BROKERAGE&;&; OWNER WHATSAPP 9581333327 Mr. Srinivas CLICK on th...",
+      "summary": "3 BHK Flat for Rent in Laxmi Nilayam, Madinaguda, Hyderabad NO BROKERAGE&;&; OWNER WHATSAPP 9581333327 Mr. Srinivas CLICK on the LIN...",
       "phones": [
         "95813 33327"
       ],
       "id": 1020
+    },
+    {
+      "hash": "64255aaaf41b",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdHlzV2FxUUlETERDWDU2azE3NHo2dzktc05RazJmdjl4OWFFSk9NMXN6U0k1T1RsQ3RKSjNFb1EyakFSQVFXandiaXNLakdabi11T1NtYzZYMWphb2JHVUpxVVcwZmdsLTJkTXRScGZHNTZwSG03WFlnV0l6TGg3NU5xZmc?oc=5",
+      "postedAt": "2026-11-25T12:27:42.000Z",
+      "dateLabel": "25 Nov",
+      "mode": "Rent",
+      "neighborhood": "Nanakramguda",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "₹1L",
+      "summary": "TG RERA directs Empire Urbana landowner to refund Rs 1 lakh to Nanakramguda flat buyer - Hyderabad Mail <a href=\" target=\"_blank\">TG...",
+      "phones": [],
+      "id": 1047
+    },
+    {
+      "hash": "5bf67bac5ef2",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU2JVTTU3OWpjTFRoRU82TTBUQzBac0lBUjRoYXdpcGowTWcyQVRtTElWOF8wRFpNVEk0YTVhZ2c1SmEwbmNTbmVRbml4N3BKVWdZbGlYckRUaUJvRzR0eDZMY1BrX3VUaHJ4NzFJWjEyalV6dEwxY3FWUkxSRlVrYnRTX05sZzJoR2puQlF3bVNkT1R6NUFubHFCRlYzRTN4TXRVemhQSQ?oc=5",
+      "postedAt": "2026-11-25T08:13:14.000Z",
+      "dateLabel": "25 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kompally",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Lemon Tree Hotels signs 96-room property in Kompally, Hyderabad - Hotelier India <a href=\" target=\"_blank\">Lemon Tree Hotels signs 9...",
+      "phones": [],
+      "id": 1046
+    },
+    {
+      "hash": "30d8f94a02e1",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdFZTNEZpNE9ERW1JWUlrVWw0NDk1dmUtZGxrRThnY09WMnZteDY4bXNTUG1RSm1xMXFjM01iZk1WdEh1YXlPUjlNZWZkVHVjMjVzb1RLZGcxamhZYzB2M1ZvSnhZbllyMmltRzNMQzJkQ1VmWnduSEQ0Y2VaQkh3Y0R5M0ZQaWhCZTBoUGoxSVJxNENkam1tc0FjM3RxX0UwQW5ENUs2Tk0xM3gyQTlPSElYc2M?oc=5",
+      "postedAt": "2026-11-24T17:24:45.000Z",
+      "dateLabel": "24 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kompally",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Lemon Tree Hotels signs deal for 96-room hotel in Kompally - scanx.trade <a href=\" target=\"_blank\">Lemon Tree Hotels signs deal for...",
+      "phones": [],
+      "id": 1045
+    },
+    {
+      "hash": "9dbf6df9a1eb",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkNjRmxJV0V0MlJhSHlzVnpiUXlmQ3ZVWm9kR0VTeVEzcDhiVUNpeTJyd1A0S0dmc0J6b24xakR4aUxoZWxCZFR2WktGNkh1MjZuVnNmSEZvRDJlNzJmaGFLZmdZaFZJY0d6VGg5U2ROUm5GNkFrYnM2bTAwT0l0MTJ5OHc?oc=5",
+      "postedAt": "2026-11-24T13:36:32.000Z",
+      "dateLabel": "24 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "PG / Shared",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "PG hostels in Hyderabad under scrutiny over alleged drug activity - Telangana Today <a href=\" target=\"_blank\">PG hostels in Hyderaba...",
+      "phones": [],
+      "id": 1044
+    },
+    {
+      "hash": "e4a022ddf9c5",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcU85SE5QZlRLd0VnNjc5cWVCNWxWSThKSXJqR0pTS215UnRjY1N4V2JQcjAzZVE0SjJDajVmTXg4cm5YdHhFbFM2bjhoanNHaUNKdE5DVy1sMW1idjR0Wno5ZmJRTFd6YzZSMmJFMV9qMmlNT1E3SExkNF9FSDhSdGJEYkRXcWQ4ZmthbFBFdXF1Z3hlZzZmcEg1SHlSdWc?oc=5",
+      "postedAt": "2026-11-24T06:15:21.000Z",
+      "dateLabel": "24 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Anushka Shetty To Sell Hyderabad House? Reports Spark Buzz Among Fans - Menafn <a href=\" target=\"_blank\">Anushka Shetty To Sell Hyde...",
+      "phones": [],
+      "id": 1043
     },
     {
       "hash": "90082df8950a",
@@ -83,7 +248,7 @@
       "bhk": "2 BHK",
       "sqft": "",
       "price": "₹32K",
-      "summary": "Female Flatmate needed in Ayappa Society, Madhapur NO BROKERAGE&;&; I am looking for a working female professional as a replace...",
+      "summary": "Female Flatmate needed in Ayappa Society, Madhapur NO BROKERAGE&;&; I am looking for a working female professional as a replacement...",
       "phones": [
         "79781 94742"
       ],
@@ -100,9 +265,114 @@
       "bhk": "Property",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "I-T BPU attaches Hyderabad property, rent in ‘gold man’ family benami probe - The Times of India <a href=\" target=\"_blank\">I-T...",
+      "summary": "I-T BPU attaches Hyderabad property, rent in ‘gold man’ family benami probe - The Times of India <a href=\" target=\"_blank\">I-T BPU a...",
       "phones": [],
       "id": 1019
+    },
+    {
+      "hash": "d091a404192a",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTFY2ZVNkV25PbHZHTlJDa2xDdzkwTzFFOEhMNFlzSWlWWHBqZ0ZPMUlYTGlBaEJaVjd1TGszaGRpbk1kRFZaMFdfbHM0NkgxQnIzMlN5ZUdWWjVSWW4tRGIwOWhaTzZtZGJhbEdZU0s2SENYZ3Q3QVFlWjJWb1ZMVXk3UXphc2ROUzBtdWt5T1RLLXZIeDBoZTRzVnpzRnYyUkdkaFM2V29acnZRX3VN?oc=5",
+      "postedAt": "2026-11-21T04:34:30.000Z",
+      "dateLabel": "21 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Bank of America Signs Major Hyderabad Office Lease - Urban Acres <a href=\" target=\"_blank\">Bank of America Signs Major Hyderabad Off...",
+      "phones": [],
+      "id": 1042
+    },
+    {
+      "hash": "cd8c6e43e51f",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1lEQzQzXzhXRVdyMkRJTFFGNkNjcWczYkc2cEViS1BnX3ZJWEJ6b2hoV2UzTi05UjJadThfWjNNZng4bjB2aUpyNVBRQllXVjhpMFdfR05QZWw2RFotRGs2OGZvN3NoVzlYaUxkSE94d001U2pJa3duLWQ2UWJTM2Q3cVZ5UFQ5SlhhTW1wc3Fxc0d5eUlmM0dSTdIBoAFBVV95cUxPakdTU080YVl3ZXpXMUxzQmFzd0Nycmk5OUlUTDI1UEVMT1kwazFzRDc2WThfTnlIOGRySjlrQ2piWWFrTkl6MTZ2NFBIcF8yQkl6OTRNTFJ5SmdCbXFIVU5VdTNNdHBwZVBaODY5RFc0U1Vpbm9vRk9OMjFOTndXREQ4V3RnNFgtXzN2TGtZWkxKT3lFci12dXVmOW5mTHcw?oc=5",
+      "postedAt": "2026-11-21T04:24:12.000Z",
+      "dateLabel": "21 Nov",
+      "mode": "Sale",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "₹450Cr",
+      "summary": "Bank of America arm to pay Rs 1,450 cr rent for Hyderabad office - The Siasat Daily <a href=\" target=\"_blank\">Bank of America arm to...",
+      "phones": [],
+      "id": 1041
+    },
+    {
+      "hash": "733a24482258",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMlRVcWh6R0dhMVREenM0UVBjbXB4c0hmN2hpdlJoYU8teTczZTJDN2ctSGxrRGpYajZEQ2NseTFRS2FodnJLODRLMEJXU1M3OHRIdnRjd2tXUi1hcmpuVFZLZDB1NGZnNWloT1M0dWFrckg2dDN0ZzRiWVo1VXNWbnlBYw?oc=5",
+      "postedAt": "2026-11-20T07:24:02.000Z",
+      "dateLabel": "20 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Villa / Plot",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Hyderabad plot buyers face hurdles as LRS applications stall - Hyderabad Mail <a href=\" target=\"_blank\">Hyderabad plot buyers face h...",
+      "phones": [],
+      "id": 1040
+    },
+    {
+      "hash": "ce0e295aaac3",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRTFsVGltTEMwXzVWcTlNVnhJeTNldzQ2Ri04SzdhaDFMcW5IdjExTlJ6WVhlWEh6VDE2QWJSNzJrWTlEblJudTVld3dJOGFVWFo1VDdNS1pNRUMyX0Q0QnJtUndHU1ZiTURfMW1sd2lhQXItdVJ6TVBqakhBbWRyYUpkMHh1WWw3Q3Q5NGxqMU1Nd0lWcG9EUHA2Q0FPR0JwZUpQVnFXa3pjclo2WG9MWkVBbw?oc=5",
+      "postedAt": "2026-11-20T06:24:47.000Z",
+      "dateLabel": "20 Nov",
+      "mode": "Sale",
+      "neighborhood": "Madhapur",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "₹500Cr",
+      "summary": "Bank Of America Signs Rs 1,500 Crore, 12-Year Office Lease In Hyderabad’s Madhapur - Telangana Tribune <a href=\" target=\"_blank\">Ban...",
+      "phones": [],
+      "id": 1039
+    },
+    {
+      "hash": "e7ee964fe687",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTm9seXRiSHpmWURNaE92RDNjV3F4b2ExazBHV3htSTJZTUE5c1ZtaFVJaHVPWjltdmpWT3pQOGFRODZvRVJZTGpTdWQtN3hZWHNKVzI4TFZFMEhfZHA1Y3J5ejZCNmR2ajhIc3pkOFpwTWhiNXE2U1lDRTd2RGZwSDdXZHFEWnI3TWEyMVNBYUNvUm5BcWE5a1A1U2tZTjcxZHYyQktUMjU5bTVVNVM4Z19VNVZaRU9NQWRyddIBwgFBVV95cUxQbEp3SWxwek9HUko2SmU3OGtxUHkzTHdtNFdQV1V3aVhRQnc0OWg0QUNseDNoUVhhVTRELVVLQXFvOFdZdTVIMEVCWkZvUGhBWXNHMVBCWi10X0M0c0J4YzdmbzQ1N3BTekxrTXJ3TmM1OGNlZXFhcDJzby1yZmZLS1d3TTdMNUpMc3JmclBrdWhGcHplQ3I3SVJ4VGRxbEJxR3NoVnN1bkpwRDVmeGo0QVNsdWtHaWRybkVqYkFGM0FsZw?oc=5",
+      "postedAt": "2026-11-19T12:15:30.000Z",
+      "dateLabel": "19 Nov",
+      "mode": "Sale",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "₹450Cr",
+      "summary": "Bank of America arm signs ₹1,450 crore Hyderabad office lease - Livemint <a href=\" target=\"_blank\">Bank of America arm signs ₹1,450...",
+      "phones": [],
+      "id": 1038
+    },
+    {
+      "hash": "3b8a51af2c83",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFk5Z3I4cENqWnA1cUxVenFrUy0zazFHUTN2bHZXQ1Azek9QMkJDa21ONEtOZmlNeTdKdjcyOHZGSU1rdGN3c3VWWFNGSnVjMVdPLUp1aC1DeVlmOENjdUwwcUxfUVlFdTJqcnJtMWotNjgwQUFNa3k5d01wenpIQnl4YkpMdnBxcEMybUpEdGR2dklRSVdYWVRNMzkteDRVNW9hWjlKSk80WnBsT0I5TTNyeGk1RkF1?oc=5",
+      "postedAt": "2026-11-19T08:00:00.000Z",
+      "dateLabel": "19 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "PG / Shared",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Six test positive for marijuana at Gachibowli men’s PG hostel in Telangana Eagle Force raid - Telangana Today <a href=\" target=\"_bla...",
+      "phones": [],
+      "id": 1037
+    },
+    {
+      "hash": "c7b87973bd0c",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQajluSkhtbFdHOC1qajBOWG9mVjNiUTdHekozLVdfNjQ0XzVoRFNOTGdET1EyUXFNREl6amx1RDZZWWVTSm5xQ25sQ2wwTllFWjVDMXdrLXBXWmdXSmhKZEwzaHZiaWlpbFN6OUNvZml1WS1DeWFYTmR3aEVMQ2NPUmdTNW05NUxjX0xtZEFIVi1IeWxsRGUyMi1taHRiMXUwR2c?oc=5",
+      "postedAt": "2026-11-18T13:00:35.000Z",
+      "dateLabel": "18 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Villa / Plot",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "TG RERA orders refunds, plot registrations and amenities across 17 real estate cases - Hyderabad Mail <a href=\" target=\"_blank\">TG R...",
+      "phones": [],
+      "id": 1036
     },
     {
       "hash": "48a0b1fc5c39",
@@ -120,21 +390,34 @@
       "id": 1018
     },
     {
-      "hash": "254e3d86240c",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1380",
-      "postedAt": "2026-11-15T14:54:41+00:00",
-      "dateLabel": "15 Nov",
+      "hash": "f74db6491137",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNenBITHpLQ2VaUlBsanFFYW9YelF2WEltajU2M2JZeXc1RzlsZUF6RktHamtfQTV2MlVQQUQ3S2lqN0ZPS01yRVpkQ2swNTN5NXlhclRpSzNLb2RrTkNfejluUUdzVzFJUENXTTdXOV80Zng3U0hzYXVkaDZZeHEtRk91RFVadXBFMTVNZTg3bzBQRDFwSEFtRmtGWG5OQQ?oc=5",
+      "postedAt": "2026-11-17T19:18:31.000Z",
+      "dateLabel": "17 Nov",
       "mode": "Rent",
-      "neighborhood": "Kukatpally",
-      "bhk": "3 BHK",
+      "neighborhood": "Hyderabad",
+      "bhk": "Villa / Plot",
+      "sqft": "",
+      "price": "₹27L",
+      "summary": "Telangana RERA Orders ₹27 Lakh Refund Over Delayed Hyderabad Villa - Urban Acres <a href=\" target=\"_blank\">Telangana RERA Orders ₹27...",
+      "phones": [],
+      "id": 1035
+    },
+    {
+      "hash": "d5ee65522e02",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdlg1c2pNLUZVSUVXREFsMVFnWjdlRnA5U1hDYm9vcUI0cWctMm5fQUZZY1ltWW5sR2doaUxoUUR3a3ZMZVlHdE1Mby1DMGhuTXVBdmQ4ZzdHcnJIRUZ3OVlLdG1UT0ZZX0stT2x5VndId0xoaW1Bd3l6N19TVFM5cVNxcVhyY09OSmZMQlNYMWctSnlIYjZLYUU4SVo1MG5WMHRPWVRLeGVoLUlDSW55MFlqMGVyUWtKUW15dlVwTHl0cE9JbldpbkhabXJUd2RQUDZsYVkxazZSckxSM0cw?oc=5",
+      "postedAt": "2026-11-17T07:36:06.000Z",
+      "dateLabel": "17 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Villa / Plot",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "3 BHK FULLY FURNISHED FLAT FOR RENT IN SRIVEN RESIDENCY, BALAJI LAYOUT, GAJULARAMARAM, KUKATPALLY, HYDERABAD NO BROKERAGE&;&; O...",
-      "phones": [
-        "98857 16574"
-      ],
-      "id": 1010
+      "summary": "Vaishnaoi Southwoods Brings Spacious Luxury Villa Living To Mamidipally, Near Hyderabad Airport - Outlook India <a href=\" target=\"_b...",
+      "phones": [],
+      "id": 1034
     },
     {
       "hash": "b0c8d3828bc1",
@@ -147,7 +430,7 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "₹1L",
-      "summary": "*Gated Community* / *No Brokers* / *Premium Interiors* *Panaromic Lawn View - East Facing with Blissful morning Sunrise* NO BRO...",
+      "summary": "*Gated Community* / *No Brokers* / *Premium Interiors* *Panaromic Lawn View - East Facing with Blissful morning Sunrise* NO BROKERAG...",
       "phones": [
         "93917 56155"
       ],
@@ -164,7 +447,7 @@
       "bhk": "Property",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "One Fully Furnished Room with AC available for Rent in Kondapur, Jubilee Gardens, Hyderabad NO BROKERAGE&;&; MESSAGE ON WHATSAP...",
+      "summary": "One Fully Furnished Room with AC available for Rent in Kondapur, Jubilee Gardens, Hyderabad NO BROKERAGE&;&; MESSAGE ON WHATSAPP FOR...",
       "phones": [
         "89783 77249"
       ],
@@ -181,11 +464,71 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "3 BHK House for Rent in Sardar Patel Nagar, Kukatpally, Hyderabad NO BROKERAGE&;&; BROKERS/ AGENTS WILL BE BLOCKED&;&; OWNER WH...",
+      "summary": "3 BHK House for Rent in Sardar Patel Nagar, Kukatpally, Hyderabad NO BROKERAGE&;&; BROKERS/ AGENTS WILL BE BLOCKED&;&; OWNER WHATSAP...",
       "phones": [
         "73375 39399"
       ],
       "id": 1007
+    },
+    {
+      "hash": "4d3b1f897edc",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdXpPRTFRNFVCRE9TZ2puU21scEZEaHhkeGNGeE9sa2JaNlU2ZnNUSl8yQVZSYzQtLWVWaGhoT2pKMzZwVEtWWmhIM2xhcks2Mk5iSjlmSG1BVms3U2xjWHNnd2VPM0VuNDg5SFVfWGhBdWFqQ2h2Q2Vma2RIUVZaZ1JJVFY2NGs0X0g3NVVqUVdUYkZpcmc?oc=5",
+      "postedAt": "2026-11-14T08:00:00.000Z",
+      "dateLabel": "14 Nov",
+      "mode": "Rent",
+      "neighborhood": "Bachupally",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Over 1,000 Vasavi Urban homebuyers protest delay in flat possession in Bachupally - Hyderabad Mail <a href=\" target=\"_blank\">Over 1,...",
+      "phones": [],
+      "id": 1033
+    },
+    {
+      "hash": "f52758e1c05d",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdnVrYUcyaVFyZUt0Y3p4MzBveC1PSGtsNl9UZHd1aWNqeWRpdTkwdlJFMDBGTUlNSnRaNWVodzRiUGVfVVRiODZuX05Lckx0QmRDLXJRbzgzNXZldW5FSGx1OUF2NFI2eVhQbnBjNU05SU9uN2gzWWxIRF9tajlDc3Vzb19oX2hwT195eXJjUHdGQ3dpa0RnSS1uMWZuOUp5bndHdmJHZllGZUpHMVHSAbsBQVVfeXFMUGgzTllwbHowV1BZUHVBcE5majJvaTJJUmk2U0NtWmk0UHE2M3JMZXhKMHlzVEJLZi1ia21meG5IeHFOcUo1YjlkenpFQTBwaWFlWDdTdXFHcFRuRmx0LTh3NEJzb2Y5WjdUQW45S3VSVGZUVEFmZ0NrOGtYODNmQ1cyRWRNb1lYRjNyZ2drcnd6dVZDcERta2E2SEpNTjJIRG5UR0NRRExoTXpFa0ZiM0dPaURrT2RvcG9OMA?oc=5",
+      "postedAt": "2026-11-14T08:00:00.000Z",
+      "dateLabel": "14 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Vasavi Urban homebuyers protest over delay in flat possession in Hyderabad - Daily Pioneer <a href=\" target=\"_blank\">Vasavi Urban ho...",
+      "phones": [],
+      "id": 1032
+    },
+    {
+      "hash": "5b196909a49e",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb3ZJU3VZY3J3bEM2SFNLYkxNNk1ub2h1WUQ0c3RQbE1LNmlGdnlaTkl1YnJZaGhZcjk5NmtlM3NSOEVEN1owZE1tQTlzRVdEcHEyOFBuaW9tNEtoY3ZJMVJlTTVqZ1RncG8zaktHNllDS1NFTHlrXzRUX2N0WERwT3Zhc0ZKSDF4bFJuQXN0NV9wTTBpLTdKemx2MlFaZ3FRS01GdU9JR0JZRVhjTkpuNjRmRXB4OS1oMW9SaFdTZi1zMloxbmlQVVZwbm0tNzBVZHBndEtlRUttNkU2aFJCUFhtSW9ibF9kTUFzaWp5dk05MzDSAfgBQVVfeXFMTXJmOVBFUDMxWHJtaTVSTlNIREtDQUdFRG1Pd005NUwyUlpzcEdObE5wUDdWbXJUcnpPZzdvcC1CZ2ZxREYyX09ZSjFKOFJwNGxvVjBYN3RGN0xKWmUzQWIwelZ6ZzdhZ2RXSU1YaGwtUHMzekhIb1h5MURLRE0ydkxIM05vcWZNOE5PS0I3d2hNODc0SFpoM0tUUm1fUEpTeEFrTlQxVjg4SWFiUWJ0NktiRVMyTVJwTDVwZ2hjYmFmMGFaTjJXS3VZRDNkbEl0ZEVKU3N4X2RnOU40U1FiLTlHVUZQQ3dQbG9QenJTcHQ4eFFJZVNJV1E?oc=5",
+      "postedAt": "2026-11-14T08:00:00.000Z",
+      "dateLabel": "14 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Telangana BJP chief N Ramchander Rao claims house arrest, blames Rahul Gandhi's Hyderabad rally - The Times of India <a href=\" targe...",
+      "phones": [],
+      "id": 1031
+    },
+    {
+      "hash": "f84070534e94",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLVhEZXp3czVuZVQxdzVOakxySEk0dGtWbFpZOFRzYXVWUEM0V3FFeXVMRlhfaVBqNzg1djRUQlQ5bTNTZzRmSHN4QlBFZ0kzWDFlSkg3ZzRfc1VReE1vcHZtamtzZW9tY1FIUU92YmZLT0RWZTFwZjd5Y3FWa2ZyV2VFMnQyVzBSWEJYYUNtYmh4b3ZWVzg0UXJPeVhudXhRZ3JnbjhSbE52TThya2NKUG5tWVk4VDRLc2QyeUtB?oc=5",
+      "postedAt": "2026-11-13T08:00:00.000Z",
+      "dateLabel": "13 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Villa / Plot",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Hyderabad: HYDRAA frees two parks, saves 7.2-acre Balapur lake, reclaims 3400 sq yard plot - NewsMeter <a href=\" target=\"_blank\">Hyd...",
+      "phones": [],
+      "id": 1030
     },
     {
       "hash": "672308c05d89",
@@ -205,6 +548,23 @@
       "id": 1017
     },
     {
+      "hash": "a40ffa1a96f7",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1375",
+      "postedAt": "2026-11-12T09:28:25+00:00",
+      "dateLabel": "12 Nov",
+      "mode": "Rent",
+      "neighborhood": "pragathi Nagar",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "2 BHK Flat for Rent in Pragathi Nagar, Hyderabad NO BROKERAGE&;&; MESSAGE ON WHATSAPP FOR COMPLETE DETAILS BY CLICKING ANYWHERE ON t...",
+      "phones": [
+        "90633 85342"
+      ],
+      "id": 1029
+    },
+    {
       "hash": "ef7191468788",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1374",
@@ -215,12 +575,42 @@
       "bhk": "3 BHK",
       "sqft": "640 sq.ft.",
       "price": "Ask Rent",
-      "summary": "3 BHK PARTIALLY FURNISHED FLAT FOR RENT – KUKATPALLY Kukatpally NO BROKERAGE&;&; CONTACT WHATSAPP 9392523129 3 BHK | 1,640 Sq....",
+      "summary": "3 BHK PARTIALLY FURNISHED FLAT FOR RENT – KUKATPALLY Kukatpally NO BROKERAGE&;&; CONTACT WHATSAPP 9392523129 3 BHK | 1,640 Sq. Ft. |...",
       "phones": [
         "93925 23129",
         "90140 13767"
       ],
       "id": 1006
+    },
+    {
+      "hash": "99d7372e19a2",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxONlVlRkpwUWU4bGdfM1BzQ1FyZGlvd3NCemZfVVM1cHFzTTA2aXgwZXAyWkd5eEZKT0ZkR25oVUVQa2d0WU44YVJLckZTQUZFWjZyQk96UVlUTWFtRnRwQzlxRS1KcTI5WXB2d3E4bnRhWGxuUnRKbnV3eVU5aFhjRWk1THhnWG9tTjA0OFVUX1ZYMXU5d2h4c1E1TU5EVEpsT3Nfa2RaVXJtajJQbDBPcVVTdTVEY2RWOFhVZ0doZ3RFMDJCYzl5UDN5d0staV91OFdqOXZtdDNONGJHN0dTWHRGTmNiTmVEWG81SjV4Wmw5OTgydUgtelFHMjlyOGpNcVY3eExYQk10VXBON2VEVlFrcGdPSllLblBvRWxTdS1yd3NhdUtlNjdNUTNjcVBhVWgwUURRRG82bDQ0WUtQX29DWEdqdU1uWTJnQU10dlFuV251bGpJOUJXNFBiX2trOWhnbTFsUE9JWENveHFNSllid9IB-AJBVV95cUxNRFdKM3I1NkhxUUc4OUVTYUpWZzFPWUIzTEJ2RU9Kb3ZfZG4ya1lxOUJOWjg0bXpqVHZfZXhUajlQdXV1WnBLak1RY1l4ME9IR0E5REM2bU9SWFBtbVRSVHNLTTNFajNFUjFhRkhfZWh5a3c0NmhVSFlzV0s1WlhfNEJuMDhMeFA1emNYVGRhTlRCSnV1cjc5eW5BN1E3a2pOZE9HaWcxQ3BIcTdRaFQ4aFUxRnVyVFFOdjJFS0V4NGlrcFEwZUE1cU1sZVJoREdvdENVcWxhN0lQUEZSQnl3Z0laZHdXUzJYdlBkU2QydENSa3pvcTd6cU9hMVJ3ZEd4SkNlUDl5dGRJTm9MSHZzUDRxc21SWFQzakJBY1BXZFhDbGk2cTVDZXhyYy01amVGemNZejB1YWpxbEFIMk5zSjRQclJieDFpSWd1aTJjZHJWNWZiUTczdUNCVFFlb3N5emlhYXFsY3ItMTNOd05yS2duU1FELUgz?oc=5",
+      "postedAt": "2026-11-11T08:00:00.000Z",
+      "dateLabel": "11 Nov",
+      "mode": "Rent",
+      "neighborhood": "Jubilee Hills",
+      "bhk": "Villa / Plot",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Inside Naga Chaitanya and Sobhita Dhulipala’s Jubilee Hills villa with six bedrooms and a home theatre: M - The Times of India <a hr...",
+      "phones": [],
+      "id": 1028
+    },
+    {
+      "hash": "a450b113ef5b",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ1VLaHA2VXA1RXpOX2lSRS1adzg1b2lPNVk2ZkxhU0w3OE1ZTWwzYldMbXUzUkVrQUY2UURabGhqMlNkWmY3ck1SakQ3MTJXa01OOFBlMzZOaDdOUkVhbW5CZFBGV3ZSVWthTG9neXpSaW82aE1tM0ZBbzlKWkRZM1BSZGRUenZQWG5jb1lpTENRb3gxRU1GcnRB0gGfAUFVX3lxTE1BOUxWVjhvTjl0Vk9STXRZaWhTSnJBR1A5ejFQRURZclM3SnRSbFJyQUlJQ0VhU1NBUWd3TWhwOGlDVjA2MW9lUmpjblZMczFvQ0l0ZUVLTmZxcjV1a3NtSUp4dWRVNEhnYkV2UGFtQmg0RHEwQXlpQkpRNVB6ZExZdnpWMkdKdUJJUk9xNzJxSUpLeGlXTXFfMU1MQ0czVQ?oc=5",
+      "postedAt": "2026-11-11T08:00:00.000Z",
+      "dateLabel": "11 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Villa / Plot",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Builders fined for marketing Hyderabad plots as villa township - The Siasat Daily <a href=\" target=\"_blank\">Builders fined for marke...",
+      "phones": [],
+      "id": 1027
     },
     {
       "hash": "9c34a0c7b2f2",
@@ -233,11 +623,56 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "₹25K",
-      "summary": "2 Female Flatmates needed in a Fully furnished 3 BHK Flat in Golf edge Nanakramguda, Gachibowli, Hyderabad FULLY FURNISHED ONLY...",
+      "summary": "2 Female Flatmates needed in a Fully furnished 3 BHK Flat in Golf edge Nanakramguda, Gachibowli, Hyderabad FULLY FURNISHED ONLY FOR...",
       "phones": [
         "99899 33701"
       ],
       "id": 1005
+    },
+    {
+      "hash": "d7543ec067f0",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkxjR2Q1TldnbTdRclJ4SDh6V2NwUjUwY0hjRng2LWRyR2xTaXZ3ZWMwNWhnYmluMXAwdjBJeVgxZVhmSkNWTUc2bkEtd0s0aGxCUHRZQWZYeVp4TFB0WXFoMWVwSEdaMi1waTM2WWE1TE1ZUmh5YXktRFNWVm9lRlBBUXFKcVl5UGNCb092Vmw1TGhhajN3YmNXZmtHaTRvV2R6YWdxbzd4OEVfMmtFVU1Sa1praUQ0dUJDSVVaNNIBxgFBVV95cUxNRFh1cjFWUHNSNTh0UnhWeDJ4SFBLYWJ1eHpSRXVSZzZVT2tvZDVoSC0zd2lpdGw3cWg1dFR3RU0xcHk3TjVHNHIxMk9za3c0ankwYjBmdjlkQTR5Q3lmd2ZZOXhTQ1NIQVZEbjFRZW93Y0ZpV0Qyak8tQy1lNUdxZGNmcEVzM19Kazh1MzhDUENXUFJQc3d2ZmJoV1FZQzZvM1ZFWTVERzhzWlNTZHdmaW1MamlCMFFJQnFTY2lOWlBfd1U4ZFE?oc=5",
+      "postedAt": "2026-11-09T08:00:00.000Z",
+      "dateLabel": "9 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Three of family found dead in Gachibowli apartment - The Hindu <a href=\" target=\"_blank\">Three of family found dead in Gachibowli ap...",
+      "phones": [],
+      "id": 1026
+    },
+    {
+      "hash": "2742cc25d59c",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLTBpR3BZVUVrM1pNNkNvRi1yZTBVVHJBZ2V4Mmd3QS1ZUGt3NG43SzBZdVREYWJtSHRLbUVtaXNXeEN0YmNIcEFGSXBTOS1sZnI3TDJRLWhwWHk3V1pfekx2bzI1MnRoY2JOM2hIcDRxSjM4N1hjbHVCTS1SS1ZwNy1hWFB0NGY2?oc=5",
+      "postedAt": "2026-11-09T08:00:00.000Z",
+      "dateLabel": "9 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Three members of family found dead in Gachibowli apartment - Hyderabad Mail <a href=\" target=\"_blank\">Three members of family found...",
+      "phones": [],
+      "id": 1025
+    },
+    {
+      "hash": "f0c62da4dc64",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNWUJIdV9iazgzd2l4d19seEhsQUlGemZqTXQ5a01QNlplWVdZMmFBSzRkTzNFOGFYUVF2Nk40NzBkZDBFWXh2Z0dwUzZvNElxZmliRHVDaktJTmMxRzhNWGhYVnprSmZhVTZxNURUQUtSd2JqV1ktby1hNEF2eFRkY2dUbnI4TmZJMl9ZcElPZFNjaUdXdWJMaGFrM3Brd0V4SEFRQ0dMWWhmMW02aENSeUUtZjZ1TVdLQ2EzREpaUlk2NDV4NXlZamFPaGMzdWRFYTFNMXo5TVpJU0QxblJDZkVPWXg2bTRJc2xRVG8yRWt6dEVPWkNmaHJqazcxTk5kTDVCQU45T05aeV9nTmxtdDd6NGt1S3NVenJzOC1MV05FX2tRMjZPQUJHcU40NzRkaE9fUjFSc1pYcjJnaE1acHVjZ0ZGZ1FjbzcyctIB0gJBVV95cUxQVVg3b3NrNDhiYzI5ZDVGRGNsY0dySFV3YThRckd2S3NlYVpxOGFwWVZaSGxBUVB4NWI3MTFYem1aQXZidUprOHczSzZxYUVyUGVOZVFTY056NVMzQmhIMzhYZkwzUXZaeW9TeWhOTjVXYUY2enc5N1FEYmZzNlZueGZrdm9ESElsUjhMSGEtbmFtTmkyeGlER1ZocEFyRnVtZl9qQV91X2JZbzBtSS1CT3hyeU5uNGtDUjMzVzE3eUhvb2lLRnZmRHlpOTEySU1CYkxrQ05MVGQ2RVZOcElNd1kxRkx6Rk5SYkZlX2IycEtEVUZiazA1LWxNYWM1a1JIM0FfczNYeFJXUzdFTmtNQmtOUU1PXzBYY3RQc280Vjd2QTUydUNjekNYS0REaUlrRDVPMTlpamFVN2ptT0tmVkk3V3R1QnlHblJQWEtSbjVvdw?oc=5",
+      "postedAt": "2026-11-09T08:00:00.000Z",
+      "dateLabel": "9 Nov",
+      "mode": "Rent",
+      "neighborhood": "Jubilee Hills",
+      "bhk": "Villa / Plot",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Naga Chaitanya & Sobhita Dhulipala's 6-bedroom villa in Hyderabad's Jubilee Hills is a luxury haven blendi - The Economic Times <a h...",
+      "phones": [],
+      "id": 1024
     },
     {
       "hash": "2a481b4de951",
@@ -250,11 +685,56 @@
       "bhk": "Flatmate",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "Male Flatmate needed in a Penthouse in Kondapur, Hyderabad NO BROKERAGE&;&; EXACT ADDRESS: Location : H.No 4, SRI SAPPHIRE,PLOT...",
+      "summary": "Male Flatmate needed in a Penthouse in Kondapur, Hyderabad NO BROKERAGE&;&; EXACT ADDRESS: Location : H.No 4, SRI SAPPHIRE,PLOT NO 1...",
       "phones": [
         "87945 50541"
       ],
       "id": 1004
+    },
+    {
+      "hash": "1bfe2076a684",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2tjQ3diV1d5T3FRYmtXQVFFZUVHY1BORFN5QTVZZEp5VUNNRGljckFxVk9wLUcySU5OUmNUNm9YRUZXVHd5cE8xYzlvUFg2V041SjJtaENsdnBQUC1uNEZWWDVMMi1nbDN0SklGWDdwT05Eb2FfbllBcWl3OW1DdmNma0xRQWIxZnoyRDlSdDI3WnhZdjJF?oc=5",
+      "postedAt": "2026-11-08T08:00:00.000Z",
+      "dateLabel": "8 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Hyderabad: Three family members found dead at Gachibowli apartment - Telangana Today <a href=\" target=\"_blank\">Hyderabad: Three fami...",
+      "phones": [],
+      "id": 1023
+    },
+    {
+      "hash": "f31aa687d0d7",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPam1iU3Babm43MWtoT0ozTjRnY3ZicFdTUG52VndQdVNOQ2JDNXdEZ0ViaXkxSG1saUVzNTR1Y21ZeXR0RnhacUltOWdvY2VRdzlEQU8zTFNLSFJFUXdTTVlpcUY1S1plUVlmbWlrbTdFOWlyS0VqcXI0UktESUlhRHJ6Yk94NGFkRnZDSjJKM1VaVHR4VnV1dHhrcGpFWXNKSWc0SlNYRTF3UmwzN3huM1hwWk1Zb1BK0gG-AUFVX3lxTFAwQmpIVmJzbEdUYjJBZ0RxQW5nakQ3dmUwQmhmRlZBRXZLWXcyNld6eU9uNjEwbmx3SWhNaUJnX2lITlNMWWxiai1xZGVRd3FkZGU3YURvVGJSdTkzZVpWNW5TU3VDbFJXM3pXbmpJcV9NUzRGZURnWjlUQWdlb0Z5ZUNnUmdPSklFcjlQckhkYTIzdk9oaEF3S2JsTG81TGdzaE4yMHF4Z016cU9FOUdiODZFY1FvMUFUQkFtMXc?oc=5",
+      "postedAt": "2026-11-08T08:00:00.000Z",
+      "dateLabel": "8 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "3 Family Members Found Dead at Gachibowli Apartment - Deccan Chronicle <a href=\" target=\"_blank\">3 Family Members Found Dead at Gach...",
+      "phones": [],
+      "id": 1022
+    },
+    {
+      "hash": "7edb32a28703",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeVJzNkJJM1FvTXZxUVl1UEJ6dmlrWjR2RXpaZ2o3TmZ2ZHFfU0lNVVlkWVliWFJYZUdJdWhLeVBXcGVlcVV2MHNOenFhQXNzSHVBSmlpdXQwVjlJeU9zSWhRYTJrZTRja1h0OE5VdkxKMGJDbndVZEVCRC1ETVZXbVF6cUVpTFlvV1hCRXFmUlVNSW_SAZgBQVVfeXFMTzlrcTBqVDR2YkhnNl8zWTcwWm04M1ZBdm9rbk4wRlA2SXZCVWI3VXdtOGlGdWpmUnB0OXY2bGluT2x5Sy1zRGNHVkh6bkowZFdSYjN0cFZjeGNva3NIc0xJNWk3NGdhRlpKQnVoOGZLVnp0Y0tGNGVqWl9RakFGdXVaRW8zajZ2ZVc3QWxLSjMxTDRCVWJYODg?oc=5",
+      "postedAt": "2026-11-08T08:00:00.000Z",
+      "dateLabel": "8 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Hyderabad shocker: Three family members found dead in flat - The Siasat Daily <a href=\" target=\"_blank\">Hyderabad shocker: Three fam...",
+      "phones": [],
+      "id": 1021
     },
     {
       "hash": "2c39f8d4a6ba",
@@ -267,7 +747,7 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "Female Flatmate needed in a 3 BHK Fully Furnished Flat in Srinagar Colony, Yousufguda (5.5 kms from DE Shaw Office), Hyderabad...",
+      "summary": "Female Flatmate needed in a 3 BHK Fully Furnished Flat in Srinagar Colony, Yousufguda (5.5 kms from DE Shaw Office), Hyderabad NO BR...",
       "phones": [],
       "id": 1016
     },
@@ -282,7 +762,7 @@
       "bhk": "Flatmate",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "Female Flatmate needed for Single Occupancy in Kondapur, Hyderabad NO BROKERAGE&;&; ONLY FOR FEMALE&;&; CLICK on the LINK BELOW...",
+      "summary": "Female Flatmate needed for Single Occupancy in Kondapur, Hyderabad NO BROKERAGE&;&; ONLY FOR FEMALE&;&; CLICK on the LINK BELOW FOR...",
       "phones": [],
       "id": 1015
     },
@@ -297,7 +777,7 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "₹27K",
-      "summary": "PREMIUM PRIVATE ROOMS FOR RENT – MANIKONDA (LUXURY DUPLEX FLAT) NO BROKERAGE&;&; OWNER WHATSAPP 8091180955 Mr. Surya Location:...",
+      "summary": "PREMIUM PRIVATE ROOMS FOR RENT – MANIKONDA (LUXURY DUPLEX FLAT) NO BROKERAGE&;&; OWNER WHATSAPP 8091180955 Mr. Surya Location: Manik...",
       "phones": [
         "80911 80955"
       ],
@@ -314,7 +794,7 @@
       "bhk": "2 BHK",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "2 BHK Flat for Rent in Begumpet Bharamwari Lane no 1 Meher Apartment near shivam medical, Hyderabad NO BROKERAGE&;&; OWNER WHAT...",
+      "summary": "2 BHK Flat for Rent in Begumpet Bharamwari Lane no 1 Meher Apartment near shivam medical, Hyderabad NO BROKERAGE&;&; OWNER WHATSAPP...",
       "phones": [
         "87895 37152"
       ],
