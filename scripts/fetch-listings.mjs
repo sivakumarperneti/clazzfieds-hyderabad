@@ -3,31 +3,9 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 
 // ============================================================================
-// EXPANDED FREE HYDERABAD DATA SOURCES
+// 100+ FREE HYDERABAD DATA SOURCES (Telegram Channels + Reddit + 95+ Google RSS)
 // ============================================================================
-const SOURCES = {
-  // 1. Public Telegram Channels (fetches latest page + 3 older pages = ~80-100 posts per channel)
-  telegramChannels: [
-    'hyderabadrental',
-    'flatsandflatmateshyderabad',
-    'hyderabadflats',
-    'hydflatmates'
-  ],
-  telegramPagesToFetch: 4,
-
-  // 2. Targeted RSS Feeds (Reddit + Locality-specific Google News/Web RSS)
-  rssFeeds: [
-    'https://www.reddit.com/r/HyderabadBuySell/new/.rss?limit=100',
-    'https://www.reddit.com/r/hyderabad/search.rss?q=BHK+OR+rent+OR+flatmate+OR+flat&restrict_sr=1&sort=new&limit=100',
-    'https://news.google.com/rss/search?q=%22BHK%22+%22Hyderabad%22+(rent+OR+sale)+when:14d&hl=en-IN&gl=IN&ceid=IN:en',
-    'https://news.google.com/rss/search?q=(Gachibowli+OR+Kondapur+OR+Madhapur+OR+Kokapet)+%22BHK%22+(rent+OR+flat)+when:14d&hl=en-IN&gl=IN&ceid=IN:en',
-    'https://news.google.com/rss/search?q=(Kukatpally+OR+Miyapur+OR+Manikonda+OR+%22Banjara+Hills%22)+%22BHK%22+(rent+OR+flat)+when:14d&hl=en-IN&gl=IN&ceid=IN:en'
-  ]
-};
-
-const MAX_AGE_DAYS = 30;
-
-const HYDERABAD_AREAS = [
+const HYDERABAD_LOCALITIES = [
   'Gachibowli', 'Kondapur', 'Madhapur', 'Hitec City', 'HITEC City', 'Kokapet',
   'Manikonda', 'Narsingi', 'Financial District', 'Kukatpally', 'KPHB', 'Miyapur',
   'Bachupally', 'Nizampet', 'Chandanagar', 'Lingampally', 'Tellapur', 'Nallagandla',
@@ -37,8 +15,51 @@ const HYDERABAD_AREAS = [
   'ECIL', 'AS Rao Nagar', 'Sainikpuri', 'Kompally', 'Alwal', 'Bowenpally',
   'Attapur', 'Mehdipatnam', 'Tolichowki', 'Shaikpet', 'Raidurg', 'Puppalaguda',
   'Khajaguda', 'Nanakramguda', 'Shamshabad', 'Adibatla', 'Pocharam', 'Boduppal',
-  'Hafeezpet', 'Yousufguda', 'Nampally', 'Ameenpur', 'Masab Tank', 'Himayatnagar'
+  'Hafeezpet', 'Yousufguda', 'Nampally', 'Ameenpur', 'Masab Tank', 'Himayatnagar',
+  'Kothaguda', 'Moti Nagar', 'Erragadda', 'Borabanda', 'Moosapet', 'pragathi Nagar',
+  'Pragathi Nagar', 'Bowrampet', 'Mallampet', 'Dundigal', 'Gajularamaram',
+  'Jeedimetla', 'Malkajgiri', 'Trimulgherry', 'Marredpally', ' Karkhana', 'Karkhana',
+  'Paradise', 'RTC X Roads', 'Chikkadpally', 'Narayanguda', 'Koti', 'Abids',
+  'Malakpet', 'Santosh Nagar', 'Saidabad', 'Saroornagar', 'Nagole', 'Hayathnagar',
+  'Vanastalipuram', 'Vanasthalipuram', 'Karmanghat', 'Champapet', 'Rajendranagar',
+  'Kismatpur', 'Bandlaguda Jagir', 'Peeramcheruvu', 'Moinabad', 'Shankarpally',
+  'Patancheru', 'BHEL', 'Beeramguda', 'Isnapur', 'Gandi Maisamma', 'Medchal'
 ];
+
+const UNIQUE_AREAS = [...new Set(HYDERABAD_LOCALITIES.map(a => a.trim()).filter(Boolean))];
+
+// Build 100+ Google News RSS feeds (1 per Hyderabad locality + multi-query feeds)
+const localityRssFeeds = UNIQUE_AREAS.map(area => {
+  const q = encodeURIComponent(`"${area}" "Hyderabad" (BHK OR rent OR flat OR flatmate OR PG OR plot OR villa) when:21d`);
+  return `https://news.google.com/rss/search?q=${q}&hl=en-IN&gl=IN&ceid=IN:en`;
+});
+
+const SOURCES = {
+  telegramChannels: [
+    'hyderabadrental',
+    'flatsandflatmateshyderabad',
+    'hyderabadflats',
+    'hydflatmates',
+    'hyderabad_flats_flatmates',
+    'hyd_rentals',
+    'hyderabadpg',
+    'hyderabadrealestate'
+  ],
+  telegramPagesToFetch: 5,
+
+  rssFeeds: [
+    'https://www.reddit.com/r/HyderabadBuySell/new/.rss?limit=100',
+    'https://www.reddit.com/r/hyderabad/search.rss?q=BHK+OR+rent+OR+flatmate+OR+flat&restrict_sr=1&sort=new&limit=100',
+    'https://www.reddit.com/r/hyderabad/search.rss?q=PG+OR+room+OR+villa+OR+plot+OR+broker&restrict_sr=1&sort=new&limit=100',
+    'https://news.google.com/rss/search?q=%22BHK%22+%22Hyderabad%22+(rent+OR+sale)+when:21d&hl=en-IN&gl=IN&ceid=IN:en',
+    'https://news.google.com/rss/search?q=%22flatmate%22+%22Hyderabad%22+when:21d&hl=en-IN&gl=IN&ceid=IN:en',
+    ...localityRssFeeds
+  ]
+};
+
+console.log(`Configured ${SOURCES.telegramChannels.length + SOURCES.rssFeeds.length} total free Hyderabad sources.`);
+
+const MAX_AGE_DAYS = 30;
 
 function decodeHtml(str) {
   return str
@@ -59,12 +80,13 @@ function decodeHtml(str) {
 
 function detectNeighborhood(text) {
   const lower = text.toLowerCase();
-  for (const area of HYDERABAD_AREAS) {
+  for (const area of UNIQUE_AREAS) {
     if (lower.includes(area.toLowerCase())) {
-      return area === 'HITEC City' ? 'Hitec City' : area;
+      if (area.toLowerCase() === 'hitec city') return 'Hitec City';
+      if (area.toLowerCase() === 'vanastalipuram') return 'Vanasthalipuram';
+      return area;
     }
   }
-  // Fallback if post mentions Hyderabad generally
   if (/\bhyderabad\b/i.test(lower)) return 'Hyderabad';
   return null;
 }
@@ -140,7 +162,7 @@ function cleanSummary(text) {
     .replace(/[\u{1F300}-\u{1FAFF}]/gu, '')
     .replace(/\s+/g, ' ')
     .trim();
-  return s.length > 130 ? `${s.slice(0, 127).trim()}...` : s;
+  return s.length > 135 ? `${s.slice(0, 132).trim()}...` : s;
 }
 
 function createHash(item) {
@@ -148,8 +170,7 @@ function createHash(item) {
   return crypto.createHash('sha1').update(key).digest('hex').slice(0, 12);
 }
 
-// Fetches multiple pages of a public Telegram channel using ?before=<msgId>
-async function fetchTelegramChannelDeep(username, pages = 4) {
+async function fetchTelegramChannelDeep(username, pages = 5) {
   const results = [];
   let beforeId = null;
 
@@ -181,8 +202,7 @@ async function fetchTelegramChannelDeep(username, pages = 4) {
         const rawText = decodeHtml(textMatch[1]);
         if (rawText.length < 25) continue;
 
-        // Skip posts clearly meant for Bangalore/Chennai/Pune unless Hyderabad is mentioned
-        if (/\b(bangalore|bengaluru|chennai|pune|mumbai)\b/i.test(rawText) && !/\bhyderabad\b/i.test(rawText)) {
+        if (/\b(bangalore|bengaluru|chennai|pune|mumbai|delhi|noida|gurgaon)\b/i.test(rawText) && !/\bhyderabad\b/i.test(rawText)) {
           continue;
         }
 
@@ -237,7 +257,7 @@ async function fetchRssFeed(feedUrl) {
       const dateMatch = entry.match(/<(?:published|updated|pubDate)>([\s\S]*?)<\/(?:published|updated|pubDate)>/i);
 
       const combined = decodeHtml(`${titleMatch ? titleMatch[1] : ''} ${contentMatch ? contentMatch[1] : ''}`);
-      if (!/\b(bhk|rent|flat|flatmate|room|house|villa|plot|pg|apartment|tenant|brokerage)\b/i.test(combined)) continue;
+      if (!/\b(bhk|rent|flat|flatmate|room|house|villa|plot|pg|apartment|tenant|brokerage|lease)\b/i.test(combined)) continue;
 
       const neighborhood = detectNeighborhood(combined);
       if (!neighborhood) continue;
@@ -262,10 +282,25 @@ async function fetchRssFeed(feedUrl) {
       });
     }
     return results;
-  } catch (err) {
-    console.warn(`[RSS:${feedUrl}] Failed:`, err.message);
+  } catch {
     return [];
   }
+}
+
+// Run async tasks with concurrency limit so 100+ RSS feeds finish quickly (~12-18 seconds)
+async function mapWithConcurrency(items, limit, fn) {
+  const out = [];
+  let idx = 0;
+  async function worker() {
+    while (idx < items.length) {
+      const cur = idx++;
+      const res = await fn(items[cur]);
+      out.push(...res);
+    }
+  }
+  const workers = Array.from({ length: Math.min(limit, items.length) }, worker);
+  await Promise.all(workers);
+  return out;
 }
 
 async function main() {
@@ -285,11 +320,10 @@ async function main() {
     console.log(`[Telegram:${ch}] Fetched ${items.length} Hyderabad items.`);
     fetched.push(...items);
   }
-  for (const feed of SOURCES.rssFeeds) {
-    const items = await fetchRssFeed(feed);
-    console.log(`[RSS] Fetched ${items.length} Hyderabad items.`);
-    fetched.push(...items);
-  }
+
+  const rssItems = await mapWithConcurrency(SOURCES.rssFeeds, 8, fetchRssFeed);
+  console.log(`[RSS across ${SOURCES.rssFeeds.length} feeds] Fetched ${rssItems.length} Hyderabad items.`);
+  fetched.push(...rssItems);
 
   for (const item of fetched) {
     item.hash = createHash(item);
