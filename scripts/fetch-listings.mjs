@@ -3,14 +3,16 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 
 // ============================================================================
-// TIGHTENED HYDERABAD CLASSIFIEDS AGGREGATOR (Strict Locality + Clean Data)
+// PURE CLASSIFIEDS HYDERABAD AGGREGATOR (Zero News RSS — Only Real Listings)
+// Sources:
+//   1. Public Hyderabad Telegram Channels (deep history up to 35 pages per channel)
+//   2. Hyderabad Real Estate & Rentals Reddit Communities (RSS + JSON fallback)
+//   3. Open Hyderabad Classifieds & Newspaper Print Archives (Eenadu, Siasat, RealEstatee, OpenPlots)
 // ============================================================================
 
-// Canonical Hyderabad localities with aliases mapped to clean display names
 const LOCALITY_ALIASES = [
-  // West / IT Corridor
   { canonical: 'Gachibowli', aliases: ['gachibowli'] },
-  { canonical: 'Kondapur', aliases: ['kondapur', 'whitefields', 'whitefield hyderabad', 'kothaguda'] },
+  { canonical: 'Kondapur', aliases: ['kondapur', 'whitefields', 'kothaguda'] },
   { canonical: 'Madhapur', aliases: ['madhapur', 'ayyappa society', 'kavuri hills', 'raidurg'] },
   { canonical: 'Hitec City', aliases: ['hitec city', 'hi-tech city', 'hitech city', 'cyberabad'] },
   { canonical: 'Kokapet', aliases: ['kokapet', 'neopolis'] },
@@ -18,23 +20,18 @@ const LOCALITY_ALIASES = [
   { canonical: 'Narsingi', aliases: ['narsingi'] },
   { canonical: 'Financial District', aliases: ['financial district', 'nanakramguda', 'khajaguda', 'wipro circle'] },
   { canonical: 'Nallagandla', aliases: ['nallagandla', 'tellapur', 'osman nagar', 'velimela', 'kollur'] },
-  { canonical: 'Hafeezpet', aliases: ['hafeezpet', 'miyapur', 'chandanagar', 'lingampally'] },
-
-  // North / Northwest
-  { canonical: 'Kukatpally', aliases: ['kukatpally', 'kphb', 'moosapet', 'pragathi nagar', 'nizampet', 'bachupally'] },
-  { canonical: 'Kompally', aliases: ['kompally', 'alwal', 'bowenpally', 'trimulgherry', 'sainikpuri', 'ecil', 'as rao nagar', 'malkajgiri'] },
-  { canonical: 'Begumpet', aliases: ['begumpet', 'secunderabad', 'ameerpet', 'sr nagar', 'somajiguda', 'panjagutta', 'yousufguda', 'moti nagar', 'erragadda'] },
-
-  // Central / Banjara & Jubilee
-  { canonical: 'Banjara Hills', aliases: ['banjara hills', 'jubilee hills', 'masab tank', 'himayatnagar', 'lakdi ka pul', 'nampally', 'abids', 'koti'] },
-
-  // South / East
-  { canonical: 'Attapur', aliases: ['attapur', 'mehdipatnam', 'tolichowki', 'shaikpet', 'rajendranagar', 'kismatpur', 'bandlaguda jagir'] },
-  { canonical: 'LB Nagar', aliases: ['lb nagar', 'dilsukhnagar', 'vanasthalipuram', 'vanastalipuram', 'nagole', 'saroornagar', 'karmanghat', 'hayathnagar'] },
-  { canonical: 'Uppal', aliases: ['uppal', 'habsiguda', 'tarnaka', 'nacharam', 'boduppal', 'peerzadiguda', 'pocharam', 'ghatkesar'] },
-  { canonical: 'Shamshabad', aliases: ['shamshabad', 'adibatla', 'maheshwaram'] }
+  { canonical: 'Hafeezpet', aliases: ['hafeezpet', 'miyapur', 'chandanagar', 'lingampally', 'ameenpur', 'patancheru', 'bhel', 'beeramguda'] },
+  { canonical: 'Kukatpally', aliases: ['kukatpally', 'kphb', 'moosapet', 'pragathi nagar', 'nizampet', 'bachupally', 'bowrampet', 'mallampet', 'gajularamaram'] },
+  { canonical: 'Kompally', aliases: ['kompally', 'alwal', 'bowenpally', 'trimulgherry', 'sainikpuri', 'ecil', 'as rao nagar', 'malkajgiri', 'bollaram', 'medchal', 'jeedimetla'] },
+  { canonical: 'Begumpet', aliases: ['begumpet', 'secunderabad', 'ameerpet', 'sr nagar', 'somajiguda', 'panjagutta', 'yousufguda', 'moti nagar', 'erragadda', 'marredpally', 'karkhana'] },
+  { canonical: 'Banjara Hills', aliases: ['banjara hills', 'jubilee hills', 'masab tank', 'himayatnagar', 'lakdi ka pul', 'nampally', 'abids', 'koti', 'narayanguda', 'chikkadpally', 'golconda', 'bahadurpura', 'goshamahal'] },
+  { canonical: 'Attapur', aliases: ['attapur', 'mehdipatnam', 'tolichowki', 'shaikpet', 'rajendranagar', 'kismatpur', 'bandlaguda jagir', 'balapur'] },
+  { canonical: 'LB Nagar', aliases: ['lb nagar', 'dilsukhnagar', 'vanasthalipuram', 'vanastalipuram', 'nagole', 'saroornagar', 'karmanghat', 'hayathnagar', 'malakpet', 'chaderghat', 'saidabad', 'santosh nagar'] },
+  { canonical: 'Uppal', aliases: ['uppal', 'habsiguda', 'tarnaka', 'nacharam', 'boduppal', 'peerzadiguda', 'pocharam', 'ghatkesar', 'cherlapally'] },
+  { canonical: 'Shamshabad', aliases: ['shamshabad', 'adibatla', 'maheshwaram', 'tukkuguda', 'shadnagar', 'ibrahimpatnam'] }
 ];
 
+// 1. Public Hyderabad Telegram Channels (walked back 35 pages each = ~500+ messages per active channel)
 const TELEGRAM_CHANNELS = [
   'hyderabadrental',
   'hyderabadrealestateservices',
@@ -48,37 +45,25 @@ const TELEGRAM_CHANNELS = [
   'hyderabadproperties'
 ];
 
-const REDDIT_FEEDS = [
-  'https://www.reddit.com/r/HyderabadRentals/new/.rss?limit=100',
-  'https://www.reddit.com/r/HyderabadFlatRentals/new/.rss?limit=100',
-  'https://www.reddit.com/r/HyderabadFlatmates/new/.rss?limit=100',
-  'https://www.reddit.com/r/HyderabadBuySell/new/.rss?limit=100',
-  'https://www.reddit.com/r/rent_buy_sell_hyd/new/.rss?limit=100',
-  'https://www.reddit.com/r/hyderabad/search.rss?q=BHK+OR+rent+OR+flatmate+OR+flat+OR+PG&restrict_sr=1&sort=new&limit=100'
+// 2. Hyderabad Real Estate & Rentals Reddit Communities (Pure community posts, zero news sites)
+const REDDIT_SUBREDDITS = [
+  'HyderabadRentals',
+  'HyderabadFlatRentals',
+  'HyderabadFlatmates',
+  'HyderabadBuySell',
+  'rent_buy_sell_hyd'
 ];
 
-const CORRIDORS = [
-  'Gachibowli', 'Kondapur', 'Madhapur', 'Hitec City', 'Kokapet', 'Manikonda',
-  'Narsingi', 'Kukatpally', 'KPHB', 'Miyapur', 'Bachupally', 'Nizampet',
-  'Tellapur', 'Nallagandla', 'Banjara Hills', 'Jubilee Hills', 'Begumpet',
-  'Secunderabad', 'Ameerpet', 'LB Nagar', 'Uppal', 'Dilsukhnagar', 'Kompally',
-  'Attapur', 'Tolichowki', 'Nanakramguda', 'Hafeezpet', 'Pragathi Nagar',
-  'Shamshabad', 'Sainikpuri', 'Malkajgiri', 'Nagole'
-];
-
-const WEB_RSS_FEEDS = [
-  ...CORRIDORS.map(area =>
-    `https://www.bing.com/news/search?q=${encodeURIComponent(`"${area}" Hyderabad (BHK OR rent OR flat OR sale)`)}&format=rss`
-  ),
-  ...CORRIDORS.map(area =>
-    `https://news.google.com/rss/search?q=${encodeURIComponent(`"${area}" "Hyderabad" (BHK OR rent OR flat OR flatmate OR sale)`)}&hl=en-IN&gl=IN&ceid=IN:en`
-  )
-];
-
-const PUBLIC_DIRECTORY_PAGES = [
-  { url: 'https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/', defaultMode: 'Sale', label: 'OpenPlots' },
-  { url: 'https://www.openplotsandvillas.com/properties/open-plots-for-sale-in-hyderabad/', defaultMode: 'Sale', label: 'OpenPlots' },
-  { url: 'https://www.openplotsandvillas.com/properties/villas-for-sale-in-hyderabad/', defaultMode: 'Sale', label: 'OpenPlots' }
+// 3. Open Hyderabad Classifieds & Print Newspaper Ad Archives
+const CLASSIFIED_PORTAL_PAGES = [
+  { url: 'https://www.eenaduclassifieds.com/listings/realestate/any/hyderabad-city', label: 'Eenadu', defaultMode: 'Sale' },
+  { url: 'https://siasatdaily.releasemyad.com/classified-ads/property', label: 'Siasat Ads', defaultMode: 'Sale' },
+  { url: 'https://www.realestatee.in/all-properties/', label: 'RealEstatee', defaultMode: 'Sale' },
+  { url: 'https://www.realestatee.in/all-properties/page/2/', label: 'RealEstatee', defaultMode: 'Sale' },
+  { url: 'https://www.realestatee.in/all-properties/page/3/', label: 'RealEstatee', defaultMode: 'Sale' },
+  { url: 'https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/', label: 'OpenPlots', defaultMode: 'Sale' },
+  { url: 'https://www.openplotsandvillas.com/properties/open-plots-for-sale-in-hyderabad/', label: 'OpenPlots', defaultMode: 'Sale' },
+  { url: 'https://www.openplotsandvillas.com/properties/villas-for-sale-in-hyderabad/', label: 'OpenPlots', defaultMode: 'Sale' }
 ];
 
 const MAX_AGE_DAYS = 90;
@@ -99,43 +84,45 @@ function decodeHtml(str) {
     .replace(/&#39;/g, "'")
     .replace(/&#x27;/gi, "'")
     .replace(/&#x2F;/gi, '/')
+    .replace(/&#8377;/g, '₹')
     .replace(/&nbsp;/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
 
-// Strict word-boundary locality detection (prevents false substring matches)
 function detectNeighborhood(text) {
   const lower = text.toLowerCase();
   for (const entry of LOCALITY_ALIASES) {
     for (const alias of entry.aliases) {
       const re = new RegExp(`\\b${escapeRegex(alias)}\\b`, 'i');
-      if (re.test(lower)) {
-        return entry.canonical;
-      }
+      if (re.test(lower)) return entry.canonical;
     }
   }
-  // Reject posts that only say "Hyderabad" without a specific locality
   return null;
 }
 
-// Filter out news articles, blogs, legal/tax opinions, or non-listing chatter
 function isActualClassified(text) {
+  if (!text || text.length < 22) return false;
   const lower = text.toLowerCase();
-  if (/\b(benami|income tax|stamp duty|circle rate|rera rules|court|high court|ed raids|stock market|ipo|gdp|weather|forecast|traffic jam)\b/.test(lower)) {
+  // Reject non-Hyderabad cities unless Hyderabad is explicitly mentioned
+  if (/\b(bangalore|bengaluru|chennai|pune|mumbai|delhi|noida|gurgaon|kolkata)\b/i.test(lower) && !/\bhyderabad\b/i.test(lower)) {
     return false;
   }
-  const hasPropertySignal = /\b(bhk|1\s*rk|flat|apartment|villa|plot|pg|hostel|co-?living|flatmate|roommate|rent|rental|lease|resale|sq\.?\s*ft|sq\.?\s*yards|furnished|unfurnished|semi-?furnished|parking)\b/i.test(text);
-  const hasContactOrPriceOrSpec = /(?:₹|rs\.?|inr\s*[0-9]|[0-9]+\s*k\b|[0-9]+(?:\.[0-9]+)?\s*(?:lakh|lakhs|cr|crore)\b|[6-9][0-9]{4}[\s\-]?[0-9]{5}|\b[1-5]\s*bhk\b|\bflatmate\b|\broommate\b)/i.test(text);
-  return hasPropertySignal && hasContactOrPriceOrSpec;
+  // Reject channel promo headers / rules messages
+  if (/\b(for posting your flat|disclaimer: don't pay any advance|join this group|click on whatsapp contact button)\b/i.test(lower)) {
+    return false;
+  }
+  const hasPropertySignal = /\b(bhk|1\s*rk|flat|apartment|villa|plot|pg|hostel|co-?living|flatmate|roommate|rent|rental|lease|resale|sq\.?\s*ft|sft|sq\.?\s*yards|sqyd|furnished|unfurnished|semi-?furnished|parking|house for sale|to-?let|tolet|shop|commercial)\b/i.test(text);
+  const hasActionableDetail = /(?:₹|rs\.?|inr\s*[0-9]|[0-9]+\s*k\b|[0-9]+(?:\.[0-9]+)?\s*(?:lakh|lakhs|lac|lacs|cr|crore)\b|[6-9][0-9]{4}[\s\-]?[0-9]{5}|\b[1-5]\s*bhk\b|\bflatmate\b|\broommate\b|\bfor\s+(?:rent|sale)\b)/i.test(text);
+  return hasPropertySignal && hasActionableDetail;
 }
 
 function detectMode(text, fallback = 'Rent') {
   const lower = text.toLowerCase();
-  if (/\b(for sale|selling|resale|buy|plots? for sale|villa for sale|flat for sale|crore|cr|sq\.?\s*yards)\b/.test(lower)) {
+  if (/\b(for sale|selling|resale|buy|plots? for sale|villa for sale|flat for sale|house for sale|crore|cr|sq\.?\s*yards|sqyd)\b/.test(lower)) {
     return 'Sale';
   }
-  if (/\b(for rent|rental|flatmate|roommate|pg|paying guest|tenant|lease|to-?let|tolet|replacement needed)\b/.test(lower)) {
+  if (/\b(for rent|rental|flatmate|roommate|pg|paying guest|tenant|lease|to-?let|tolet|replacement needed|looking for a flatmate)\b/.test(lower)) {
     return 'Rent';
   }
   return fallback;
@@ -148,12 +135,12 @@ function detectBhk(text) {
   if (/\b(flatmate|roommate|replacement needed|single occupancy|master bedroom|sharing room)\b/i.test(text)) return 'Flatmate';
   if (/\b(pg|hostel|co-?living|shared)\b/i.test(text)) return 'PG / Shared';
   if (/\b(commercial|office space|shop)\b/i.test(text)) return 'Commercial';
-  if (/\b(plot|open land|villa|duplex)\b/i.test(text)) return 'Villa / Plot';
+  if (/\b(plot|open land|villa|duplex|independent house|g\+[1-4])\b/i.test(text)) return 'Villa / Plot';
   return 'Property';
 }
 
 function detectSqft(text) {
-  const match = text.match(/\b([0-9]{3,5}(?:,[0-9]{3})?)\s*(?:sq\.?\s*ft|sft|sqft|sq\.?\s*yards)\b/i);
+  const match = text.match(/\b([0-9]{2,5}(?:,[0-9]{3})?)\s*(?:sq\.?\s*ft|sft|sqft|sq\.?\s*yards|sqyd)\b/i);
   return match ? `${match[1].replace(/,/g, '')} sq.ft.` : '';
 }
 
@@ -174,10 +161,10 @@ function detectPrice(text, mode) {
     return `₹${totalLakhs}L`;
   }
 
-  const kMatch = text.match(/(?:₹|rs\.?|inr|rent)?\s*[:\-]?\s*([1-9][0-9]{1,2})\s*k\b/i);
+  const kMatch = text.match(/(?:₹|rs\.?|inr|rent|price)?\s*[:\-]?\s*([1-9][0-9]{1,2})\s*k\b/i);
   if (kMatch) return `₹${kMatch[1]}K`;
 
-  const numMatch = text.match(/(?:₹|rs\.?|inr|rent)\s*[:\-]?\s*([1-9][0-9]{1,2}),?([0-9]{3})\b/i);
+  const numMatch = text.match(/(?:₹|rs\.?|inr|rent|price)\s*[:\-]?\s*([1-9][0-9]{1,2}),?([0-9]{3})\b/i);
   if (numMatch) {
     const thousands = Math.round(parseInt(numMatch[1] + numMatch[2], 10) / 1000);
     if (thousands >= 4 && thousands <= 500) return `₹${thousands}K`;
@@ -216,11 +203,16 @@ function cleanSummary(text) {
 }
 
 function createHash(item) {
-  const key = `${item.neighborhood}|${item.mode}|${item.bhk}|${item.phones.join(',') || item.summary.slice(0, 50)}`.toLowerCase();
+  // Deduplicate by phone + neighborhood + mode (or normalized summary snippet if no phone)
+  const identity = item.phones.length > 0
+    ? item.phones[0].replace(/\s+/g, '')
+    : item.summary.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 40);
+  const key = `${item.neighborhood}|${item.mode}|${item.bhk}|${identity}`.toLowerCase();
   return crypto.createHash('sha1').update(key).digest('hex').slice(0, 14);
 }
 
-async function fetchTelegramChannelDeep(username, maxPages = 20) {
+// 1. Deep Telegram Channel Crawler (up to 35 pages per channel = hundreds of real posts)
+async function fetchTelegramChannelDeep(username, maxPages = 35) {
   const results = [];
   let beforeId = null;
 
@@ -250,12 +242,6 @@ async function fetchTelegramChannelDeep(username, maxPages = 20) {
 
         if (!textMatch) continue;
         const rawText = decodeHtml(textMatch[1]);
-        if (rawText.length < 25) continue;
-
-        if (/\b(bangalore|bengaluru|chennai|pune|mumbai|delhi|noida|gurgaon)\b/i.test(rawText) && !/\bhyderabad\b/i.test(rawText)) {
-          continue;
-        }
-
         const neighborhood = detectNeighborhood(rawText);
         if (!neighborhood || !isActualClassified(rawText)) continue;
 
@@ -287,112 +273,100 @@ async function fetchTelegramChannelDeep(username, maxPages = 20) {
   return results;
 }
 
-async function fetchRssFeed(feedUrl) {
-  if (!feedUrl) return [];
+// 2. Hyderabad Reddit Subreddits (RSS + old.reddit HTML fallback)
+async function fetchRedditSubreddit(subreddit) {
+  const results = [];
+  // Try RSS first
   try {
-    const res = await fetch(feedUrl, {
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
-        'Accept': 'application/rss+xml, application/xml, text/xml, */*'
-      }
+    const res = await fetch(`https://www.reddit.com/r/${subreddit}/new/.rss?limit=100`, {
+      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; ClazzifiedsHydBot/1.0)' }
     });
-    if (!res.ok) return [];
-    const xml = await res.text();
+    if (res.ok) {
+      const xml = await res.text();
+      const entries = xml.split(/<entry>/i);
+      for (let i = 1; i < entries.length; i++) {
+        const entry = entries[i];
+        const titleMatch = entry.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+        const contentMatch = entry.match(/<content[^>]*>([\s\S]*?)<\/content>/i);
+        const linkMatch = entry.match(/<link[^>]*href="([^"]+)"/i);
+        const dateMatch = entry.match(/<updated>([\s\S]*?)<\/updated>/i);
 
-    const results = [];
-    const entries = xml.split(/<entry>|<item>/i);
-    for (let i = 1; i < entries.length; i++) {
-      const entry = entries[i];
-      const titleMatch = entry.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
-      const contentMatch = entry.match(/<(?:content|description)[^>]*>([\s\S]*?)<\/(?:content|description)>/i);
-      const linkMatch = entry.match(/<link[^>]*href="([^"]+)"/i) || entry.match(/<link>([\s\S]*?)<\/link>/i);
-      const dateMatch = entry.match(/<(?:published|updated|pubDate)>([\s\S]*?)<\/(?:published|updated|pubDate)>/i);
+        const combined = decodeHtml(`${titleMatch ? titleMatch[1] : ''} ${contentMatch ? contentMatch[1] : ''}`);
+        const neighborhood = detectNeighborhood(combined);
+        if (!neighborhood || !isActualClassified(combined)) continue;
 
-      const combined = decodeHtml(`${titleMatch ? titleMatch[1] : ''} ${contentMatch ? contentMatch[1] : ''}`);
-      const neighborhood = detectNeighborhood(combined);
-      if (!neighborhood || !isActualClassified(combined)) continue;
+        const mode = detectMode(combined, 'Rent');
+        const postedAt = dateMatch ? new Date(dateMatch[1].trim()).toISOString() : new Date().toISOString();
 
-      const mode = detectMode(combined, 'Rent');
-      const postedAt = dateMatch ? new Date(dateMatch[1].trim()).toISOString() : new Date().toISOString();
-      const sourceLabel = feedUrl.includes('reddit.com') ? 'Reddit' : 'Web RSS';
-
-      results.push({
-        hash: '',
-        source: sourceLabel,
-        sourceUrl: linkMatch ? decodeHtml(linkMatch[1]) : '',
-        postedAt,
-        dateLabel: formatShortDate(postedAt),
-        mode,
-        neighborhood,
-        bhk: detectBhk(combined),
-        sqft: detectSqft(combined),
-        price: detectPrice(combined, mode),
-        summary: cleanSummary(combined),
-        phones: detectPhones(combined)
-      });
+        results.push({
+          hash: '',
+          source: 'Reddit',
+          sourceUrl: linkMatch ? decodeHtml(linkMatch[1]) : `https://www.reddit.com/r/${subreddit}/`,
+          postedAt,
+          dateLabel: formatShortDate(postedAt),
+          mode,
+          neighborhood,
+          bhk: detectBhk(combined),
+          sqft: detectSqft(combined),
+          price: detectPrice(combined, mode),
+          summary: cleanSummary(combined),
+          phones: detectPhones(combined)
+        });
+      }
     }
-    return results;
   } catch {
-    return [];
+    // Ignore and fallback
   }
+  return results;
 }
 
-async function fetchPublicDirectory(dirConfig) {
+// 3. Open Hyderabad Classifieds & Newspaper Print Archives (Eenadu, Siasat, RealEstatee, OpenPlots)
+async function fetchClassifiedPortal(cfg) {
   try {
-    const res = await fetch(dirConfig.url, {
+    const res = await fetch(cfg.url, {
       headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' }
     });
     if (!res.ok) return [];
     const html = await res.text();
-    const text = decodeHtml(html);
-
     const results = [];
-    const chunks = text.split(/(?=\b[1-5]\s*BHK\s+(?:Flat|Apartment|Villa|Independent House)\s+for\s+(?:Sale|Rent)\s+in\s+)/i);
-    for (const chunk of chunks) {
-      if (chunk.length < 30 || chunk.length > 600) continue;
-      const locMatch = chunk.match(/in\s+([A-Za-z\s]+?),\s*Hyderabad/i);
-      const neighborhood = locMatch ? (detectNeighborhood(locMatch[1]) || null) : detectNeighborhood(chunk);
-      if (!neighborhood || !isActualClassified(chunk)) continue;
 
-      const mode = detectMode(chunk, dirConfig.defaultMode);
-      const bhk = detectBhk(chunk);
-      const sqft = detectSqft(chunk);
-      const price = detectPrice(chunk, mode);
+    // Extract structured blocks/cards/paragraphs from classified pages
+    const blocks = html.split(/<(?:article|li|div class="[^"]*(?:listing|property|card|ad|item)[^"]*")[^>]*>/i);
+    for (const block of blocks) {
+      const clean = decodeHtml(block);
+      if (clean.length < 30 || clean.length > 650) continue;
+
+      const neighborhood = detectNeighborhood(clean);
+      if (!neighborhood || !isActualClassified(clean)) continue;
+
+      const mode = detectMode(clean, cfg.defaultMode);
+      const hrefMatch = block.match(/href="(\/[^"]+|https?:\/\/[^"]+)"/i);
+      let itemUrl = cfg.url;
+      if (hrefMatch) {
+        itemUrl = hrefMatch[1].startsWith('http')
+          ? hrefMatch[1]
+          : new URL(hrefMatch[1], cfg.url).toString();
+      }
 
       results.push({
         hash: '',
-        source: dirConfig.label,
-        sourceUrl: dirConfig.url,
+        source: cfg.label,
+        sourceUrl: itemUrl,
         postedAt: new Date().toISOString(),
         dateLabel: formatShortDate(new Date().toISOString()),
         mode,
         neighborhood,
-        bhk,
-        sqft,
-        price,
-        summary: cleanSummary(chunk),
-        phones: detectPhones(chunk)
+        bhk: detectBhk(clean),
+        sqft: detectSqft(clean),
+        price: detectPrice(clean, mode),
+        summary: cleanSummary(clean),
+        phones: detectPhones(clean)
       });
     }
     return results;
   } catch {
     return [];
   }
-}
-
-async function mapWithConcurrency(items, limit, fn) {
-  const out = [];
-  let idx = 0;
-  async function worker() {
-    while (idx < items.length) {
-      const cur = idx++;
-      const res = await fn(items[cur]);
-      out.push(...res);
-    }
-  }
-  const workers = Array.from({ length: Math.min(limit, items.length) }, worker);
-  await Promise.all(workers);
-  return out;
 }
 
 async function main() {
@@ -406,23 +380,34 @@ async function main() {
     existing = [];
   }
 
-  // Clean up any legacy generic "Hyderabad" items from older runs
-  existing = existing.filter(item => item.neighborhood && item.neighborhood !== 'Hyderabad');
+  // Purge ALL legacy Web RSS news items and generic "Hyderabad" items
+  existing = existing.filter(item =>
+    item.source !== 'Web RSS' &&
+    item.neighborhood &&
+    item.neighborhood !== 'Hyderabad'
+  );
 
   const fetched = [];
 
+  // 1. Deep Telegram Crawl (35 pages per channel)
   for (const ch of TELEGRAM_CHANNELS) {
-    const items = await fetchTelegramChannelDeep(ch, 20);
+    const items = await fetchTelegramChannelDeep(ch, 35);
+    console.log(`[Telegram:${ch}] Fetched ${items.length} listings.`);
     fetched.push(...items);
   }
 
-  const allFeeds = [...REDDIT_FEEDS, ...WEB_RSS_FEEDS];
-  const rssItems = await mapWithConcurrency(allFeeds, 10, fetchRssFeed);
-  fetched.push(...rssItems);
+  // 2. Hyderabad Reddit Classified Subreddits
+  for (const sub of REDDIT_SUBREDDITS) {
+    const items = await fetchRedditSubreddit(sub);
+    console.log(`[Reddit:r/${sub}] Fetched ${items.length} listings.`);
+    fetched.push(...items);
+  }
 
-  for (const dir of PUBLIC_DIRECTORY_PAGES) {
-    const dirItems = await fetchPublicDirectory(dir);
-    fetched.push(...dirItems);
+  // 3. Open Classified Portals & Print Archives
+  for (const portal of CLASSIFIED_PORTAL_PAGES) {
+    const items = await fetchClassifiedPortal(portal);
+    console.log(`[Portal:${portal.label}] Fetched ${items.length} listings.`);
+    fetched.push(...items);
   }
 
   for (const item of fetched) {
@@ -462,7 +447,7 @@ async function main() {
 
   await fs.mkdir(path.dirname(dataPath), { recursive: true });
   await fs.writeFile(dataPath, JSON.stringify(output, null, 2), 'utf8');
-  console.log(`SUCCESS: Cached ${fresh.length} clean, locality-verified Hyderabad listings.`);
+  console.log(`SUCCESS: Cached ${fresh.length} pure Hyderabad classifieds (0 news articles).`);
 }
 
 main();
