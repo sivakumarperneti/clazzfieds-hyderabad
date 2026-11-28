@@ -1,7 +1,7 @@
 {
   "city": "Hyderabad",
-  "updatedAt": "2026-11-28T15:00:21.281Z",
-  "totalCount": 12,
+  "updatedAt": "2026-11-28T15:12:28.972Z",
+  "totalCount": 19,
   "listings": [
     {
       "id": 1003,
@@ -56,6 +56,23 @@
       ]
     },
     {
+      "hash": "a92922961745",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1386",
+      "postedAt": "2026-11-26T06:32:42+00:00",
+      "dateLabel": "26 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "3 BHK Flat for Rent in Laxmi Nilayam, Madinaguda, Hyderabad NO BROKERAGE&;&; OWNER WHATSAPP 9581333327 Mr. Srinivas CLICK on th...",
+      "phones": [
+        "95813 33327"
+      ],
+      "id": 1020
+    },
+    {
       "hash": "90082df8950a",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1385",
@@ -66,28 +83,41 @@
       "bhk": "2 BHK",
       "sqft": "",
       "price": "₹32K",
-      "summary": "Female Flatmate needed in Ayappa Society, Madhapur NO BROKERAGE&;&; I am looking for a working female profession...",
+      "summary": "Female Flatmate needed in Ayappa Society, Madhapur NO BROKERAGE&;&; I am looking for a working female professional as a replace...",
       "phones": [
         "79781 94742"
       ],
       "id": 1012
     },
     {
-      "hash": "f47ec1b3a0df",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1384",
-      "postedAt": "2026-11-22T08:15:26+00:00",
-      "dateLabel": "22 Nov",
+      "hash": "117b89f85e90",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVGRLbDJnUDNZZS1TRFpuYVZzakd5ZlUwVG9idnVWU2pPQjhKNHZiUk5UTWlHOUJnb1NRck5sOTlmTWFfOFRhaEotOWV1LVk1aUtpczBqUVE0bUdNeE1vTkk1NEJKMWY3eGd1UGpzSFNyT1djQ1JIdThzTjZjd3RhTS1KODdoclp1dG1ROFR4WlNTdXh0ZFdfSGhfSFJsR19jVFRpc2tscVh2NWlyMnF5ejBTM2pjd0w2c1NFLWUyQnNwMHBiTUVTUkY3RXA0b3dVc2MzaWZRN3dSQzZ2eFVTWtIB5gFBVV95cUxOMWRfNU1ZYjFVVFhVTEJIV05CdmtuQkhMQW9QRmRQZXN6VU9xTFBCSGJfOThXRjhVUGRRb1k2TEhBaXYzNUsyRFhZQ2dlelZUZm1YN0VHdm1ZUTluekVwM0FEdTJqQ2Y2N09yWExDQjlWLW9PQU4wTHZ1ZmwwZUlzNjlEVHdCWHREVGtzb3hpNzdQTTMwcVB1N3RBanpYUjZkeTBhMGhLNmdMUjdUU0RmeF9aVW9GMTBVRXFEU2NlbDVtQWstZy1WQmFNMkZnQ1VRTk5fTHlHbmFqcHF3ZmtoVHVHdzlpQQ?oc=5",
+      "postedAt": "2026-11-23T02:27:00.000Z",
+      "dateLabel": "23 Nov",
       "mode": "Rent",
-      "neighborhood": "Kukatpally",
-      "bhk": "PG / Shared",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "PG for Rent for Males in Kukatpally, Hyderabad NO BROKERAGE&;&; OWNER WHATSAPP 9391756155 Mr. Ajit Chander Dembl...",
-      "phones": [
-        "93917 56155"
-      ],
-      "id": 1011
+      "summary": "I-T BPU attaches Hyderabad property, rent in ‘gold man’ family benami probe - The Times of India <a href=\" target=\"_blank\">I-T...",
+      "phones": [],
+      "id": 1019
+    },
+    {
+      "hash": "48a0b1fc5c39",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1381",
+      "postedAt": "2026-11-18T08:33:58+00:00",
+      "dateLabel": "18 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "How to find male Flatmates in Hyderabad WATCH this You Tube video to know Link below, please like, comment and share the video&;&;",
+      "phones": [],
+      "id": 1018
     },
     {
       "hash": "254e3d86240c",
@@ -100,7 +130,7 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "3 BHK FULLY FURNISHED FLAT FOR RENT IN SRIVEN RESIDENCY, BALAJI LAYOUT, GAJULARAMARAM, KUKATPALLY, HYDERABAD NO...",
+      "summary": "3 BHK FULLY FURNISHED FLAT FOR RENT IN SRIVEN RESIDENCY, BALAJI LAYOUT, GAJULARAMARAM, KUKATPALLY, HYDERABAD NO BROKERAGE&;&; O...",
       "phones": [
         "98857 16574"
       ],
@@ -117,7 +147,7 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "₹1L",
-      "summary": "*Gated Community* / *No Brokers* / *Premium Interiors* *Panaromic Lawn View - East Facing with Blissful morning...",
+      "summary": "*Gated Community* / *No Brokers* / *Premium Interiors* *Panaromic Lawn View - East Facing with Blissful morning Sunrise* NO BRO...",
       "phones": [
         "93917 56155"
       ],
@@ -134,7 +164,7 @@
       "bhk": "Property",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "One Fully Furnished Room with AC available for Rent in Kondapur, Jubilee Gardens, Hyderabad NO BROKERAGE&;&; MES...",
+      "summary": "One Fully Furnished Room with AC available for Rent in Kondapur, Jubilee Gardens, Hyderabad NO BROKERAGE&;&; MESSAGE ON WHATSAP...",
       "phones": [
         "89783 77249"
       ],
@@ -151,11 +181,28 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "3 BHK House for Rent in Sardar Patel Nagar, Kukatpally, Hyderabad NO BROKERAGE&;&; BROKERS/ AGENTS WILL BE BLOCK...",
+      "summary": "3 BHK House for Rent in Sardar Patel Nagar, Kukatpally, Hyderabad NO BROKERAGE&;&; BROKERS/ AGENTS WILL BE BLOCKED&;&; OWNER WH...",
       "phones": [
         "73375 39399"
       ],
       "id": 1007
+    },
+    {
+      "hash": "672308c05d89",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1375",
+      "postedAt": "2026-11-12T09:28:25+00:00",
+      "dateLabel": "12 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "2 BHK Flat for Rent in Pragathi Nagar, Hyderabad NO BROKERAGE&;&; MESSAGE ON WHATSAPP FOR COMPLETE DETAILS BY CLICKING ANYWHERE...",
+      "phones": [
+        "90633 85342"
+      ],
+      "id": 1017
     },
     {
       "hash": "ef7191468788",
@@ -168,7 +215,7 @@
       "bhk": "3 BHK",
       "sqft": "640 sq.ft.",
       "price": "Ask Rent",
-      "summary": "3 BHK PARTIALLY FURNISHED FLAT FOR RENT – KUKATPALLY Kukatpally NO BROKERAGE&;&; CONTACT WHATSAPP 9392523129 3 B...",
+      "summary": "3 BHK PARTIALLY FURNISHED FLAT FOR RENT – KUKATPALLY Kukatpally NO BROKERAGE&;&; CONTACT WHATSAPP 9392523129 3 BHK | 1,640 Sq....",
       "phones": [
         "93925 23129",
         "90140 13767"
@@ -186,7 +233,7 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "₹25K",
-      "summary": "2 Female Flatmates needed in a Fully furnished 3 BHK Flat in Golf edge Nanakramguda, Gachibowli, Hyderabad FULLY...",
+      "summary": "2 Female Flatmates needed in a Fully furnished 3 BHK Flat in Golf edge Nanakramguda, Gachibowli, Hyderabad FULLY FURNISHED ONLY...",
       "phones": [
         "99899 33701"
       ],
@@ -203,11 +250,75 @@
       "bhk": "Flatmate",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "Male Flatmate needed in a Penthouse in Kondapur, Hyderabad NO BROKERAGE&;&; EXACT ADDRESS: Location : H.No 4, SR...",
+      "summary": "Male Flatmate needed in a Penthouse in Kondapur, Hyderabad NO BROKERAGE&;&; EXACT ADDRESS: Location : H.No 4, SRI SAPPHIRE,PLOT...",
       "phones": [
         "87945 50541"
       ],
       "id": 1004
+    },
+    {
+      "hash": "2c39f8d4a6ba",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1368",
+      "postedAt": "2026-11-07T03:09:18+00:00",
+      "dateLabel": "7 Nov",
+      "mode": "Rent",
+      "neighborhood": "Yousufguda",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Female Flatmate needed in a 3 BHK Fully Furnished Flat in Srinagar Colony, Yousufguda (5.5 kms from DE Shaw Office), Hyderabad...",
+      "phones": [],
+      "id": 1016
+    },
+    {
+      "hash": "a1bc222596f8",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1367",
+      "postedAt": "2026-11-06T16:19:56+00:00",
+      "dateLabel": "6 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "Flatmate",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Female Flatmate needed for Single Occupancy in Kondapur, Hyderabad NO BROKERAGE&;&; ONLY FOR FEMALE&;&; CLICK on the LINK BELOW...",
+      "phones": [],
+      "id": 1015
+    },
+    {
+      "hash": "d9063f2f300d",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1366",
+      "postedAt": "2026-11-04T12:20:07+00:00",
+      "dateLabel": "4 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹27K",
+      "summary": "PREMIUM PRIVATE ROOMS FOR RENT – MANIKONDA (LUXURY DUPLEX FLAT) NO BROKERAGE&;&; OWNER WHATSAPP 8091180955 Mr. Surya Location:...",
+      "phones": [
+        "80911 80955"
+      ],
+      "id": 1014
+    },
+    {
+      "hash": "a272ee795731",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1364",
+      "postedAt": "2026-10-31T07:48:50+00:00",
+      "dateLabel": "31 Oct",
+      "mode": "Rent",
+      "neighborhood": "Begumpet",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "2 BHK Flat for Rent in Begumpet Bharamwari Lane no 1 Meher Apartment near shivam medical, Hyderabad NO BROKERAGE&;&; OWNER WHAT...",
+      "phones": [
+        "87895 37152"
+      ],
+      "id": 1013
     }
   ]
 }
