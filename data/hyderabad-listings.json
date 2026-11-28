@@ -1,0 +1,52 @@
+{
+  "city": "Hyderabad",
+  "updatedAt": "2026-11-28T14:40:00.000Z",
+  "totalCount": 3,
+  "listings": [
+    {
+      "id": 1003,
+      "hash": "seed001",
+      "source": "Direct",
+      "sourceUrl": "",
+      "postedAt": "2026-11-28T10:00:00.000Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "2 BHK",
+      "sqft": "1250 sq.ft.",
+      "price": "₹32K",
+      "summary": "2nd floor, lift, semi-furnished, covered car park, near Botanical Garden",
+      "phones": ["98490 12345"]
+    },
+    {
+      "id": 1002,
+      "hash": "seed002",
+      "source": "Direct",
+      "sourceUrl": "",
+      "postedAt": "2026-11-28T09:15:00.000Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "1680 sq.ft.",
+      "price": "₹48K",
+      "summary": "Gated community, clubhouse, 100% power backup, 5 mins to Financial District",
+      "phones": ["99891 54321", "91210 98765"]
+    },
+    {
+      "id": 1001,
+      "hash": "seed003",
+      "source": "Direct",
+      "sourceUrl": "",
+      "postedAt": "2026-11-27T18:30:00.000Z",
+      "dateLabel": "27 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kukatpally",
+      "bhk": "2 BHK",
+      "sqft": "1140 sq.ft.",
+      "price": "₹78L",
+      "summary": "East facing, HMDA approved, 1st floor, walkable to KPHB Metro station",
+      "phones": ["90001 22334"]
+    }
+  ]
+}

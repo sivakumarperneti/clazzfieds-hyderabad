@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CLAZZIFIEDS HYDERABAD — Real Estate & Rentals</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f3f4f6; }
+    .leaflet-control-zoom { display: none !important; }
+    .area-label {
+      background: rgba(255,255,255,0.92);
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #0b2c59;
+      white-space: nowrap;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+      cursor: pointer;
+    }
+    .area-label.active {
+      background: #0b2c59;
+      color: #ffffff;
+      border-color: #0b2c59;
+    }
+  </style>
+</head>
+<body class="max-w-md mx-auto bg-white min-h-screen shadow-sm border-x border-gray-200">
+
+  <!-- TOP HEADER -->
+  <header class="bg-[#0b2c59] text-white px-4 py-3 flex items-center justify-between sticky top-0 z-30">
+    <div class="flex items-center gap-2.5 cursor-pointer" onclick="resetFilters()">
+      <div class="w-7 h-7 border-2 border-white flex items-end justify-start p-0.5">
+        <div class="w-3 h-3 bg-white"></div>
+      </div>
+      <div>
+        <div class="font-extrabold tracking-wider text-base leading-none">CLAZZIFIEDS</div>
+        <div class="text-[9px] tracking-[0.28em] text-blue-200 font-semibold mt-0.5">HYDERABAD</div>
+      </div>
+    </div>
+    <div class="flex items-center gap-2">
+      <button onclick="openPostModal()" class="text-xs bg-white/15 hover:bg-white/25 px-2.5 py-1 rounded font-semibold">+ Post</button>
+      <button onclick="toggleInfoBanner()" class="p-1.5 hover:bg-white/10 rounded" title="Info">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- INFO BANNER (Hidden by default) -->
+  <div id="infoBanner" class="hidden bg-blue-50 border-b border-blue-200 px-4 py-2.5 text-xs text-slate-700">
+    <div class="flex justify-between items-center">
+      <span>Auto-cached hourly from public Hyderabad feeds.</span>
+      <span id="lastUpdatedText" class="font-semibold text-[#0b2c59]"></span>
+    </div>
+  </div>
+
+  <!-- FILTER BAR -->
+  <div class="px-3 py-2.5 bg-white border-b border-gray-200 flex items-center gap-2">
+    <div class="inline-flex rounded border border-gray-300 overflow-hidden text-xs font-semibold">
+      <button id="btnRent" onclick="setMode('Rent')" class="px-3.5 py-1.5 bg-[#0f52ba] text-white">Rent</button>
+      <button id="btnSale" onclick="setMode('Sale')" class="px-3.5 py-1.5 bg-gray-100 text-gray-700">Sale</button>
+    </div>
+    <button onclick="toggleMoreFilters()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-gray-300 text-xs font-semibold text-gray-700 bg-white hover:bg-gray-50">
+      <span>⚙ More</span>
+    </button>
+    <input id="searchInput" oninput="renderListings()" type="text" placeholder="Area, BHK..." class="ml-auto w-32 sm:w-40 text-xs border border-gray-300 rounded px-2.5 py-1.5 focus:outline-none focus:border-[#0f52ba]" />
+  </div>
+
+  <!-- MORE FILTERS DRAWER -->
+  <div id="moreFilters" class="hidden px-3 py-2.5 bg-slate-50 border-b border-gray-200 flex flex-wrap gap-2 text-xs">
+    <select id="bhkFilter" onchange="renderListings()" class="border border-gray-300 rounded px-2 py-1 bg-white">
+      <option value="">All BHK / Types</option>
+      <option value="1 BHK">1 BHK</option>
+      <option value="2 BHK">2 BHK</option>
+      <option value="3 BHK">3 BHK</option>
+      <option value="Flatmate">Flatmate</option>
+      <option value="Commercial">Commercial</option>
+      <option value="Villa / Plot">Villa / Plot</option>
+    </select>
+    <label class="inline-flex items-center gap-1 px-2 py-1 bg-white border border-gray-300 rounded cursor-pointer">
+      <input type="checkbox" id="savedOnly" onchange="renderListings()" />
+      <span>Saved only</span>
+    </label>
+    <button onclick="resetFilters()" class="ml-auto text-[#0f52ba] font-semibold">Reset</button>
+  </div>
+
+  <!-- COMPACT MAP -->
+  <div class="relative border-b border-gray-200">
+    <div id="map" class="h-36 w-full z-10"></div>
+    <div class="absolute top-2 right-2 z-20 flex flex-col bg-white border border-gray-300 rounded shadow-sm overflow-hidden">
+      <button onclick="map.zoomIn()" class="w-7 h-7 font-bold text-gray-700 hover:bg-gray-100 border-b border-gray-200">+</button>
+      <button onclick="map.zoomOut()" class="w-7 h-7 font-bold text-gray-700 hover:bg-gray-100">−</button>
+    </div>
+  </div>
+
+  <!-- STATUS COUNT BAR -->
+  <div class="px-3 py-2 bg-white border-b border-gray-200 flex items-center justify-between text-xs">
+    <div class="font-bold text-gray-900">
+      <span id="activeAreaLabel">All neighborhoods</span> · <span id="listingCount">0 listings</span>
+    </div>
+    <button id="clearAreaBtn" onclick="selectArea('')" class="hidden text-[#0f52ba] font-semibold">Show all</button>
+  </div>
+
+  <!-- LISTINGS FEED -->
+  <main id="listingsContainer" class="divide-y divide-gray-200"></main>
+
+  <!-- POST MODAL -->
+  <div id="postModal" class="hidden fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-lg max-w-sm w-full p-4 shadow-xl">
+      <div class="flex justify-between items-center border-b pb-2 mb-3">
+        <h3 class="font-bold text-sm text-[#0b2c59]">Post Hyderabad Classified</h3>
+        <button onclick="closePostModal()" class="text-gray-400 hover:text-gray-700 font-bold">✕</button>
+      </div>
+      <form onsubmit="submitListing(event)" class="space-y-2.5 text-xs">
+        <div class="grid grid-cols-2 gap-2">
+          <select id="pMode" class="border rounded p-2">
+            <option value="Rent">Rent</option>
+            <option value="Sale">Sale</option>
+          </select>
+          <input id="pArea" required placeholder="Neighborhood (e.g. Kondapur)" class="border rounded p-2" />
+        </div>
+        <div class="grid grid-cols-3 gap-2">
+          <input id="pBhk" required placeholder="2 BHK" class="border rounded p-2" />
+          <input id="pSqft" placeholder="1200 sq.ft." class="border rounded p-2" />
+          <input id="pPrice" required placeholder="₹35K" class="border rounded p-2" />
+        </div>
+        <input id="pDesc" required placeholder="Floor, parking, furnishing, metro proximity..." class="w-full border rounded p-2" />
+        <input id="pPhone" required placeholder="Mobile number (e.g. 98490 12345)" class="w-full border rounded p-2" />
+        <button type="submit" class="w-full bg-[#0b2c59] text-white font-bold py-2 rounded">Publish to Feed</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    let currentMode = 'Rent';
+    let selectedArea = '';
+    let savedIds = JSON.parse(localStorage.getItem('hyd_saved_ids') || '[]');
+    let listings = [
+      { id: 1003, date: '28 Nov', neighborhood: 'Kondapur', mode: 'Rent', bhk: '2 BHK', sqft: '1250 sq.ft.', price: '₹32K', desc: '2nd floor, lift, semi-furnished, covered car park, near Botanical Garden', phones: ['98490 12345'], source: 'Direct', sourceUrl: '' },
+      { id: 1002, date: '28 Nov', neighborhood: 'Gachibowli', mode: 'Rent', bhk: '3 BHK', sqft: '1680 sq.ft.', price: '₹48K', desc: 'Gated community, clubhouse, 100% power backup, 5 mins to Financial District', phones: ['99891 54321'], source: 'Direct', sourceUrl: '' },
+      { id: 1001, date: '27 Nov', neighborhood: 'Kukatpally', mode: 'Sale', bhk: '2 BHK', sqft: '1140 sq.ft.', price: '₹78L', desc: 'East facing, HMDA approved, 1st floor, walkable to KPHB Metro station', phones: ['90001 22334'], source: 'Direct', sourceUrl: '' }
+    ];
+
+    // Initialize Leaflet Map centered on Hyderabad
+    const map = L.map('map', { zoomControl: false, attributionControl: false }).setView([17.435, 78.415], 11);
+    L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_nolabels/{z}/{x}/{y}{r}.png', { maxZoom: 18 }).addTo(map);
+
+    const areas = [
+      { name: 'Gachibowli', coords: [17.4401, 78.3489] },
+      { name: 'Kondapur', coords: [17.4622, 78.3568] },
+      { name: 'Madhapur', coords: [17.4483, 78.3915] },
+      { name: 'Kukatpally', coords: [17.4948, 78.3996] },
+      { name: 'Miyapur', coords: [17.4968, 78.3614] },
+      { name: 'Manikonda', coords: [17.4058, 78.3827] },
+      { name: 'Kokapet', coords: [17.3924, 78.3321] },
+      { name: 'Banjara Hills', coords: [17.4126, 78.4392] },
+      { name: 'Begumpet', coords: [17.4447, 78.4664] },
+      { name: 'LB Nagar', coords: [17.3457, 78.5522] },
+      { name: 'Uppal', coords: [17.3984, 78.5583] }
+    ];
+
+    const markers = {};
+    areas.forEach(a => {
+      const icon = L.divIcon({
+        className: '',
+        html: `<div class="area-label" id="lbl-${a.name.replace(/\s+/g,'')}">${a.name}</div>`,
+        iconSize: [80, 20],
+        iconAnchor: [40, 10]
+      });
+      const m = L.marker(a.coords, { icon }).addTo(map);
+      m.on('click', () => selectArea(selectedArea === a.name ? '' : a.name));
+      markers[a.name] = m;
+    });
+
+    function selectArea(area) {
+      selectedArea = area;
+      document.querySelectorAll('.area-label').forEach(el => el.classList.remove('active'));
+      if (area) {
+        const el = document.getElementById('lbl-' + area.replace(/\s+/g, ''));
+        if (el) el.classList.add('active');
+        document.getElementById('activeAreaLabel').textContent = area;
+        document.getElementById('clearAreaBtn').classList.remove('hidden');
+      } else {
+        document.getElementById('activeAreaLabel').textContent = 'All neighborhoods';
+        document.getElementById('clearAreaBtn').classList.add('hidden');
+      }
+      renderListings();
+    }
+
+    function setMode(mode) {
+      currentMode = mode;
+      document.getElementById('btnRent').className = mode === 'Rent' ? 'px-3.5 py-1.5 bg-[#0f52ba] text-white' : 'px-3.5 py-1.5 bg-gray-100 text-gray-700';
+      document.getElementById('btnSale').className = mode === 'Sale' ? 'px-3.5 py-1.5 bg-[#0f52ba] text-white' : 'px-3.5 py-1.5 bg-gray-100 text-gray-700';
+      renderListings();
+    }
+
+    function toggleMoreFilters() {
+      document.getElementById('moreFilters').classList.toggle('hidden');
+    }
+
+    function toggleInfoBanner() {
+      document.getElementById('infoBanner').classList.toggle('hidden');
+    }
+
+    function resetFilters() {
+      selectedArea = '';
+      document.getElementById('searchInput').value = '';
+      document.getElementById('bhkFilter').value = '';
+      document.getElementById('savedOnly').checked = false;
+      selectArea('');
+    }
+
+    function toggleSave(id) {
+      if (savedIds.includes(id)) savedIds = savedIds.filter(x => x !== id);
+      else savedIds.push(id);
+      localStorage.setItem('hyd_saved_ids', JSON.stringify(savedIds));
+      renderListings();
+    }
+
+    function shareItem(item) {
+      const text = `#${item.id} ${item.neighborhood} · ${item.bhk} · ${item.price} — ${item.desc} (${item.phones.join(' / ') || item.sourceUrl})`;
+      if (navigator.share) navigator.share({ title: 'Clazzifieds Hyderabad', text });
+      else { navigator.clipboard.writeText(text); alert('Listing copied to clipboard!'); }
+    }
+
+    function renderListings() {
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      const bhk = document.getElementById('bhkFilter').value;
+      const savedOnly = document.getElementById('savedOnly').checked;
+
+      const filtered = listings.filter(item => {
+        if (item.mode !== currentMode) return false;
+        if (selectedArea && item.neighborhood.toLowerCase() !== selectedArea.toLowerCase()) return false;
+        if (bhk && item.bhk !== bhk) return false;
+        if (savedOnly && !savedIds.includes(item.id)) return false;
+        if (q && !`${item.neighborhood} ${item.bhk} ${item.desc} ${item.price}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      document.getElementById('listingCount').textContent = `${filtered.length} listing${filtered.length === 1 ? '' : 's'}`;
+      const container = document.getElementById('listingsContainer');
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<div class="p-8 text-center text-xs text-gray-500">No matching listings found. Try clearing filters.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(item => {
+        const isSaved = savedIds.includes(item.id);
+        const primaryPhone = (item.phones && item.phones[0]) ? item.phones[0].replace(/\s+/g, '') : '';
+        const waUrl = primaryPhone
+          ? `https://wa.me/91${primaryPhone}?text=${encodeURIComponent(`Hi, inquiring about #${item.id} (${item.bhk} in ${item.neighborhood} for ${item.price}) on Clazzifieds Hyderabad.`)}`
+          : (item.sourceUrl || '#');
+
+        const phoneHtml = (item.phones && item.phones.length > 0)
+          ? item.phones.map(p => `<a href="tel:+91${p.replace(/\s+/g,'')}" class="hover:underline">${p}</a>`).join(' / ')
+          : (item.sourceUrl ? `<a href="${item.sourceUrl}" target="_blank" rel="noopener" class="text-[#0f52ba] underline">View ${item.source || 'Source'} Post ↗</a>` : 'Contact via Source');
+
+        return `
+          <article class="px-3.5 py-3 hover:bg-slate-50 transition-colors">
+            <div class="flex items-baseline justify-between gap-2 text-xs">
+              <div class="truncate">
+                <span class="text-gray-400">#${item.id} · ${item.date}</span>
+                <span class="font-bold text-gray-900 ml-1">${item.neighborhood}</span>
+                <span class="text-gray-600">· ${item.bhk}${item.sqft ? ' · ' + item.sqft : ''}</span>
+              </div>
+              <div class="font-extrabold text-sm text-gray-900 shrink-0">${item.price}</div>
+            </div>
+            <p class="text-xs text-gray-700 mt-1 leading-snug">${item.desc}</p>
+            <div class="flex items-center justify-between mt-2">
+              <div class="text-xs font-bold text-gray-900 tracking-wide">${phoneHtml}</div>
+              <div class="flex items-center gap-1.5">
+                <a href="${waUrl}" target="_blank" rel="noopener" title="WhatsApp / Open" class="w-7 h-7 border border-gray-300 rounded flex items-center justify-center text-green-600 hover:bg-green-50 text-xs font-bold">WA</a>
+                <button onclick='shareItem(${JSON.stringify(item).replace(/'/g, "&#39;")})' title="Share" class="w-7 h-7 border border-gray-300 rounded flex items-center justify-center text-gray-600 hover:bg-gray-100 text-xs">➤</button>
+                <button onclick="toggleSave(${item.id})" title="Save" class="w-7 h-7 border ${isSaved ? 'border-[#0b2c59] bg-blue-50 text-[#0b2c59]' : 'border-gray-300 text-gray-500'} rounded flex items-center justify-center text-xs">⚑</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openPostModal() { document.getElementById('postModal').classList.remove('hidden'); }
+    function closePostModal() { document.getElementById('postModal').classList.add('hidden'); }
+
+    function submitListing(e) {
+      e.preventDefault();
+      const newId = listings.reduce((m, x) => Math.max(m, x.id), 1000) + 1;
+      listings.unshift({
+        id: newId,
+        date: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }),
+        neighborhood: document.getElementById('pArea').value.trim(),
+        mode: document.getElementById('pMode').value,
+        bhk: document.getElementById('pBhk').value.trim(),
+        sqft: document.getElementById('pSqft').value.trim(),
+        price: document.getElementById('pPrice').value.trim(),
+        desc: document.getElementById('pDesc').value.trim(),
+        phones: [document.getElementById('pPhone').value.trim()],
+        source: 'Direct',
+        sourceUrl: ''
+      });
+      closePostModal();
+      e.target.reset();
+      renderListings();
+    }
+
+    async function loadCachedListings() {
+      try {
+        const res = await fetch('./data/hyderabad-listings.json?t=' + Date.now());
+        if (!res.ok) return;
+        const payload = await res.json();
+        if (payload.updatedAt) {
+          document.getElementById('lastUpdatedText').textContent = 'Updated: ' + new Date(payload.updatedAt).toLocaleString();
+        }
+        if (Array.isArray(payload.listings) && payload.listings.length > 0) {
+          listings = payload.listings.map(item => ({
+            id: item.id,
+            date: item.dateLabel,
+            neighborhood: item.neighborhood,
+            mode: item.mode,
+            bhk: item.bhk,
+            sqft: item.sqft,
+            price: item.price,
+            desc: item.summary,
+            phones: item.phones || [],
+            source: item.source,
+            sourceUrl: item.sourceUrl
+          }));
+          renderListings();
+        }
+      } catch (err) {
+        console.warn('Using fallback seed listings:', err);
+      }
+    }
+
+    renderListings();
+    loadCachedListings();
+  </script>
+</body>
+</html>
