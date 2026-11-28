@@ -1,8 +1,1178 @@
 {
   "city": "Hyderabad",
-  "updatedAt": "2026-11-28T15:22:07.181Z",
-  "totalCount": 51,
+  "updatedAt": "2026-11-28T15:28:00.164Z",
+  "totalCount": 203,
   "listings": [
+    {
+      "hash": "6a7935f3b37ab1",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.715Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Kondapur, Hyderabad - Kondapur, Hyderabad\\\",\\\"className\\\":\\\"h-40 w-full object-cover transition-transform duration...",
+      "phones": [
+        "79506 04766"
+      ],
+      "id": 1205
+    },
+    {
+      "hash": "517a7372d2e8c8",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.715Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Kondapur, Hyderabad photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}],[\\\"$\\\",\\\"$L19\\\",...",
+      "phones": [
+        "79506 04778"
+      ],
+      "id": 1204
+    },
+    {
+      "hash": "f4b535b4c474bd",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.715Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Nandigaon",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Nandigaon, Hyderabad – Tranquillo Aura photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]...",
+      "phones": [
+        "79505 96361"
+      ],
+      "id": 1203
+    },
+    {
+      "hash": "8eaed47984de33",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.715Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Nandigaon",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Nandigaon, Hyderabad – Tranquillo Aura photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]...",
+      "phones": [
+        "79505 96392"
+      ],
+      "id": 1202
+    },
+    {
+      "hash": "5683a98306bb0e",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.714Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Miyapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Miyapur, Hyderabad – Candeur Twins photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}],[...",
+      "phones": [
+        "79507 44952"
+      ],
+      "id": 1201
+    },
+    {
+      "hash": "2b423a24d428c2",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.714Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Kokapet, Hyderabad – Fortune Greenspace Celestial photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full objec...",
+      "phones": [
+        "79507 38890"
+      ],
+      "id": 1200
+    },
+    {
+      "hash": "f60f65b9fb4d8d",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.714Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Kokapet, Hyderabad – Fortune Greenspace Celestial photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full objec...",
+      "phones": [
+        "79507 38921"
+      ],
+      "id": 1199
+    },
+    {
+      "hash": "4b01eee87db4d0",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.714Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Gachibowli",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Nallagandla Kanchi Gachibowli Rd, Hyderabad photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cove...",
+      "phones": [
+        "79507 22472"
+      ],
+      "id": 1198
+    },
+    {
+      "hash": "b4e995ec85688a",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.714Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Gachibowli",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Nallagandla Kanchi Gachibowli Rd, Hyderabad photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cove...",
+      "phones": [
+        "79507 22495"
+      ],
+      "id": 1197
+    },
+    {
+      "hash": "7c6af770585d34",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.714Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Tellapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Tellapur, Hyderabad - Tellapur, Hyderabad\\\",\\\"className\\\":\\\"h-40 w-full object-cover transition-transform duration...",
+      "phones": [
+        "79507 11066"
+      ],
+      "id": 1196
+    },
+    {
+      "hash": "76ba30e856e848",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.714Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Tellapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Tellapur, Hyderabad photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}],[\\\"$\\\",\\\"$L19\\\",...",
+      "phones": [
+        "79507 11077"
+      ],
+      "id": 1195
+    },
+    {
+      "hash": "386e53196737a4",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.714Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Tellapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Tellapur, Hyderabad photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}],[\\\"$\\\",\\\"$L19\\\",...",
+      "phones": [
+        "79507 11082"
+      ],
+      "id": 1194
+    },
+    {
+      "hash": "aea7f1f6b3a9ee",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.714Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Alkapur Township",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Alkapur Township, Hyderabad photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}],[\\\"$\\\",\\...",
+      "phones": [
+        "79507 03970"
+      ],
+      "id": 1193
+    },
+    {
+      "hash": "dda55403599c20",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.714Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kompally",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Kompally, Hyderabad – Lake Way Golden Homes photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cove...",
+      "phones": [
+        "79506 97020"
+      ],
+      "id": 1192
+    },
+    {
+      "hash": "d5f0a2e51b8807",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.714Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kompally",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Kompally, Hyderabad – Lake Way Golden Homes photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cove...",
+      "phones": [
+        "79506 97041"
+      ],
+      "id": 1191
+    },
+    {
+      "hash": "6a2019c71ee95e",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.714Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kompally",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Kompally, Hyderabad – Om Sree Gallaxy photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}...",
+      "phones": [
+        "79506 79061"
+      ],
+      "id": 1190
+    },
+    {
+      "hash": "11e97eade93886",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.714Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Uppal",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Uppal, Hyderabad - Uppal, Hyderabad\\\",\\\"className\\\":\\\"h-40 w-full object-cover transition-transform duration-300 g...",
+      "phones": [
+        "79506 18306"
+      ],
+      "id": 1189
+    },
+    {
+      "hash": "6757601511f792",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.714Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Uppal",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Uppal, Hyderabad photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}],[\\\"$\\\",\\\"$L19\\\",\\\"6...",
+      "phones": [
+        "79506 18314"
+      ],
+      "id": 1188
+    },
+    {
+      "hash": "32be7847fdad1a",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.713Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Gachibowli, Hyderabad – Niharika Skyline photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"...",
+      "phones": [
+        "79509 09869"
+      ],
+      "id": 1187
+    },
+    {
+      "hash": "7c2bd27b5200d1",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.713Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Uppal",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Uppal, Hyderabad – Sukhii Sree Sumeru photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}...",
+      "phones": [
+        "79509 00645"
+      ],
+      "id": 1186
+    },
+    {
+      "hash": "cb42ebce9bf002",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.713Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Uppal",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Uppal, Hyderabad – Sukhii Sree Sumeru photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}...",
+      "phones": [
+        "79509 00856"
+      ],
+      "id": 1185
+    },
+    {
+      "hash": "51c4903ceea985",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.713Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Tellapur",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Tellapur, Hyderabad – Visions Arsha photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}],...",
+      "phones": [
+        "79508 94052"
+      ],
+      "id": 1184
+    },
+    {
+      "hash": "98e104e34a25ba",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.713Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Tellapur",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Tellapur, Hyderabad – Visions Arsha photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}],...",
+      "phones": [
+        "79508 94068"
+      ],
+      "id": 1183
+    },
+    {
+      "hash": "1d81f8a9055509",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.713Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Nalagandla",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Nalagandla, Hyderabad – DSR Park Ridge photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]...",
+      "phones": [
+        "79508 21229"
+      ],
+      "id": 1182
+    },
+    {
+      "hash": "2282d5de4e76b8",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.713Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Nalagandla",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Nalagandla, Hyderabad – DSR Park Ridge photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]...",
+      "phones": [
+        "79508 21233"
+      ],
+      "id": 1181
+    },
+    {
+      "hash": "6ffbd5e2aecf43",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.713Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Uppal",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Uppal Main Road, Hyderabad – TNR Phool Deep Greens photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full obje...",
+      "phones": [
+        "79508 10804"
+      ],
+      "id": 1180
+    },
+    {
+      "hash": "40cf730c772bec",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.713Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Uppal",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Uppal Main Road, Hyderabad – TNR Phool Deep Greens photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full obje...",
+      "phones": [
+        "79508 10810"
+      ],
+      "id": 1179
+    },
+    {
+      "hash": "f065881f5f83f0",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.713Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Adibatla",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Adibatla, Hyderabad - Adibatla, Hyderabad\\\",\\\"className\\\":\\\"h-40 w-full object-cover transition-transform duration...",
+      "phones": [
+        "79508 05023"
+      ],
+      "id": 1178
+    },
+    {
+      "hash": "94661662e06c3e",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.713Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kowkoor",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Kowkoor, Hyderabad – Omsree Prithvi photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}],...",
+      "phones": [
+        "79507 61954"
+      ],
+      "id": 1177
+    },
+    {
+      "hash": "5ef6aca1cbe598",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.713Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Gundlapochampally",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Gundlapochampally, Hyderabad – E11 Evolve photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\...",
+      "phones": [
+        "79507 49724"
+      ],
+      "id": 1176
+    },
+    {
+      "hash": "7723611df9510a",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.713Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Gundlapochampally",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Gundlapochampally, Hyderabad – E11 Evolve photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\...",
+      "phones": [
+        "79507 49740"
+      ],
+      "id": 1175
+    },
+    {
+      "hash": "8e2cb326d771c5",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.712Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Patighanpur",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2BHK Flat for Sale in Patighanpur, Hyderabad – Riddhis Taranto Towers photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-c...",
+      "phones": [
+        "79523 82401"
+      ],
+      "id": 1174
+    },
+    {
+      "hash": "61434b7c51c689",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.712Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "LB Nagar",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in LB Nagar, Hyderabad - LB Nagar, Hyderabad\\\",\\\"className\\\":\\\"h-40 w-full object-cover transition-transform duration...",
+      "phones": [
+        "79523 74442"
+      ],
+      "id": 1173
+    },
+    {
+      "hash": "fd88ee638c4f2b",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.712Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "LB Nagar",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in LB Nagar, Hyderabad photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}],[\\\"$\\\",\\\"$L19\\\",...",
+      "phones": [
+        "79523 74459"
+      ],
+      "id": 1172
+    },
+    {
+      "hash": "20fa1255b95cbc",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.712Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "LB Nagar",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in LB Nagar, Hyderabad photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}],[\\\"$\\\",\\\"$L19\\\",...",
+      "phones": [
+        "79523 74476"
+      ],
+      "id": 1171
+    },
+    {
+      "hash": "32ee6280edfbdb",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.712Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kollur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Kollur, Hyderabad – Svadha Mackennas photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}]...",
+      "phones": [
+        "79523 64576"
+      ],
+      "id": 1170
+    },
+    {
+      "hash": "00fbd3cb71bd1e",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.712Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Patancheru",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Patancheru, Hyderabad – Incor Lake City photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}...",
+      "phones": [
+        "79522 58117"
+      ],
+      "id": 1169
+    },
+    {
+      "hash": "cf41892e488098",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.712Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Patancheru",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Patancheru, Hyderabad – Incor Lake City photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}...",
+      "phones": [
+        "79522 58127"
+      ],
+      "id": 1168
+    },
+    {
+      "hash": "7dbe6488c446b8",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.712Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Nizampet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Nizampet, Hyderabad – Pavani Felicity photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}...",
+      "phones": [
+        "79515 33963"
+      ],
+      "id": 1167
+    },
+    {
+      "hash": "30ac1b3e9bd5f6",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.712Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Nizampet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Nizampet, Hyderabad – Pavani Felicity photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}...",
+      "phones": [
+        "79515 34114"
+      ],
+      "id": 1166
+    },
+    {
+      "hash": "35ca4127070e9e",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.712Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Ameenpur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Ameenpur, Hyderabad – Avantika Crisanto photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}...",
+      "phones": [
+        "79515 27150"
+      ],
+      "id": 1165
+    },
+    {
+      "hash": "6f996907ddde3b",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.712Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Ameenpur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Ameenpur, Hyderabad – Avantika Crisanto photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}...",
+      "phones": [
+        "79515 27162"
+      ],
+      "id": 1164
+    },
+    {
+      "hash": "2021de7c695c1e",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.712Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Miyapur",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Miyapur, Hyderabad – Vertex Viraat photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}],[...",
+      "phones": [
+        "79509 54371"
+      ],
+      "id": 1163
+    },
+    {
+      "hash": "4cd54a95967fc2",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.712Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Miyapur",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Miyapur, Hyderabad – Vertex Viraat photo 3\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-cover\\\"}]}],[...",
+      "phones": [
+        "79509 54400"
+      ],
+      "id": 1162
+    },
+    {
+      "hash": "96cf8059ca4686",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.711Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Gundlapochampally",
+      "bhk": "3 BHK",
+      "sqft": "2332 sq.ft.",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Gundlapochampally, Hyderabad – E11 Evolve Gundlapochampally, Hyderabad Area 2332 Sq Yards Type Apartment / Flat Be...",
+      "phones": [],
+      "id": 1161
+    },
+    {
+      "hash": "b2a1832d06113d",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.711Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Miyapur",
+      "bhk": "3 BHK",
+      "sqft": "1693 sq.ft.",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Miyapur, Hyderabad – Candeur Twins Miyapur, Hyderabad Area 1693 Sq Yards Type Apartment / Flat Bedrooms 3 BHK Stat...",
+      "phones": [],
+      "id": 1160
+    },
+    {
+      "hash": "1ca51efa427064",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.711Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "1685 sq.ft.",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Kokapet, Hyderabad – Fortune Greenspace Celestial Kokapet, Hyderabad Area 1685 Sq Yards Type Apartment / Flat Bedr...",
+      "phones": [],
+      "id": 1159
+    },
+    {
+      "hash": "72a5a6700303de",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.711Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Gachibowli",
+      "bhk": "2 BHK",
+      "sqft": "1000 sq.ft.",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Nallagandla Kanchi Gachibowli Rd, Hyderabad Nallagandla Kanchi Gachibowli Rd, Hyderabad Area 1000 Sq Yards Type Ap...",
+      "phones": [],
+      "id": 1158
+    },
+    {
+      "hash": "77b1fd22402fe2",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.711Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Tellapur",
+      "bhk": "3 BHK",
+      "sqft": "1825 sq.ft.",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Tellapur, Hyderabad Tellapur, Hyderabad Area 1825 Sq Yards Type Apartment / Flat Bedrooms 3 BHK Status available 1...",
+      "phones": [],
+      "id": 1157
+    },
+    {
+      "hash": "5e43ee3c957204",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.711Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Alkapur Township",
+      "bhk": "3 BHK",
+      "sqft": "1710 sq.ft.",
+      "price": "₹65.00Cr",
+      "summary": "3 BHK Flat for Sale in Alkapur Township, Hyderabad Alkapur Township, Hyderabad Area 1710 Sq Yards Type Apartment / Flat Bedrooms 3 BHK St...",
+      "phones": [],
+      "id": 1156
+    },
+    {
+      "hash": "619faa522c44e9",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.711Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kompally",
+      "bhk": "2 BHK",
+      "sqft": "1000 sq.ft.",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Kompally, Hyderabad – Lake Way Golden Homes Kompally, Hyderabad Area 1000 Sq Yards Type Apartment / Flat Bedrooms...",
+      "phones": [],
+      "id": 1155
+    },
+    {
+      "hash": "044dbbe504a522",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.711Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kompally",
+      "bhk": "3 BHK",
+      "sqft": "1349 sq.ft.",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Kompally, Hyderabad – Om Sree Gallaxy Kompally, Hyderabad Area 1349 Sq Yards Type Apartment / Flat Bedrooms 3 BHK...",
+      "phones": [],
+      "id": 1154
+    },
+    {
+      "hash": "7b5ea57466551d",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.711Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Uppal",
+      "bhk": "3 BHK",
+      "sqft": "1395 sq.ft.",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Uppal, Hyderabad Uppal, Hyderabad Area 1395 Sq Yards Type Apartment / Flat Bedrooms 3 BHK Status available 100% Va...",
+      "phones": [],
+      "id": 1153
+    },
+    {
+      "hash": "40a56bdcf89c49",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.711Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "1740 sq.ft.",
+      "price": "₹53.00Cr",
+      "summary": "3 BHK Flat for Sale in Kondapur, Hyderabad Kondapur, Hyderabad Area 1740 Sq Yards Type Apartment / Flat Bedrooms 3 BHK Status available 1...",
+      "phones": [],
+      "id": 1152
+    },
+    {
+      "hash": "18bde2947506f6",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.711Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Patighanpur",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2BHK Flat for Sale in Patighanpur, Hyderabad – Riddhis Taranto Towers photo 2\\\",\\\"loading\\\":\\\"lazy\\\",\\\"className\\\":\\\"h-10 w-full object-c...",
+      "phones": [
+        "79523 82396"
+      ],
+      "id": 1151
+    },
+    {
+      "hash": "a6c936de2735fe",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.710Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Farooqnagar",
+      "bhk": "3 BHK",
+      "sqft": "1233 sq.ft.",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Farooqnagar, Hyderabad Farooqnagar, Hyderabad Area 1233 Sq Yards Type Apartment / Flat Bedrooms 3 BHK Status avail...",
+      "phones": [],
+      "id": 1150
+    },
+    {
+      "hash": "c51d5990451376",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.710Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Nizampet",
+      "bhk": "3 BHK",
+      "sqft": "2514 sq.ft.",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Nizampet, Hyderabad – Pavani Felicity Nizampet, Hyderabad Area 2514 Sq Yards Type Apartment / Flat Bedrooms 3 BHK...",
+      "phones": [],
+      "id": 1149
+    },
+    {
+      "hash": "19fa89b848d8bb",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.710Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Ameenpur",
+      "bhk": "3 BHK",
+      "sqft": "2495 sq.ft.",
+      "price": "₹65.04Cr",
+      "summary": "3 BHK Flat for Sale in Ameenpur, Hyderabad – Avantika Crisanto Ameenpur, Hyderabad Area 2495 Sq Yards Type Apartment / Flat Bedrooms 3 BH...",
+      "phones": [],
+      "id": 1148
+    },
+    {
+      "hash": "2b3ba0700bb858",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.710Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Sangareddy",
+      "bhk": "3 BHK",
+      "sqft": "1305 sq.ft.",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Sangareddy, Hyderabad – Shilpa Venture Sangareddy, Hyderabad Area 1305 Sq Yards Type Apartment / Flat Bedrooms 3 B...",
+      "phones": [],
+      "id": 1147
+    },
+    {
+      "hash": "70c7f181597c8d",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.710Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Miyapur",
+      "bhk": "2 BHK",
+      "sqft": "1340 sq.ft.",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Miyapur, Hyderabad – Vertex Viraat Miyapur, Hyderabad Area 1340 Sq Yards Type Apartment / Flat Bedrooms 2 BHK Stat...",
+      "phones": [],
+      "id": 1146
+    },
+    {
+      "hash": "62270c2f0b7e72",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.710Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "1560 sq.ft.",
+      "price": "₹83.88Cr",
+      "summary": "3 BHK Flat for Sale in Gachibowli, Hyderabad – Niharika Skyline Gachibowli, Hyderabad Area 1560 Sq Yards Type Apartment / Flat Bedrooms 3...",
+      "phones": [],
+      "id": 1145
+    },
+    {
+      "hash": "5e3c4ae4fb02b1",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.710Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Uppal",
+      "bhk": "2 BHK",
+      "sqft": "1285 sq.ft.",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Uppal, Hyderabad – Sukhii Sree Sumeru Uppal, Hyderabad Area 1285 Sq Yards Type Apartment / Flat Bedrooms 2 BHK Sta...",
+      "phones": [],
+      "id": 1144
+    },
+    {
+      "hash": "1eb2ba781816fa",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.710Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Tellapur",
+      "bhk": "2 BHK",
+      "sqft": "1390 sq.ft.",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Tellapur, Hyderabad – Visions Arsha Tellapur, Hyderabad Area 1390 Sq Yards Type Apartment / Flat Bedrooms 2 BHK St...",
+      "phones": [],
+      "id": 1143
+    },
+    {
+      "hash": "a5aceba3d48be6",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.710Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Nalagandla",
+      "bhk": "3 BHK",
+      "sqft": "1768 sq.ft.",
+      "price": "₹98.99Cr",
+      "summary": "3 BHK Flat for Sale in Nalagandla, Hyderabad – DSR Park Ridge Nalagandla, Hyderabad Area 1768 Sq Yards Type Apartment / Flat Bedrooms 3 B...",
+      "phones": [],
+      "id": 1142
+    },
+    {
+      "hash": "6a21664af9b0eb",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.710Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Uppal",
+      "bhk": "3 BHK",
+      "sqft": "1411 sq.ft.",
+      "price": "₹50.00Cr",
+      "summary": "3 BHK Flat for Sale in Uppal Main Road, Hyderabad – TNR Phool Deep Greens Uppal Main Road, Hyderabad Area 1411 Sq Yards Type Apartment /...",
+      "phones": [],
+      "id": 1141
+    },
+    {
+      "hash": "ef185b5ac4109b",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.710Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Adibatla",
+      "bhk": "2 BHK",
+      "sqft": "900 sq.ft.",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Adibatla, Hyderabad Adibatla, Hyderabad Area 900 Sq Yards Type Apartment / Flat Bedrooms 2 BHK Status available 10...",
+      "phones": [],
+      "id": 1140
+    },
+    {
+      "hash": "e5b23944406278",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.710Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kowkoor",
+      "bhk": "3 BHK",
+      "sqft": "2140 sq.ft.",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Kowkoor, Hyderabad – Omsree Prithvi Kowkoor, Hyderabad Area 2140 Sq Yards Type Apartment / Flat Bedrooms 3 BHK Sta...",
+      "phones": [],
+      "id": 1139
+    },
+    {
+      "hash": "18f80683b14659",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.709Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "₹68.60Cr",
+      "summary": "Flats for Sale in Hyderabad | OpenPlots & Villas | Open Plots and Villas Find • Buy • Sell • Rent Hyderabad Buy Rent Sell Find For Me 360...",
+      "phones": [],
+      "id": 1138
+    },
+    {
+      "hash": "51edff47b505c0",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.709Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Patighanpur",
+      "bhk": "2 BHK",
+      "sqft": "1203 sq.ft.",
+      "price": "₹87.50Cr",
+      "summary": "2BHK Flat for Sale in Patighanpur, Hyderabad – Riddhis Taranto Towers Patighanpur, Hyderabad Area 1203 Sq Ft Type Apartment / Flat Bedroo...",
+      "phones": [],
+      "id": 1137
+    },
+    {
+      "hash": "53b9629e2f540a",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.709Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "LB Nagar",
+      "bhk": "2 BHK",
+      "sqft": "915 sq.ft.",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in LB Nagar, Hyderabad LB Nagar, Hyderabad Area 915 Sq Ft Type Apartment / Flat Bedrooms 2 BHK Status available 24/7...",
+      "phones": [],
+      "id": 1136
+    },
+    {
+      "hash": "d877d8878b4723",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.709Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kollur",
+      "bhk": "3 BHK",
+      "sqft": "2310 sq.ft.",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Kollur, Hyderabad – Svadha Mackennas Kollur, Hyderabad Area 2310 Sq Ft Type Apartment / Flat Bedrooms 3 BHK Status...",
+      "phones": [],
+      "id": 1135
+    },
+    {
+      "hash": "8acba00978ddda",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T15:27:58.709Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Patancheru",
+      "bhk": "3 BHK",
+      "sqft": "1823 sq.ft.",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Patancheru, Hyderabad – Incor Lake City Patancheru, Hyderabad Area 1823 Sq Ft Type Apartment / Flat Bedrooms 3 BHK...",
+      "phones": [],
+      "id": 1134
+    },
     {
       "id": 1003,
       "hash": "seed001",
@@ -34,6 +1204,21 @@
       "summary": "Apple India Leases 11,890 Sq. Ft. Retail Space in Hyderabad at Rs. 18.50 Lakh Monthly Rent - The Realty Today <a href=\" target=\"_bla...",
       "phones": [],
       "id": 1053
+    },
+    {
+      "hash": "20af478fd437a7",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTV9mcG5PZWRtZngxd0VqM0c2b2VrRzNadXNPX0FmcjZTSFUyUFR0NExxeU16MmFDcm5ZUnpVenhadURudk1PcVZlTzlXRjZwVmlQWk4xRVJDR2x2QWNtcmp0a0pVdTRqYzIxUHA0bjRZZG9QVWRoVlFJNFZsVVlJN3ROc0EybkRCMjBtaDNfTV9hN2JGdUNGeEJ0ZFpyc2tJN1RObEdiVWFsa1BFcTM2aFRWdWNSR0E3RVBCQ1ZZQ1Y0a2lZcFR3?oc=5",
+      "postedAt": "2026-11-28T09:52:37.000Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "890 sq.ft.",
+      "price": "₹18.50L",
+      "summary": "Apple India Leases 11,890 Sq. Ft. Retail Space in Hyderabad at Rs. 18.50 Lakh Monthly Rent - The Realty Today <a href=\" target=\"_blank\">A...",
+      "phones": [],
+      "id": 1133
     },
     {
       "id": 1002,
@@ -69,6 +1254,21 @@
       "id": 1052
     },
     {
+      "hash": "7ca08b781f9877",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPNGo2WkJJQ1JjUnRXeERnb0JxYUhDX254cHZVdzl5TWRLR2NxTDlXTm05RmV6MkFYR2ZNY200anFjVVRqVHdwLXFRbzBlN0Y3UVNDdWxFSFZYMkx2OFl5UjhXVEQwcWVPdnE4WEFPUE9yUjZmUGp4UmlwY1g0SWNReVBmZ2ZmRjVCMHZXeU5FcTdrLWZRdWtIdFpYOF95dTQzZURPbHREMjRMLUdURnl4cEllc240MjVUSGVWcXhhRFZRNlRsdG96OFNmbjgxb25KNHMxTUxodW82SFlnZm5NMEJSZC00NE9MLVF0QjR2bklpRkdnQnlxVUZrenNfYmEzdVVMU1NSVkxMdTRSdUIxekVqUDhBRHduUkVZOFE5SGZFSmlLS3NBS2Y2X0dIVjdpU1hwNkVnX3dHTjhNajZOUWRjRHpjYWYybEd3RW1KeUJhbGh4VmlDS2FvY0RBYnQ4SUE1alVMbDBJR1hWUmRadkJmd2FXNUHSAfcCQVVfeXFMTzRqNlpCSUNSY1J0V3hEZ29CcWFIQ19ueHB2VXc5eU1kS0djcUw5V05tOUZlejJBWEdmTWNtNGpxY1VUalR3cC1xUW8wZTdGN1FTQ3VsRUhWWDJMdjhZeVI4V1REMHFlT3ZxOFhBT1BPclI2ZlBqeFJpcGNYNEljUXlQZmdmZkY1QjB2V3lORXE3ay1mUXVrSHRaWDhfeXU0M2VET2x0RDI0TC1HVEZ5eHBJZXNuNDI1VEhlVnF4YURWUTZUbHRvejhTZm44MW9uSjRzMU1MaHVvNkhZZ2ZuTTBCUmQtNDRPTC1RdEI0dm5JaUZHZ0J5cVVGa3pzX2JhM3VVTFNTUlZMTHU0UnVCMXpFalA4QUR3blJFWThROUhmRUppS0tzQUtmNl9HSFY3aVNYcDZFZ193R044TWo2TlFkY0R6Y2FmMmxHd0VtSnlCYWxoeFZpQ0thb2NEQWJ0OElBNWpVTGwwSUdYVlJkWnZCZndhVzVB?oc=5",
+      "postedAt": "2026-11-27T20:28:24.000Z",
+      "dateLabel": "27 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "TV on Rent in Hyderabad From Rentomojo in 2026: 32-Inch LED TV at ₹450 a Month, 32-Inch Smart TV at ₹698, 32-Inch Google TV at ₹734, 43-I...",
+      "phones": [],
+      "id": 1132
+    },
+    {
       "hash": "3ae1aed89cd6",
       "source": "Web RSS",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQWEJnakxPSFM2UGdVMWE3MXRNdjhpbFMwTWVha3kzaUNLQzQzSGhmdEo2ZDNIN0lueHVGSmUyX1VkTk56eUtEbkc1VThRQUNzYVd1bE9mVm5XU2stUWdyRVdoVnlLa0ZKUW5oUk9fWnB6WGo4QV83RVl6RWJfVkxVb09iMTBIdFdwcGNxeDlOYk9PZDUzRElydDhvQ1JqQVVuQzh3eFozQkR1MVFfMG5yTDFudjkzYXZ5VVBob2NGUjRzOUVTTzFGUmZReEpCOHIycnFMZ3o1eHpoRDlDQXY1NXg1dzlVb3EtdkxtSGZfR2FYU1FnTWtBVWJwLXVMTHI0SXZIRE5fT0t1cTQ4ZzhlMzdFS0xLMFRFandXbkU4RmRCYS1CaDRMYTZyeUkzcW9JZTZrWk1yOVM4aDE0UE9XVFBLUDZ1RjBQcGFPWFpFT1ZRSkNlQ1FuU3JmemEwVXpmVEtWWDZxMkhEMzRs?oc=5",
@@ -99,6 +1299,21 @@
       "id": 1050
     },
     {
+      "hash": "755eacaafe8e98",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fa50e14046892ea455a8e5fc78&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fhyderabad-hmda-s-kokapet-neopolis-auction-fails-with-0-bidders%2far-AA2ioWaU&c=3619534816306606855&mkt=en-us",
+      "postedAt": "2026-11-27T19:39:22.000Z",
+      "dateLabel": "27 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kokapet",
+      "bhk": "Villa / Plot",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Hyderabad: HMDA's Kokapet Neopolis auction fails with 0 bidders Hyderabad: In an interesting surprise and an embarrassment for the Telang...",
+      "phones": [],
+      "id": 1131
+    },
+    {
       "id": 1001,
       "hash": "seed003",
       "source": "Direct",
@@ -114,6 +1329,36 @@
       "phones": [
         "90001 22334"
       ]
+    },
+    {
+      "hash": "63a743abb0ab67",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fa1880455d9a6f9e9ea4b47569&url=https%3a%2f%2fwww.business-standard.com%2findustry%2fnews%2fapple-s-retail-footprint-in-india-crosses-75-000-sq-ft-with-hyderabad-entry-126112701198_1.html&c=13661587867382450280&mkt=en-us",
+      "postedAt": "2026-11-27T09:50:00.000Z",
+      "dateLabel": "27 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kukatpally",
+      "bhk": "Property",
+      "sqft": "000 sq.ft.",
+      "price": "Ask Rent",
+      "summary": "Apple's retail footprint in India crosses 75,000 sq ft with Hyderabad entry Apple has leased 11,890 sq ft of retail space at Lake Shore M...",
+      "phones": [],
+      "id": 1130
+    },
+    {
+      "hash": "475323fbff0599",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fa1880455d9a6f9e9ea4b47569&url=https%3a%2f%2fwww.oneindia.com%2fhyderabad%2f2-22-crore-annual-rent-apple-signs-major-property-deal-for-new-hyderabad-retail-store-8271877.html&c=5963086032473129293&mkt=en-us",
+      "postedAt": "2026-11-27T09:31:00.000Z",
+      "dateLabel": "27 Nov",
+      "mode": "Sale",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "890 sq.ft.",
+      "price": "₹2.22Cr",
+      "summary": "₹2.22 Crore Annual Rent! Apple Signs Major Property Deal For New Hyderabad Retail Store Apple will open its seventh India retail store in...",
+      "phones": [],
+      "id": 1129
     },
     {
       "hash": "899ae082b89e",
@@ -146,6 +1391,36 @@
       "id": 1048
     },
     {
+      "hash": "5861a83a7b2db4",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fa50e14046892ea455a8e5fc78&url=https%3a%2f%2fwww.marketscreener.com%2fnews%2fdoubledragon-corporation-announces-launch-of-hotel101-hyderabad-in-india-ce7851d9dc88fe2d&c=14257228780236703783&mkt=en-us",
+      "postedAt": "2026-11-27T02:52:00.000Z",
+      "dateLabel": "27 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "DoubleDragon Corporation Announces Launch Of Hotel101-Hyderabad In India DoubleDragon Corporation announced the launch of Hotel101-Hydera...",
+      "phones": [],
+      "id": 1128
+    },
+    {
+      "hash": "bbb9aa7d59f9ac",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fa1880455d9a6f9e9ea4b47569&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fapple-india-leases-11-890-sq-ft-in-hyderabad-s-lake-shore-mall-for-starting-monthly-rent-of-18-50-lakh%2far-AA2il8GC&c=13209497804662487631&mkt=en-us",
+      "postedAt": "2026-11-27T01:40:48.000Z",
+      "dateLabel": "27 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "890 sq.ft.",
+      "price": "₹18.50L",
+      "summary": "Apple India leases 11,890 sq ft in Hyderabad's Lake Shore Mall for starting monthly rent of ₹18.50 lakh Apple store in Hyderabad: iPhone...",
+      "phones": [],
+      "id": 1127
+    },
+    {
       "hash": "a92922961745",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1386",
@@ -163,6 +1438,23 @@
       "id": 1020
     },
     {
+      "hash": "a92922961745e9",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1386",
+      "postedAt": "2026-11-26T06:32:42+00:00",
+      "dateLabel": "26 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "3 BHK Flat for Rent in Laxmi Nilayam, Madinaguda, Hyderabad NO BROKERAGE&;&; OWNER WHATSAPP 9581333327 Mr. Srinivas CLICK on the LINK BEL...",
+      "phones": [
+        "95813 33327"
+      ],
+      "id": 1126
+    },
+    {
       "hash": "64255aaaf41b",
       "source": "Web RSS",
       "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdHlzV2FxUUlETERDWDU2azE3NHo2dzktc05RazJmdjl4OWFFSk9NMXN6U0k1T1RsQ3RKSjNFb1EyakFSQVFXandiaXNLakdabi11T1NtYzZYMWphb2JHVUpxVVcwZmdsLTJkTXRScGZHNTZwSG03WFlnV0l6TGg3NU5xZmc?oc=5",
@@ -178,6 +1470,21 @@
       "id": 1047
     },
     {
+      "hash": "9ec75d166cb162",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdHlzV2FxUUlETERDWDU2azE3NHo2dzktc05RazJmdjl4OWFFSk9NMXN6U0k1T1RsQ3RKSjNFb1EyakFSQVFXandiaXNLakdabi11T1NtYzZYMWphb2JHVUpxVVcwZmdsLTJkTXRScGZHNTZwSG03WFlnV0l6TGg3NU5xZmc?oc=5",
+      "postedAt": "2026-11-25T12:27:42.000Z",
+      "dateLabel": "25 Nov",
+      "mode": "Rent",
+      "neighborhood": "Nanakramguda",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "₹1L",
+      "summary": "TG RERA directs Empire Urbana landowner to refund Rs 1 lakh to Nanakramguda flat buyer - Hyderabad Mail <a href=\" target=\"_blank\">TG RERA...",
+      "phones": [],
+      "id": 1125
+    },
+    {
       "hash": "5bf67bac5ef2",
       "source": "Web RSS",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU2JVTTU3OWpjTFRoRU82TTBUQzBac0lBUjRoYXdpcGowTWcyQVRtTElWOF8wRFpNVEk0YTVhZ2c1SmEwbmNTbmVRbml4N3BKVWdZbGlYckRUaUJvRzR0eDZMY1BrX3VUaHJ4NzFJWjEyalV6dEwxY3FWUkxSRlVrYnRTX05sZzJoR2puQlF3bVNkT1R6NUFubHFCRlYzRTN4TXRVemhQSQ?oc=5",
@@ -191,6 +1498,21 @@
       "summary": "Lemon Tree Hotels signs 96-room property in Kompally, Hyderabad - Hotelier India <a href=\" target=\"_blank\">Lemon Tree Hotels signs 9...",
       "phones": [],
       "id": 1046
+    },
+    {
+      "hash": "9a8a3e3e3e161c",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU2JVTTU3OWpjTFRoRU82TTBUQzBac0lBUjRoYXdpcGowTWcyQVRtTElWOF8wRFpNVEk0YTVhZ2c1SmEwbmNTbmVRbml4N3BKVWdZbGlYckRUaUJvRzR0eDZMY1BrX3VUaHJ4NzFJWjEyalV6dEwxY3FWUkxSRlVrYnRTX05sZzJoR2puQlF3bVNkT1R6NUFubHFCRlYzRTN4TXRVemhQSQ?oc=5",
+      "postedAt": "2026-11-25T08:13:14.000Z",
+      "dateLabel": "25 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kompally",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Lemon Tree Hotels signs 96-room property in Kompally, Hyderabad - Hotelier India <a href=\" target=\"_blank\">Lemon Tree Hotels signs 96-roo...",
+      "phones": [],
+      "id": 1124
     },
     {
       "hash": "30d8f94a02e1",
@@ -238,6 +1560,21 @@
       "id": 1043
     },
     {
+      "hash": "d731194a77ee0c",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUFplakg4QUZZS0xOUzg0MjdCQnJhSVUtd3VVNTcyTmduNHpmeVFOQm95TEw4QmFIb29ySlNzcFZlX29ZRmN5T0FUdTlrWjdBcmZNVFhYZzNobHdpMm5tcXQxRjdOc3VfeWJicGhpOW9CMG1wYUJRbF9NN2RKZk5NdnEtLXJIb09OSHgxcnRjdVhHdkpHM3Bzc0JZcGFyRW9FcXBRYmREVHZrN1hRR19nVFlrMUt2djNpX0FCNWZQQnUtX0lzdTZlVHFSb9IB0AFBVV95cUxPRVdPNTFfNXlTd1MwcTNkTkEyVXh3am5LNTh1ZVc5c2N6MzN6bjRYb1JwTjRpXzFpZmZaWmVlMUFWZ3FTS1BfcTN0d3dWTGhNVzNYWXFEVGYySHgzQnEwX2tmaGotdDRfM08xSnROYk9BbWJtV0dlQ3MtQUI5U2dkOUI4VjFsN2t4eGN6UnpSN3VWb1kzdG9jSFZiVXhCS0drLU44N29MbUF6N0RNeHY4TUE5SlBoOHNITl9SU1FWSGdSaEJ2OUdFb2k2STBGUTRO?oc=5",
+      "postedAt": "2026-11-24T06:06:31.000Z",
+      "dateLabel": "24 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Anushka Shetty To Sell Hyderabad House? Reports Spark Buzz Among Fans - Asianet Newsable <a href=\" target=\"_blank\">Anushka Shetty To Sell...",
+      "phones": [],
+      "id": 1123
+    },
+    {
       "hash": "90082df8950a",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1385",
@@ -253,6 +1590,38 @@
         "79781 94742"
       ],
       "id": 1012
+    },
+    {
+      "hash": "90082df8950acb",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1385",
+      "postedAt": "2026-11-24T04:01:30+00:00",
+      "dateLabel": "24 Nov",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "₹32K",
+      "summary": "Female Flatmate needed in Ayappa Society, Madhapur NO BROKERAGE&;&; I am looking for a working female professional as a replacement for a...",
+      "phones": [
+        "79781 94742"
+      ],
+      "id": 1122
+    },
+    {
+      "hash": "bc6ff5460af9cd",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fae5184677ac49c98a7dcc08a3&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fbrigade-group-secures-prime-225-acre-secunderabad-plot-for-180-crore%2far-AA2i3SLR&c=8059331745648541514&mkt=en-us",
+      "postedAt": "2026-11-23T09:13:43.000Z",
+      "dateLabel": "23 Nov",
+      "mode": "Sale",
+      "neighborhood": "Secunderabad",
+      "bhk": "Villa / Plot",
+      "sqft": "",
+      "price": "₹180Cr",
+      "summary": "Brigade Group secures prime 2.25-acre Secunderabad plot for ₹180 crore Bengaluru-based Brigade Group has purchased a 2.25-acre land parce...",
+      "phones": [],
+      "id": 1121
     },
     {
       "hash": "117b89f85e90",
@@ -300,6 +1669,51 @@
       "id": 1041
     },
     {
+      "hash": "184aeff94320cf",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVzJSWXlULTBHQy1JT0wyNWNwUTlucFo4VFRRQkd1dWt3ZkJCWXN3NWQ2MTM1MlFlV2V6Q0hheS1QUmpBTGQxTVlHREFyRnAtRG5ybXQwQVhSMUFLaXhpQ3VZbVQxSWJscUs0ODR1Sm5IekpZZTAzMW9OR1ZfV2NvRGk5aTJoc1ZFcDlrUnRiLW00azdZbThQeklkeEdBRTdBbHRaVQ?oc=5",
+      "postedAt": "2026-11-21T00:52:00.000Z",
+      "dateLabel": "21 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Bank of America Leases 1M Sq Ft in Hyderabad - Urban Acres <a href=\" target=\"_blank\">Bank of America Leases 1M Sq Ft in Hyderabad</a> <fo...",
+      "phones": [],
+      "id": 1120
+    },
+    {
+      "hash": "29511326e03803",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fa010f4d7ba6421a37b279e823&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fbank-of-america-secures-massive-1-million-sq-ft-office-space-in-hyderabad-s-madhapur%2far-AA2hT6aG&c=4965595176403096080&mkt=en-us",
+      "postedAt": "2026-11-20T15:52:45.000Z",
+      "dateLabel": "20 Nov",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "Commercial",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Bank of America secures massive 1 million sq ft office space in Hyderabad’s Madhapur Bank of America’s Indian entity, BA Continuum, has s...",
+      "phones": [],
+      "id": 1119
+    },
+    {
+      "hash": "641882a46912bf",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fa010f4d7ba6421a37b279e823&url=https%3a%2f%2ftimesofindia.indiatimes.com%2fcity%2fhyderabad%2fbank-of-america-leases-1m-sq-ft-office-in-madhapur-in-one-of-largest-deals%2farticleshow%2f136037051.cms&c=10407259086016579858&mkt=en-us",
+      "postedAt": "2026-11-20T15:27:00.000Z",
+      "dateLabel": "20 Nov",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "Commercial",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Bank of America leases 1M sq ft office in Madhapur in one of largest deals Hyderabad: In what is one of the largest leasing deals in the...",
+      "phones": [],
+      "id": 1118
+    },
+    {
       "hash": "733a24482258",
       "source": "Web RSS",
       "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMlRVcWh6R0dhMVREenM0UVBjbXB4c0hmN2hpdlJoYU8teTczZTJDN2ctSGxrRGpYajZEQ2NseTFRS2FodnJLODRLMEJXU1M3OHRIdnRjd2tXUi1hcmpuVFZLZDB1NGZnNWloT1M0dWFrckg2dDN0ZzRiWVo1VXNWbnlBYw?oc=5",
@@ -328,6 +1742,36 @@
       "summary": "Bank Of America Signs Rs 1,500 Crore, 12-Year Office Lease In Hyderabad’s Madhapur - Telangana Tribune <a href=\" target=\"_blank\">Ban...",
       "phones": [],
       "id": 1039
+    },
+    {
+      "hash": "255b0f6f151a93",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRTFsVGltTEMwXzVWcTlNVnhJeTNldzQ2Ri04SzdhaDFMcW5IdjExTlJ6WVhlWEh6VDE2QWJSNzJrWTlEblJudTVld3dJOGFVWFo1VDdNS1pNRUMyX0Q0QnJtUndHU1ZiTURfMW1sd2lhQXItdVJ6TVBqakhBbWRyYUpkMHh1WWw3Q3Q5NGxqMU1Nd0lWcG9EUHA2Q0FPR0JwZUpQVnFXa3pjclo2WG9MWkVBbw?oc=5",
+      "postedAt": "2026-11-20T06:24:47.000Z",
+      "dateLabel": "20 Nov",
+      "mode": "Sale",
+      "neighborhood": "Madhapur",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "₹500Cr",
+      "summary": "Bank Of America Signs Rs 1,500 Crore, 12-Year Office Lease In Hyderabad’s Madhapur - Telangana Tribune <a href=\" target=\"_blank\">Bank Of...",
+      "phones": [],
+      "id": 1117
+    },
+    {
+      "hash": "451a4b26328f19",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fa010f4d7ba6421a37b279e823&url=https%3a%2f%2fwww.hindustantimes.com%2freal-estate%2fbank-of-america-arm-leases-10-10-lakh-sq-ft-office-space-in-hyderabad-for-12-years-at-1-450-crore-101795092666649.html&c=152199091689761199&mkt=en-us",
+      "postedAt": "2026-11-19T21:45:00.000Z",
+      "dateLabel": "19 Nov",
+      "mode": "Sale",
+      "neighborhood": "Hyderabad",
+      "bhk": "Commercial",
+      "sqft": "",
+      "price": "₹450Cr",
+      "summary": "Bank of America arm leases 10.10 lakh sq ft office space in Hyderabad for 12 years at ₹1,450 crore Bank of America, through its Indian en...",
+      "phones": [],
+      "id": 1116
     },
     {
       "hash": "e7ee964fe687",
@@ -390,6 +1834,21 @@
       "id": 1018
     },
     {
+      "hash": "e413e24560d64f",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1381",
+      "postedAt": "2026-11-18T08:33:58+00:00",
+      "dateLabel": "18 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "How to find male Flatmates in Hyderabad WATCH this You Tube video to know Link below, please like, comment and share the video&;&;",
+      "phones": [],
+      "id": 1115
+    },
+    {
       "hash": "f74db6491137",
       "source": "Web RSS",
       "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNenBITHpLQ2VaUlBsanFFYW9YelF2WEltajU2M2JZeXc1RzlsZUF6RktHamtfQTV2MlVQQUQ3S2lqN0ZPS01yRVpkQ2swNTN5NXlhclRpSzNLb2RrTkNfejluUUdzVzFJUENXTTdXOV80Zng3U0hzYXVkaDZZeHEtRk91RFVadXBFMTVNZTg3bzBQRDFwSEFtRmtGWG5OQQ?oc=5",
@@ -437,6 +1896,23 @@
       "id": 1009
     },
     {
+      "hash": "b0c8d3828bc1e3",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1379",
+      "postedAt": "2026-11-15T09:17:49+00:00",
+      "dateLabel": "15 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hafeezpet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹1L",
+      "summary": "*Gated Community* / *No Brokers* / *Premium Interiors* *Panaromic Lawn View - East Facing with Blissful morning Sunrise* NO BROKERAGE&;&;...",
+      "phones": [
+        "93917 56155"
+      ],
+      "id": 1114
+    },
+    {
       "hash": "3260c5152fe6",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1377",
@@ -454,6 +1930,23 @@
       "id": 1008
     },
     {
+      "hash": "3260c5152fe672",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1377",
+      "postedAt": "2026-11-14T10:45:58+00:00",
+      "dateLabel": "14 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "One Fully Furnished Room with AC available for Rent in Kondapur, Jubilee Gardens, Hyderabad NO BROKERAGE&;&; MESSAGE ON WHATSAPP FOR COMP...",
+      "phones": [
+        "89783 77249"
+      ],
+      "id": 1113
+    },
+    {
       "hash": "0bf3582fee6e",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1376",
@@ -469,6 +1962,23 @@
         "73375 39399"
       ],
       "id": 1007
+    },
+    {
+      "hash": "0bf3582fee6ec0",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1376",
+      "postedAt": "2026-11-14T10:04:45+00:00",
+      "dateLabel": "14 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kukatpally",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "3 BHK House for Rent in Sardar Patel Nagar, Kukatpally, Hyderabad NO BROKERAGE&;&; BROKERS/ AGENTS WILL BE BLOCKED&;&; OWNER WHATSAPP 733...",
+      "phones": [
+        "73375 39399"
+      ],
+      "id": 1112
     },
     {
       "hash": "4d3b1f897edc",
@@ -514,6 +2024,36 @@
       "summary": "Telangana BJP chief N Ramchander Rao claims house arrest, blames Rahul Gandhi's Hyderabad rally - The Times of India <a href=\" targe...",
       "phones": [],
       "id": 1031
+    },
+    {
+      "hash": "b86f3c8ad235e9",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdXpPRTFRNFVCRE9TZ2puU21scEZEaHhkeGNGeE9sa2JaNlU2ZnNUSl8yQVZSYzQtLWVWaGhoT2pKMzZwVEtWWmhIM2xhcks2Mk5iSjlmSG1BVms3U2xjWHNnd2VPM0VuNDg5SFVfWGhBdWFqQ2h2Q2Vma2RIUVZaZ1JJVFY2NGs0X0g3NVVqUVdUYkZpcmc?oc=5",
+      "postedAt": "2026-11-14T08:00:00.000Z",
+      "dateLabel": "14 Nov",
+      "mode": "Rent",
+      "neighborhood": "Bachupally",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Over 1,000 Vasavi Urban homebuyers protest delay in flat possession in Bachupally - Hyderabad Mail <a href=\" target=\"_blank\">Over 1,000 V...",
+      "phones": [],
+      "id": 1111
+    },
+    {
+      "hash": "cb23baea7c82c8",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdnVrYUcyaVFyZUt0Y3p4MzBveC1PSGtsNl9UZHd1aWNqeWRpdTkwdlJFMDBGTUlNSnRaNWVodzRiUGVfVVRiODZuX05Lckx0QmRDLXJRbzgzNXZldW5FSGx1OUF2NFI2eVhQbnBjNU05SU9uN2gzWWxIRF9tajlDc3Vzb19oX2hwT195eXJjUHdGQ3dpa0RnSS1uMWZuOUp5bndHdmJHZllGZUpHMVHSAbsBQVVfeXFMUGgzTllwbHowV1BZUHVBcE5majJvaTJJUmk2U0NtWmk0UHE2M3JMZXhKMHlzVEJLZi1ia21meG5IeHFOcUo1YjlkenpFQTBwaWFlWDdTdXFHcFRuRmx0LTh3NEJzb2Y5WjdUQW45S3VSVGZUVEFmZ0NrOGtYODNmQ1cyRWRNb1lYRjNyZ2drcnd6dVZDcERta2E2SEpNTjJIRG5UR0NRRExoTXpFa0ZiM0dPaURrT2RvcG9OMA?oc=5",
+      "postedAt": "2026-11-14T08:00:00.000Z",
+      "dateLabel": "14 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Vasavi Urban homebuyers protest over delay in flat possession in Hyderabad - Daily Pioneer <a href=\" target=\"_blank\">Vasavi Urban homebuy...",
+      "phones": [],
+      "id": 1110
     },
     {
       "hash": "f84070534e94",
@@ -565,6 +2105,23 @@
       "id": 1029
     },
     {
+      "hash": "a40ffa1a96f7dd",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1375",
+      "postedAt": "2026-11-12T09:28:25+00:00",
+      "dateLabel": "12 Nov",
+      "mode": "Rent",
+      "neighborhood": "Pragathi Nagar",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "2 BHK Flat for Rent in Pragathi Nagar, Hyderabad NO BROKERAGE&;&; MESSAGE ON WHATSAPP FOR COMPLETE DETAILS BY CLICKING ANYWHERE ON the WH...",
+      "phones": [
+        "90633 85342"
+      ],
+      "id": 1109
+    },
+    {
       "hash": "ef7191468788",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1374",
@@ -581,6 +2138,24 @@
         "90140 13767"
       ],
       "id": 1006
+    },
+    {
+      "hash": "ef719146878822",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1374",
+      "postedAt": "2026-11-11T12:54:08+00:00",
+      "dateLabel": "11 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kukatpally",
+      "bhk": "3 BHK",
+      "sqft": "640 sq.ft.",
+      "price": "Ask Rent",
+      "summary": "3 BHK PARTIALLY FURNISHED FLAT FOR RENT – KUKATPALLY Kukatpally NO BROKERAGE&;&; CONTACT WHATSAPP 9392523129 3 BHK | 1,640 Sq. Ft. | Part...",
+      "phones": [
+        "93925 23129",
+        "90140 13767"
+      ],
+      "id": 1108
     },
     {
       "hash": "99d7372e19a2",
@@ -613,6 +2188,21 @@
       "id": 1027
     },
     {
+      "hash": "11de6427d85fb4",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fa410a4283b0fbf8615d04f1aa&url=https%3a%2f%2fwww.marketscreener.com%2fnews%2fnovelix-pharmaceuticals-limited-announces-opening-of-corporate-office-in-hyderabad-ce7851d8d988f322&c=5640722603050218155&mkt=en-us",
+      "postedAt": "2026-11-11T05:53:00.000Z",
+      "dateLabel": "11 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Novelix Pharmaceuticals Limited Announces Opening of Corporate Office in Hyderabad Novelix Pharmaceuticals Limited considered and approve...",
+      "phones": [],
+      "id": 1107
+    },
+    {
       "hash": "9c34a0c7b2f2",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1372",
@@ -628,6 +2218,53 @@
         "99899 33701"
       ],
       "id": 1005
+    },
+    {
+      "hash": "9c34a0c7b2f2d6",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1372",
+      "postedAt": "2026-11-10T16:12:55+00:00",
+      "dateLabel": "10 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹25K",
+      "summary": "2 Female Flatmates needed in a Fully furnished 3 BHK Flat in Golf edge Nanakramguda, Gachibowli, Hyderabad FULLY FURNISHED ONLY FOR FEMAL...",
+      "phones": [
+        "99899 33701"
+      ],
+      "id": 1106
+    },
+    {
+      "hash": "aa012320868586",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fa05ea401db4944ce53b6de1ec&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fthree-family-members-found-dead-in-gachibowli-apartment-in-suspected-suicide-pact%2far-AA2h5WBq&c=4570260685289102020&mkt=en-us",
+      "postedAt": "2026-11-09T12:04:00.000Z",
+      "dateLabel": "9 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Three family members found dead in Gachibowli apartment in suspected suicide pact A tragic incident has unfolded in the Gachibowli area o...",
+      "phones": [],
+      "id": 1105
+    },
+    {
+      "hash": "c9ccba577897e0",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fa05ea401db4944ce53b6de1ec&url=https%3a%2f%2ftimesofindia.indiatimes.com%2fcity%2fhyderabad%2fthree-of-family-die-in-suspected-suicide-pact-in-gachibowli%2farticleshow%2f135692088.cms&c=2405331061595762740&mkt=en-us",
+      "postedAt": "2026-11-09T11:12:00.000Z",
+      "dateLabel": "9 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Three of family die in suspected suicide pact in Gachibowli Hyderabad: Three members of a software engineer’s family died in an apparent...",
+      "phones": [],
+      "id": 1104
     },
     {
       "hash": "d7543ec067f0",
@@ -675,6 +2312,21 @@
       "id": 1024
     },
     {
+      "hash": "9090476de28a39",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNWUJIdV9iazgzd2l4d19seEhsQUlGemZqTXQ5a01QNlplWVdZMmFBSzRkTzNFOGFYUVF2Nk40NzBkZDBFWXh2Z0dwUzZvNElxZmliRHVDaktJTmMxRzhNWGhYVnprSmZhVTZxNURUQUtSd2JqV1ktby1hNEF2eFRkY2dUbnI4TmZJMl9ZcElPZFNjaUdXdWJMaGFrM3Brd0V4SEFRQ0dMWWhmMW02aENSeUUtZjZ1TVdLQ2EzREpaUlk2NDV4NXlZamFPaGMzdWRFYTFNMXo5TVpJU0QxblJDZkVPWXg2bTRJc2xRVG8yRWt6dEVPWkNmaHJqazcxTk5kTDVCQU45T05aeV9nTmxtdDd6NGt1S3NVenJzOC1MV05FX2tRMjZPQUJHcU40NzRkaE9fUjFSc1pYcjJnaE1acHVjZ0ZGZ1FjbzcyctIB0gJBVV95cUxQVVg3b3NrNDhiYzI5ZDVGRGNsY0dySFV3YThRckd2S3NlYVpxOGFwWVZaSGxBUVB4NWI3MTFYem1aQXZidUprOHczSzZxYUVyUGVOZVFTY056NVMzQmhIMzhYZkwzUXZaeW9TeWhOTjVXYUY2enc5N1FEYmZzNlZueGZrdm9ESElsUjhMSGEtbmFtTmkyeGlER1ZocEFyRnVtZl9qQV91X2JZbzBtSS1CT3hyeU5uNGtDUjMzVzE3eUhvb2lLRnZmRHlpOTEySU1CYkxrQ05MVGQ2RVZOcElNd1kxRkx6Rk5SYkZlX2IycEtEVUZiazA1LWxNYWM1a1JIM0FfczNYeFJXUzdFTmtNQmtOUU1PXzBYY3RQc280Vjd2QTUydUNjekNYS0REaUlrRDVPMTlpamFVN2ptT0tmVkk3V3R1QnlHblJQWEtSbjVvdw?oc=5",
+      "postedAt": "2026-11-09T08:00:00.000Z",
+      "dateLabel": "9 Nov",
+      "mode": "Rent",
+      "neighborhood": "Jubilee Hills",
+      "bhk": "Villa / Plot",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Naga Chaitanya & Sobhita Dhulipala's 6-bedroom villa in Hyderabad's Jubilee Hills is a luxury haven blendi - The Economic Times <a href=\"...",
+      "phones": [],
+      "id": 1103
+    },
+    {
       "hash": "2a481b4de951",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1371",
@@ -690,6 +2342,23 @@
         "87945 50541"
       ],
       "id": 1004
+    },
+    {
+      "hash": "2a481b4de951cd",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1371",
+      "postedAt": "2026-11-08T13:18:29+00:00",
+      "dateLabel": "8 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "Flatmate",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Male Flatmate needed in a Penthouse in Kondapur, Hyderabad NO BROKERAGE&;&; EXACT ADDRESS: Location : H.No 4, SRI SAPPHIRE,PLOT NO 1858,...",
+      "phones": [
+        "87945 50541"
+      ],
+      "id": 1102
     },
     {
       "hash": "1bfe2076a684",
@@ -752,6 +2421,21 @@
       "id": 1016
     },
     {
+      "hash": "2697f38d347c8e",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1368",
+      "postedAt": "2026-11-07T03:09:18+00:00",
+      "dateLabel": "7 Nov",
+      "mode": "Rent",
+      "neighborhood": "Yousufguda",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Female Flatmate needed in a 3 BHK Fully Furnished Flat in Srinagar Colony, Yousufguda (5.5 kms from DE Shaw Office), Hyderabad NO BROKERA...",
+      "phones": [],
+      "id": 1101
+    },
+    {
       "hash": "a1bc222596f8",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1367",
@@ -765,6 +2449,21 @@
       "summary": "Female Flatmate needed for Single Occupancy in Kondapur, Hyderabad NO BROKERAGE&;&; ONLY FOR FEMALE&;&; CLICK on the LINK BELOW FOR...",
       "phones": [],
       "id": 1015
+    },
+    {
+      "hash": "33bc723e9871d0",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1367",
+      "postedAt": "2026-11-06T16:19:56+00:00",
+      "dateLabel": "6 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "Flatmate",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Female Flatmate needed for Single Occupancy in Kondapur, Hyderabad NO BROKERAGE&;&; ONLY FOR FEMALE&;&; CLICK on the LINK BELOW FOR COMPL...",
+      "phones": [],
+      "id": 1100
     },
     {
       "hash": "d9063f2f300d",
@@ -784,6 +2483,53 @@
       "id": 1014
     },
     {
+      "hash": "d9063f2f300dce",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1366",
+      "postedAt": "2026-11-04T12:20:07+00:00",
+      "dateLabel": "4 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹27K",
+      "summary": "PREMIUM PRIVATE ROOMS FOR RENT – MANIKONDA (LUXURY DUPLEX FLAT) NO BROKERAGE&;&; OWNER WHATSAPP 8091180955 Mr. Surya Location: Manikonda...",
+      "phones": [
+        "80911 80955"
+      ],
+      "id": 1099
+    },
+    {
+      "hash": "d7df8848e1c4c2",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPV3BUbk9zRURaM3J2bTFZb1NSVS1XeWpnOVNrRnk5WmVrLWxrdzctd2Vzb1VHNV91SkptRU9jUHhWM2NNVm1TQ1BmT3pNS3hTR3BRanZTTlZJUmpzQjNfMGZuRXRGeHppU2JiZGhqa2FpNHRpTjkzZEVIcFRCODdUYjBZNmR2b0NOLU1TTldRNWxGMUhqc1NiOWRJSEgxZkc2YlRKQVd6dXNHR3lKcU1PajBUSG1FUWtWVWdXUk1EQWxscXNMbHppZDZPY3pSUHliWGFMNFFmMjZiLUpvd2hHN3JZSF80V3p1YVZKY19yczhiY3ZsbmpHeWQ4RzVoTUpqR0lFdlZ4SFdVQlXSAZACQVVfeXFMTTlkUzRiNjdQeG9JdXZmVGFvSGZhWGJuaGZEekhBSkU3eUdxM1pEQ25VRm5LdVFwY3E5eEhBZS05bEo4eV80Z2ZLMS00Q2p1MnBBczRUd19MQWhpOV9iUG9pRWhyRXFQbnEwNk93dWNGbE9LSERTN004RFd2VGFXT0dXXzBMakpMbFpuSkhETi1mVmVWazJZdVgtb0FqZHNiYU9hZkVkZlpFY0pXMEFLZFBjaVpwWGhnaHAxZGljRjd6eG9uTlFsTWtFQmYtYnZwRl9sYXNpSF9kd2toanNNVEdUM3NBMllIcnY4RUZPbzMxUkQ3RHFyaWpLaDEzZ1liSHBaSWFidlZHM24yYU5vVU0?oc=5",
+      "postedAt": "2026-11-04T08:00:00.000Z",
+      "dateLabel": "4 Nov",
+      "mode": "Rent",
+      "neighborhood": "Miyapur",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Telangana high court sentences ex-Miyapur station house officer to four weeks in jail in contempt case - The Times of India <a href=\" tar...",
+      "phones": [],
+      "id": 1098
+    },
+    {
+      "hash": "055c4e8da0756b",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSk9RMHB5akJxOVgyZXRjbjJtT3RwNHRvaDg3Nm1Vakp2TlM0azNsdTJRRnExdzlOd0prc1FFOThrcWdKN2M0UWEyVEhieEk4Q19lSWxjOEI2U1FERGs5Ry1vMTJ0MFNkTmx2dnhZTHg0VDNkMFhFbUxENzJ1eEYyd1V1ZHI0MWUzWFYyeVItTGFSVUxKeFhDSTlvUTBJdFZsZmFZWFhadE9SOFMtMUYyQkFnemNHaTM4SmFCNzBjMVVIWkNMLXJCQm02X2ZjRE5FSVRadEl3WmEyOEU2bkHSAeMBQVVfeXFMT3BGa1RDVWt2dzMxNGRCRHNOVWtkZHZNaG44X2N0OXlhMmZoblh6WlVyWkxSZktVWXJVdENFblBIMVhNbUkyekhka05WMXpOeWs1SENJeEM5ODVwX043Zm1rVEtHLXpXOHlPUDJtV0pwd3duVV9seU5Gbjl1UlFyTURkYS1wcm9MSVFHdUtvVU5FVlZzSG40bUNXV3hmQjJsVTJYNHU5WEdxclBqejgzNmhfWUZNOGd3dERvLXJ0dFNVVmFNb2Q1ZHlUREFwdDljbkoxRlg4OFR6Y0ttc2dWLS0tSnM?oc=5",
+      "postedAt": "2026-11-01T07:00:00.000Z",
+      "dateLabel": "1 Nov",
+      "mode": "Rent",
+      "neighborhood": "Bachupally",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "TG RERA Restrains Pacifica From Cancelling Flat Allotment In Bachupally Project - Deccan Chronicle <a href=\" target=\"_blank\">TG RERA Rest...",
+      "phones": [],
+      "id": 1097
+    },
+    {
       "hash": "a272ee795731",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1364",
@@ -799,6 +2545,677 @@
         "87895 37152"
       ],
       "id": 1013
+    },
+    {
+      "hash": "a272ee79573117",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1364",
+      "postedAt": "2026-10-31T07:48:50+00:00",
+      "dateLabel": "31 Oct",
+      "mode": "Rent",
+      "neighborhood": "Begumpet",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "2 BHK Flat for Rent in Begumpet Bharamwari Lane no 1 Meher Apartment near shivam medical, Hyderabad NO BROKERAGE&;&; OWNER WHATSAPP 87895...",
+      "phones": [
+        "87895 37152"
+      ],
+      "id": 1096
+    },
+    {
+      "hash": "1a09f3c70dbb6d",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOakJUdjBDM0dNTHhaNXNUQnBVb2p0LXNpa3NsS0lYQW9SRVM0a1BOdTIwZjFfLWxrQWNXcGUzS3JHUmhpa0xiRlJWaHNhVFgwNzdYWGJVakhZaHlUbTVBR01fV3psZEJCcnFLcDB2Mnh1ZjdteFQ2OWhCdmFpRE9jRmZGUTRRNEI2ZlRST2VGdEVYbWpNVzBwVdIBngFBVV95cUxNb0lYNEZjeU50d2xlandXNzJIX1JFYTZNQ1d3cnVka3ZUWERvZmJRdmlMelVqQzlvQUFXd1YzeVF0Y1lWdTBFWFEyYkdhdFFDd1puTmVXTUViMHQ1ME5ueEdJVjdzdVFLZEhPMXpxcDRTbHQzOEkzdmJuaWp0VjlLZGFIeXpkTkktamJ0Wkk1ZGxpNHA4TlZBVkNTVmJNQQ?oc=5",
+      "postedAt": "2026-10-31T07:00:00.000Z",
+      "dateLabel": "31 Oct",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Hyderabad: TGRERA bars Pacifica from cancelling flat allotment - The Siasat Daily <a href=\" target=\"_blank\">Hyderabad: TGRERA bars Pacifi...",
+      "phones": [],
+      "id": 1095
+    },
+    {
+      "hash": "d1366f17378a78",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2JFSWJWemQ1Nmg1MGxHLVJrVVl1Y2JudlMxMmlpUXpXZEstZnRaR3ZZVC1KNTE3WUw0VFBWb2YwR05XR19kRkd6ZzRDY2ZOaGJ2enFBRlRwZUVhRE5FazcybDc1VkR1bEpUZTRNcTMxSUxUc3RNbHd3QTV0akpwZ2J1eU9hNmVvUEdNMmRsNU9ob3dkR28ycnpabmp5LXRnbnFMcnhBRWZaOTJpSk11QVVPWDFEX3JiUDYzX2phbUxkTFk4ZGd6UXNBc182LU1w?oc=5",
+      "postedAt": "2026-10-31T07:00:00.000Z",
+      "dateLabel": "31 Oct",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "₹5.75L",
+      "summary": "Hyderabad: Homebuyer wins relief as TGRERA bars Pacifica from cancelling flat over ₹5.75 lakh demand - NewsMeter <a href=\" target=\"_blank...",
+      "phones": [],
+      "id": 1094
+    },
+    {
+      "hash": "766a7e0cf9a31d",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fa27d645c7b62c7c71e7c7a3f1&url=https%3a%2f%2fwww.indiatoday.in%2findia%2flaw-news%2fstory%2fmiyapur-land-verdict-supreme-court-confirms-telangana-ownership-ptag-3028699-2026-10-30&c=17711237630695710424&mkt=en-us",
+      "postedAt": "2026-10-30T05:26:00.000Z",
+      "dateLabel": "30 Oct",
+      "mode": "Sale",
+      "neighborhood": "Miyapur",
+      "bhk": "Villa / Plot",
+      "sqft": "",
+      "price": "₹000Cr",
+      "summary": "Supreme Court secures Hyderabad land worth Rs 50,000 crore for Telangana The Supreme Court upheld Telangana's ownership of the disputed 5...",
+      "phones": [],
+      "id": 1093
+    },
+    {
+      "hash": "c0ef779722cc65",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1362",
+      "postedAt": "2026-10-29T08:43:03+00:00",
+      "dateLabel": "29 Oct",
+      "mode": "Rent",
+      "neighborhood": "Banjara Hills",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "3 BHK apartment 4th Floor for Rent in Banjara hills Road Number 10, Hyderabad NO BROKERAGE&;&; MESSAGE ON WHATSAPP FOR COMPLETE DETAILS B...",
+      "phones": [
+        "90632 91912"
+      ],
+      "id": 1092
+    },
+    {
+      "hash": "c21a911601cb87",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNblR0SG9BTlhiMl92ZE9MS2RSaV9ZbjBvWlRpelgzczg5cVAtUXBOWXpma3E1eTVZWkFXWHNvSFZ1Y05vU2tkMzVKbGtCbnRsdlRDQ1RSNFVTOVZzUmRRN0xhbDZLTGluQVh5dE4yTnpQNDVRSjNNZGVNUlZNV2dSS1g4NmpVdGZubEhzRDM5VQ?oc=5",
+      "postedAt": "2026-10-28T07:00:00.000Z",
+      "dateLabel": "28 Oct",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "IHG signs 250-room Crowne Plaza hotel in Hyderabad - TTG Asia <a href=\" target=\"_blank\">IHG signs 250-room Crowne Plaza hotel in Hyderaba...",
+      "phones": [],
+      "id": 1091
+    },
+    {
+      "hash": "2cdbe43b51f92d",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1361",
+      "postedAt": "2026-10-27T01:59:16+00:00",
+      "dateLabel": "27 Oct",
+      "mode": "Rent",
+      "neighborhood": "Banjara Hills",
+      "bhk": "1 BHK",
+      "sqft": "",
+      "price": "₹22K",
+      "summary": "1 BHK independent house Duplex for Rent in Banjara hills Road Number 10, Hyderabad 22k rent 1Ac and Bed ️ in Side location MESSAGE ON WHA...",
+      "phones": [
+        "90632 91912"
+      ],
+      "id": 1090
+    },
+    {
+      "hash": "afaaca931df1ab",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdWdzOTJTTGxiNVhLUFVkVGRIZ0Ywbzcyb3BZNGxtcFUwMUhFZHJyN191eEtleXpXWFJqMFdQN2R0SV84VWFiYkM5cFZiMlFZR3Q5amxLMWlOWlpfYlNub0JWeTQ5aTUzemZRbG1raUxvdEhVdlRxMXU1LUt4anZSdC0xQWd4YU8zVk5BalRJdFdFc0FaMmpJOHZiLVQ5VnR3bkVtVXc1TlpoSVZsbkxNdTI2OFgtRHQzc0xYcXJIWWxod01JeUFkcGp4U190TGM2d1k1T9IB2gFBVV95cUxNVDktZjlzbWdhX0JVT3JqWHczdC16VTdLWDkwbHNwWjZORzlfWjFRczA5QkIyLWE1NVJ0bEhaRXRTZVpLU201V3VHdW9rbi12VmZTcTNVLUY1NFNON201M1J0d2o1VEloX0ZRNWUzTFlWVkhZa3FPTmctdzMxR0QzeHkwTFFJak9LNElXYkUtcE5hUmZKTUw4eHBOZmxFN0xmazhvaUJ0U0tfOGZyWjlnc1o4WkJ4X0xyOTBlbWNGNnFiWnlieWxPVHE0QkFHR01uMTRRZ3I4WFhTdw?oc=5",
+      "postedAt": "2026-10-26T07:00:00.000Z",
+      "dateLabel": "26 Oct",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Sex racket busted in Madhapur apartment, 3 Uzbek women rescued - The Times of India <a href=\" target=\"_blank\">Sex racket busted in Madhap...",
+      "phones": [],
+      "id": 1089
+    },
+    {
+      "hash": "ef0a1252cbc663",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1357",
+      "postedAt": "2026-10-25T12:33:26+00:00",
+      "dateLabel": "25 Oct",
+      "mode": "Rent",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Female Flatmate needed in a 3 BHK Fully Furnished Flat in Rajapushpa Atria, Kokapet, Hyderabad NO BROKERAGE&;&; ONLY FOR FEMALE&;&; CONTA...",
+      "phones": [
+        "74159 13820"
+      ],
+      "id": 1088
+    },
+    {
+      "hash": "73780fc804b8d4",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1356",
+      "postedAt": "2026-10-23T16:51:05+00:00",
+      "dateLabel": "23 Oct",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "3 BHK Flat for Rent in Rent in SMR Vinay Iconia, Kondapur, Hyderabad NO BROKERAGE&;&; OWNER WHATSAPP 9849189734 Kiran Guntupalli WATCH th...",
+      "phones": [
+        "98491 89734"
+      ],
+      "id": 1087
+    },
+    {
+      "hash": "8ec0e6a1e8b924",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNQXU0RFY3Q0NJaktIXzM2THJPR1cwYW9YYkVXd1pFU1NCeWJfZ0RsdUdGclVzSUlOYS02djJPdjdNVWV0VDFQMHZzR1Vpd0RJRTN4enlvNnJ3M0c3Y2dubE5yY3hXenBDLUNrQ3MzaHBDaUdBRTlmSUUwb2U1anlYdGM3TE1NRnhaNnFpaVlhUlItQVpQVVhUblRTTEw2TUhqYmxtMjZNaGF4WGk2ei1zUUJkODNGdHFYTlJXa0hlVVlGT3ZnV3FyTWlGSkpiY2NQLXVObk4tVUwyZGd3NW5UZ09rdUUySDYxSk5SRVhWbUhiMF9XSWdQLTYwcjdYVXJkbWtUTkxGVVFLVGFubzh6UW1xUVhKcklZTU42VkhjWnV1bTNBTUlvXzJYZzB0Y2hJT1MwZVVGY0l4UdIBvwJBVV95cUxPODE4UlkyOVlyYmkzSWNuTHJtWlkzSE1mMmZ4MmpCZ25fVWE4ZGtWNzNYbENsNEZWRHBSakpnVzFRYzFQTU5YR3lKUzNFTVQxRmxrTlpsSGdaVnR6NmRFN3Jza0tPYldHVmU5elJMbUFFbTdfYlJSa1g5S2gzMC00R3FGRVZScEdMMDdERHV2ZG5PZVpZaVQzb3pmNlMzZzlYNzRzd09GWWNjMWVHMG41T2N5emUwLWctVmN6aTEwV0FDVjdwZ2NzMEpiekRPTGRYaTNwU1doWlZNaDdjUlFFNkxEYzlocXBOaW5FeTQ2MmdnV1hBRFJZbjZ0Q0U0Z2hBeGhyUVVqelZWSFdTUGV5cE56WVYwRDhsNG5zVlNTVWI2b0ZuamlESDhVWVR2YWxXaFp1c3FkcjBKdVNiMUo4?oc=5",
+      "postedAt": "2026-10-22T07:00:00.000Z",
+      "dateLabel": "22 Oct",
+      "mode": "Sale",
+      "neighborhood": "Jubilee Hills",
+      "bhk": "Villa / Plot",
+      "sqft": "",
+      "price": "₹60Cr",
+      "summary": "Prabhas Rs 60 crore Hyderabad villa: Inside ‘Baahubali’ star’s luxurious Jubilee Hills home with grand sta - The Economic Times <a href=\"...",
+      "phones": [],
+      "id": 1086
+    },
+    {
+      "hash": "bb65af52629cd1",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVUZwMnJXX2lmbTB5ZmU0NklkTUZmaThEdVVSQUI5bWhMRGsxN2pWNzEwTFBGVTgtblpmTGFvQ1RucWwzSW1NUmg0RjNxSVdiS2JFS0U2aU9JbVhfLVZ4clUwdktXZTlzUVpQVTVvRkxQTUdyRUNSNVhRc3VYSTVtWGthUTg0UkxQMGgtd2w5dnk5eklQd2c?oc=5",
+      "postedAt": "2026-10-13T07:00:00.000Z",
+      "dateLabel": "13 Oct",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Hyderabad Techie, 29, Dies After Falling From 30th Floor of Apartment - Xpert Times <a href=\" target=\"_blank\">Hyderabad Techie, 29, Dies...",
+      "phones": [],
+      "id": 1085
+    },
+    {
+      "hash": "184985e3c57ec9",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjA1czMxOWZsS18yQ0tzYk5MTGIwdUpjY25lbzdxYnFuNEZyZzVPaEFLX2ZfaVFQODZ6aVUxU2VObjZHeDdPQWcwVXlPS2w0dzJhZUg0R3ZvYmNVZzF1YUx0SmI2NGk5a3JjV05LQlpmandZMWEzSnExTkgwM0NnM1NZcmphMms?oc=5",
+      "postedAt": "2026-10-13T07:00:00.000Z",
+      "dateLabel": "13 Oct",
+      "mode": "Rent",
+      "neighborhood": "Nanakramguda",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Hyderabad techie found dead in Nanakramguda flat - Hyderabad Mail <a href=\" target=\"_blank\">Hyderabad techie found dead in Nanakramguda f...",
+      "phones": [],
+      "id": 1084
+    },
+    {
+      "hash": "b9bc746dfe03cc",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWUZWN2V3MDlXZHF5amNUbldNN1dSM3U2eGhBd29faVkyaVpFSGtJQkZSdEtYa1dzUG0wLWs1bi1RTTJFcjZrZ3BuR1Y1TnA0cG9IQVdlTjEwY195OFlLMWZ1QjVpT2pPZ3hLaTFtRkd3Z2VsWTJVQi1LLU9IeFdEZ1ppclBJZjBfZjJGd29VbEY4RDE5ejNGeXRVbHdJYm1QMS1zVmwzRnZJWFVhMUpMeHlGT0h3MjVXXzBVemNQdmIxQTV1M0s0OE5ESmhUendieXU5d0poMNIB3AFBVV95cUxPemJDUjFwSksyQWtCUWtyZEhaWTFTbTZBc3NxVjZXeVRnZEtlOW5rTFk1bEI2ak9OVjZvd3hVQ1FHRGlRc3VLQmdmQjNzVmxYX3R3ZC0tQy1hWHZoN2gwWnlMRXB4ZWEwSkN0THItZVZRY1oxUkFnM2pmdVBDVDUwTGVwSGpodldmYWpMZTR1TVR3UHgzb09UMHBIWkxVU3RuTTVXdDAzcXMwTHphODQ5LUxnc0UwSVBWRFpxUWRVNFB4NXdraVpNUXVMU3dYZlFBeWJMY1FCWG56NEFf?oc=5",
+      "postedAt": "2026-10-13T07:00:00.000Z",
+      "dateLabel": "13 Oct",
+      "mode": "Rent",
+      "neighborhood": "Nanakramguda",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "29-year-old techie dies by suicide at apartment in Nanakramguda - The Times of India <a href=\" target=\"_blank\">29-year-old techie dies by...",
+      "phones": [],
+      "id": 1083
+    },
+    {
+      "hash": "2b07697f96f948",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUWN1TW8zNnVvUEJySmRCZWk0WDkxdmozRnVVRm5Zak5fa0wteEVnWDBJQ2ZtcENHdnpSS0JQejhNUGZzN0tUeDV2MURwUFo2SF8wQ1BNNUFGLW1udnBESDBmMGlsTE1GMUFFb1MzWnpMQ2w5aVBjX0RVTmNzZ2RFcmlWUXc3VXdjRmZaVFplcXd1b1JBUjNsR1VrMHotWTRrbTgxLWlVQ05WZ1NzOGhPUlJSNWRrakxWVEU1c05fSDBvWk1GWGpSRzZDMFFpRF9YbG9xMUg0V2Q0aFNZNWlQRU1manVkNzlzWWE5a9IB8gFBVV95cUxQWEtWUW0zYjlZM21aWmpkQjA4RkFNelRBMnJsQnNfSWlabEdrUDJ0c0JHVG9wU25PODZhX2o2RUZ0Z09fVUt2S3NEbElJbDY5NzNvUlVUaDFOQ0M4emk2bkhrU2hOUm1rWjdCWEk1QVdwVzZlckd1dFpJMFA3d205b3d0SE9vb2FyenNVNlE2MnlUbVRHN09rTGJOcGEyUkx1VjdEU2F6eExOMlFOOTg5TWJvakpWSUFDSlBVQ0JYczByX1NiUVhVSmhmaWgza1I0Y3R5R3MxeTV5TW1mb0RwN2dhNE1TMWVVT0s0MlQxSWJzQQ?oc=5",
+      "postedAt": "2026-10-13T07:00:00.000Z",
+      "dateLabel": "13 Oct",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Hyderabad: 29-year-old software engineer dies after falling from 30th floor of apartment - India.com <a href=\" target=\"_blank\">Hyderabad:...",
+      "phones": [],
+      "id": 1082
+    },
+    {
+      "hash": "758c1330eb3989",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3RodlFLMm5rUldkampDc3czZ3I4Q2JKQjh6YmtKZ3JwYzc4VGtOc0N2WmRUWk5vcXZwc1pqVzRhZHpqRkY3dlJrbTd1QW1tOTFCbTVwbkIwUkhvdWJna09fd3lFVVh2a2ZoM1hpOHlZNG5jSUdweHNrSVBFYUNENWt2VVpablBIcDlpWFM1YnhmNGxIZm95bDgxYWvSAaIBQVVfeXFMTnNka0dhcjFSci01amlCSWZMcUV3amR1X0xqdWxmOVMtUUxzSkV4UFhEQ2hId2FneFl1WjNxbGl5ZlhnM2dYQ3FZM2ZaZjBZQzFIdUgyMjJRYlNmT29CVmZkNjcxSmVfdXYybXRVOWFYSF9GUWJBNEJEOGwyYW5pd2h3VjFLQWlERU9Uc0o1V2tUNTlEMjVJOXktMF80QnhacGlR?oc=5",
+      "postedAt": "2026-10-13T07:00:00.000Z",
+      "dateLabel": "13 Oct",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Hyderabad techie dies after falling from 30th floor of apartment - The Siasat Daily <a href=\" target=\"_blank\">Hyderabad techie dies after...",
+      "phones": [],
+      "id": 1081
+    },
+    {
+      "hash": "4bd62cab99c85b",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1349",
+      "postedAt": "2026-10-12T08:01:12+00:00",
+      "dateLabel": "12 Oct",
+      "mode": "Rent",
+      "neighborhood": "Hafeezpet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Female Flatmate needed in a 3 BHK Flat in My Home Jewel, opposite to GSM Mall, Hafeezpet NO BROKERAGE&;&; ONLY FOR FEMALE&;&; FOR MASTER...",
+      "phones": [
+        "94948 27470"
+      ],
+      "id": 1080
+    },
+    {
+      "hash": "3c32b91ae97f11",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tcWZzM1NuUmoxUFdxc01USTJxWVhac2xKRWpGdklfaS1tNTNRaldIblpzd2J6ZklCWnkzMDZ5dFM0dWE3dEZqUnpjcy02Qkhnbk9WM0NFS193TEE5dGxrRVhBRERNSTFTbnJlRXNRTFlhaFV0bWQ0TGZaMERIT00?oc=5",
+      "postedAt": "2026-10-12T07:00:00.000Z",
+      "dateLabel": "12 Oct",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Software engineer found dead in Kondapur flat - Hyderabad Mail <a href=\" target=\"_blank\">Software engineer found dead in Kondapur flat</a...",
+      "phones": [],
+      "id": 1079
+    },
+    {
+      "hash": "743cbab1442eb9",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1346",
+      "postedAt": "2026-10-11T08:23:30+00:00",
+      "dateLabel": "11 Oct",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "1 BHK",
+      "sqft": "",
+      "price": "₹12K",
+      "summary": "Female Flatmate Needed in a 1 BHK Flat near Wipro Circle , Hyderabad Location: Near Wipro Circle, Hyderabad NO BROKERAGE&;&; Rent: ₹9,000...",
+      "phones": [
+        "73824 67732"
+      ],
+      "id": 1078
+    },
+    {
+      "hash": "fedfd2a71a4ca2",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1345",
+      "postedAt": "2026-10-10T16:45:01+00:00",
+      "dateLabel": "10 Oct",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "₹17K",
+      "summary": "Female Flatmate needed in a 2 BHK Flat in Kondapur Female Flatmate Needed | Owner’s Post IMMEDIATE MOVE IN Single occupancy room in a ful...",
+      "phones": [
+        "99666 93007"
+      ],
+      "id": 1077
+    },
+    {
+      "hash": "fad55b80dd0c5e",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1342",
+      "postedAt": "2026-10-08T14:37:25+00:00",
+      "dateLabel": "8 Oct",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "1 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Female Flatmate needed in a 1 BHK Flat in Gopanpalle, Hyderabad NO BROKERAGE&;&; Location: Gopanpalle. 1bhk house looking for a female fl...",
+      "phones": [
+        "73821 07977"
+      ],
+      "id": 1076
+    },
+    {
+      "hash": "ce78747aed3d26",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fabfe44bc5b6c951abd5527e2d&url=https%3a%2f%2fwww.realtor.com%2finternational%2fin%2fkompally-hyderabad-tamil-nadu-250120160647%2f&c=2229188384759712437&mkt=en-us",
+      "postedAt": "2026-10-07T17:00:00.000Z",
+      "dateLabel": "7 Oct",
+      "mode": "Sale",
+      "neighborhood": "Kompally",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "Kompally, Hyderabad, Tamil Nadu Kompally, Hyderabad, Tamil Nadu Apartment. This 3 bedrooms 3 bathrooms Apartment is for sale on realtor.c...",
+      "phones": [],
+      "id": 1075
+    },
+    {
+      "hash": "47f24a3791034e",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1340",
+      "postedAt": "2026-10-07T07:20:43+00:00",
+      "dateLabel": "7 Oct",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Female Flatmate needed in a Fully Furnished 3 BHK Brand New Flat for Rent in Jaswitha Cyber Nest, Kondapur, Hyderabad ONLY FOR FEMALE&;&;...",
+      "phones": [],
+      "id": 1074
+    },
+    {
+      "hash": "f4c2954644783d",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQWpYT3Itd2JJcDlDU2V4LXFRS3JKNURNX3dINVo1NWdpNE1rVFZ5VFlXLWgzX3pYWVNSR0VPdUg5VlpzYzI1bHBwRnA5S3FvWnoxUVBmdzlPdlV0RnVyTjBLY0xBN1dvSlJDV3ZrNUVlck9zaV9aeUpuMTNpS1BsUVBKTWZNV0c4YkNrZmozVXlkYm11dVVkWllfNENHUlQzcTVTUnVGQWxFRmNESWJvNjBSOW1CSHVPVkZV?oc=5",
+      "postedAt": "2026-10-07T07:00:00.000Z",
+      "dateLabel": "7 Oct",
+      "mode": "Sale",
+      "neighborhood": "Tellapur",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "Hyderabad homebuyers allege Rs 500-crore fraud in Tellapur pre-launch flat scheme - NewsMeter <a href=\" target=\"_blank\">Hyderabad homebuy...",
+      "phones": [],
+      "id": 1073
+    },
+    {
+      "hash": "8b1b36ce17a236",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1339",
+      "postedAt": "2026-10-06T08:02:04+00:00",
+      "dateLabel": "6 Oct",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹22K",
+      "summary": "Female Flatmate needed in a Fully Furnished 3 BHK Brand New Flat for Rent in Jaswitha Cyber Nest, Kondapur, Hyderabad NO BROKERAGE&;&; ON...",
+      "phones": [
+        "82975 89083"
+      ],
+      "id": 1072
+    },
+    {
+      "hash": "eba0b7a6ed1002",
+      "source": "Web RSS",
+      "sourceUrl": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0af2fb27a947e7a7ead43fee08f0db&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fbengaluru-man-moves-to-hyderabad-regrets-it-after-15-days-is-there-anything-good-about-this-city%2far-AA2dEMAW&c=18086624243168114701&mkt=en-us",
+      "postedAt": "2026-10-06T02:07:00.000Z",
+      "dateLabel": "6 Oct",
+      "mode": "Rent",
+      "neighborhood": "Hafeezpet",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Bengaluru man moves to Hyderabad, 'regrets' it after 15 days: 'Is there anything good about this city?' A Bengaluru man’s first few weeks...",
+      "phones": [],
+      "id": 1071
+    },
+    {
+      "hash": "c8ba8ead318260",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTVxQWhROGNQZDQ4MTlFbENDczF5M0xqQlBOZDJ2aDdabGttZnFVQWJkR215NTBocHhYV29abFh1UnhLNEJvWkhYZE9DUjJnTzVMVEhyYUZoSzh2UjNwS2VUOVJlTGdKU1FlendIWGZEaFZxbUo2MG8xSkRLWFJTUnlVdHRrU08wRkVvREwyV0htU2lQak1IOGZ3?oc=5",
+      "postedAt": "2026-10-04T07:00:00.000Z",
+      "dateLabel": "4 Oct",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Madhapur restaurant row leads to cases against owners, tenant - Hyderabad Mail <a href=\" target=\"_blank\">Madhapur restaurant row leads to...",
+      "phones": [],
+      "id": 1070
+    },
+    {
+      "hash": "0f274298aef773",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbUxmMFpzMEVaOVJDdTdWaGdJNmpRR1pLWU9adE9tNkhkVXJUbmNlVXc4Rl9vSWpNSjBQb0VhLU5YdmhYdXZlU1dmZnBNbWkwYUlfTWRaOGxKNTFQSVdDM1JycDk3UG0zVldOOUpWdnl1T0UwTURMSGlJOENVaVJvSF95RXR6MEJKZXRRYU5HSDdYdFVOeW9PbF9scGpKbC1rcFd1VmMyU2Q1UXk2TDVZY2NGSHJZWENHaHY0YUN1YTVJN1cyZXc?oc=5",
+      "postedAt": "2026-10-04T07:00:00.000Z",
+      "dateLabel": "4 Oct",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Hyderabad: Rent dispute turns ugly, Lucky Restaurant, Madhapur vandalised; 2 cases registered - NewsMeter <a href=\" target=\"_blank\">Hyder...",
+      "phones": [],
+      "id": 1069
+    },
+    {
+      "hash": "d5d3d301a075d5",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZzFHbmxBVWFfdGd5aWlDRkg1T2NZM05hWm5sM2NRRlpLSlBjLUYtRS1CVFg2Rl9YSWtTRDdLU3BReVlkV0RCNkpaRllpRmxjcGYyMHNMcldaazFnQS1kSmhkM0FXdjQ5YjJsaGVySVd2SDdFeEU4Umluc0hfM3BwX1I4TWV0OGJxZWJ4VjZoSjlQZS1FcGpvTmtoTUpXSk1BbHloSjlsZ1N4LUlicDRDN0lvOURrczE3OTBrSFJBcXA5aXBJWEpuZlo3WU11ZXhC0gHWAUFVX3lxTFBXdkY5NWpuM2ZVQ24zRmE4ak8xbEhnX1hOWnRIbFlKSDI4YjdjUEJ3ZFNUdzBmZUdsZzNPVDFiQVZEOElvczhWblVtWkltX1hZbUk2bWROUkpVaDlSYzhuTHJpcV9YRFQ1bFd1bUl2enhMa2hSYWZIZTlzYXU0aC1yZ0IxUUNmY3ZVa1VLUFhwanNnaFUwZ0FYYmxhUHBGVnMwTXJLaGt6dGUydTNaYUlGR0Zkdk5EcHByeUN3R041d2hKbFJxbU9jWTA0T25EbmlJNEowS1E?oc=5",
+      "postedAt": "2026-10-01T07:00:00.000Z",
+      "dateLabel": "1 Oct",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Madhapur Police Warn Service Apartment Owners over Illegal Activities - Deccan Chronicle <a href=\" target=\"_blank\">Madhapur Police Warn S...",
+      "phones": [],
+      "id": 1068
+    },
+    {
+      "hash": "922b25b67da9dd",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmZWRFAzOWhZcmdTWnVVeE1iOVY4WlRNQjVMN0duWS1DT3QxY0ZCWTJzN0Zmc2s4MW85cHVWWTZkcF9CbHo5U1pKY1FETU5jX0Y3VlQtX2cxT3dBM2k3MWVEZmgxTXFfaTBjbzdzdnVlR2RYOTZtVDlXSlh6aXpZd2JxYUFUVXZL?oc=5",
+      "postedAt": "2026-09-28T07:00:00.000Z",
+      "dateLabel": "28 Sep",
+      "mode": "Rent",
+      "neighborhood": "Narsingi",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Suspected interstate gang breaks into flat in Narsingi - Telangana Today <a href=\" target=\"_blank\">Suspected interstate gang breaks into...",
+      "phones": [],
+      "id": 1067
+    },
+    {
+      "hash": "74370e6d8a8103",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRWFuUnBPMWw2U0trQ1c0ZVZibHBaMjRTWEZEVWw4M3hpWU4zbXhiNGJQVFdXNGZpb3hDbGN4XzdvQnlnNDVHaTlyamJHOHg1c21vMEQ4MDdpYWxYX3BJQ1BGYnIzQXJ5SEFUVHp0bGk1bGl0OTROZ3pTS3hROTNxc0xjbUpxanY3TWl4eWxCc0xKRFMtbkllSDdSVWoxd04xMTZOOUVLX3dEZ242SmhObDZhaTZ2OXpkdXdKcEIxVlhzVnF4em1HWjIwSlp1WmpXZGw1VTR2WWdHcnJxZ2Fv0gHmAUFVX3lxTE5IVnBNLWxwZEdfc3J3ZGducS1IUW43dnR6aEkxRzlqVlRVNFBHb2JFWEJHUXEtRXN3UEVGUVhITG9lN3lsbmtzZ1NjSy1palVRSmdPQU9kOFpWRUhEdXhlWEtNdkJwd0g5TDlOeldmdmNHcTY4YzRmeEdvOFhDM3R4NDJNMjlVMjZqc20tWEVCREoxMngwazhKQXgtWm84UGJTSVZuRnVaVjhfSjRmamFBLVJQMUpsdm9KNDA3WTF6bUN4S0E1RWVsWVpuNklBeDYxNTBRNVpnQjNZY3pucUFFSXRVcXFB?oc=5",
+      "postedAt": "2026-09-28T07:00:00.000Z",
+      "dateLabel": "28 Sep",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Six-member ‘chaddi gang’ breaks into Manikonda apartment, threatens resident with weapons - The Hindu <a href=\" target=\"_blank\">Six-membe...",
+      "phones": [],
+      "id": 1066
+    },
+    {
+      "hash": "83eda68a454f9c",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOekRtSE1RaTRiWTFmMl85N0RfeHVCSmxzcGJiWUpqWXhlbzRkMGJDQjV4bFVQdFdRZzNWa2JzOFhySGI3OWhRczM0cGRBYmlnbmN2Rm5Obm5CLWVMNnl6VDJENU5OLUdZNElBdkNqZ0tfT2d2N0Fhcnl2WXNWSENzQTBydW1LdVdyREwxLTUyX0xzSlE4R1pIVUJwOHh5WlFsWHRUMWVBVFp5Y2ZzRzhJ?oc=5",
+      "postedAt": "2026-09-28T07:00:00.000Z",
+      "dateLabel": "28 Sep",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Six ‘chaddi gang’ members break into Hyderabad apartment, steal valuables - The News Minute <a href=\" target=\"_blank\">Six ‘chaddi gang’ m...",
+      "phones": [],
+      "id": 1065
+    },
+    {
+      "hash": "f66b1fa8030a2a",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWlhiUFdxYW56RjhPaVMwQnk0SWM3UHJ4MGF3aEJwRHRNMEltclozWUpNVHFPM2xVVk5zRlBIdDlBOGxyZlhxdDFkRjNJTVMzVzkyRVRqXzdpT21XQ2xOc1JyaE56RmpNQmNMYVdkUzFuTWxiU2J6NHBwODNmN0t5Vlk1Q3pwQ3l6OW02dnJqcw?oc=5",
+      "postedAt": "2026-09-28T07:00:00.000Z",
+      "dateLabel": "28 Sep",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Chaddi gang sparks panic in Manikonda after apartment break-in - Hyderabad Mail <a href=\" target=\"_blank\">Chaddi gang sparks panic in Man...",
+      "phones": [],
+      "id": 1064
+    },
+    {
+      "hash": "a2efb95fe8a184",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWDczcml5Ui1KUE5oV2YzSTA1SUVGUzBXanlmX01BNFA4LXhWWVhZMUNGT1Bab09DeEZHajZ2QnRja2VPNllwZExpWHptTk1xcVdWSUtObFdoUjg4SjdLdUZlOU5zNkVlVTRjclA2MkFjQVZjWDRpVWF6OHR3WlNITjNuTUJxSWlCd0JEVGpaWVrSAZYBQVVfeXFMT1dZUVJFTERWX1BQWG53aEhTdWNrR2RITktDVjN0MUpnUG85c3VmR2RHZV85dDNET21GdTFKRGJzdWxqYlRJRVRydU1HaDRQQnk0NjFneE5yV3lQNkxieW1yN3BMdjVGSldOWFpzd2pmTEFSRjdka0E4RmxLZ1VhNW9BSGVjWW54Rjg1R1Z2NUFPRnZyM0VR?oc=5",
+      "postedAt": "2026-09-28T07:00:00.000Z",
+      "dateLabel": "28 Sep",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Video: Chaddi gang members break into Hyderabad’s Manikonda flat - The Siasat Daily <a href=\" target=\"_blank\">Video: Chaddi gang members...",
+      "phones": [],
+      "id": 1063
+    },
+    {
+      "hash": "87659495564b6d",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVTY3ZWNNc3I3SUJxYnkwekY4OHBGYmVMVzE1SzVMbXZTUlVxQm40RVA5c2ZTUDBkS0E0dkxxYXEzekt5R09CUEl4NTRfZ0hnTkRJQ0VaRFBWNGhGS2E4WTV6NDVRU3lUTUZkQmRhTHdZR18xS1l5dEwxYTF0RlVkc0NoRm16Z1FtWnZ5ZHhVa3pzRlVnZFVzOTdjUUtJaUNkbkkzWE9PcGpmc2hNTUtJN0xCRWY?oc=5",
+      "postedAt": "2026-09-24T07:00:00.000Z",
+      "dateLabel": "24 Sep",
+      "mode": "Rent",
+      "neighborhood": "Patancheru",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Lemon Tree Hotels signs deal for 90-room hotel in Patancheru - scanx.trade <a href=\" target=\"_blank\">Lemon Tree Hotels signs deal for 90-...",
+      "phones": [],
+      "id": 1062
+    },
+    {
+      "hash": "944b49e80c817e",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcWtHUlJ2bHhSbGhVdlFQYjA3QWpRSnlCZ2liODRkdjBta3hLNndRNlBLR0FnRk9YWUxfMzVLaFBrZW1rcVdBNTdaX29HNVc5MVJEUHcwMlZ3TmxMb2ZsSDJoNTZLRzM0bFZVWGlhWEYyazlpenhsZHV5LVJHN0xMWXNOaWZsbnc2NGV0MktCNUsta1VjeVFjY0Y0R0s5RFAyMklROUxQWGl1RHlaUmx0RVpLSzZjc0gydEs1Tmg0TWJlNXZuckJITnhoTmxjTUhQUXNRWkhB?oc=5",
+      "postedAt": "2026-09-21T07:00:00.000Z",
+      "dateLabel": "21 Sep",
+      "mode": "Rent",
+      "neighborhood": "Tellapur",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "'No third-party rights': TGRERA sets aside order blocking flat registration in Tellapur’s Tripura project - NewsMeter <a href=\" target=\"_...",
+      "phones": [],
+      "id": 1061
+    },
+    {
+      "hash": "fba47ca7e13090",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1317",
+      "postedAt": "2026-09-11T09:05:04+00:00",
+      "dateLabel": "11 Sep",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "2 BHK Semi Furnished Flat for Rent in Infocity elegance, Diamond Heights Layout, Gopanpally, Hyderabad NO BROKERAGE&;&; AVAILABLE FROM 1...",
+      "phones": [
+        "97030 82805"
+      ],
+      "id": 1060
+    },
+    {
+      "hash": "2ac1350a41a22f",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMVB1OWJyYUppamV2bjNTY0VaRVk3bExqdlpBUHZ0ZkVoNW9LQVVaZjBKajhtbU1jSTkzZWVrYllSb19jSktiZGtIbktOUExUT2dMTVcyWmdscVA1N0c5dzRRdTFnQ1lhXzdoYzFfSzdtcWZvNGwwS1JwZHctYVUyN0ZEbUdWdG9rT2FZNTROc0N4MDdMN1HSAZsBQVVfeXFMUG0ydGVHM2NUTjVMaDZjVm5NNWRabTk3d0pQanhjUm13VGk1ay1GeGxTNVYzeTdPbnppLUUyVzBDdHprbFUwcWtjQ251WGFiRHc0Mjl3SlI3VVplMWtCLTZhSzJncXh2MlpMN2VzQ0RJQ1pOemg2RE4wNzF4LWVFaXVZNUFsSFkxMU1TbURIbnVjZlp4aDBBZEdHTEU?oc=5",
+      "postedAt": "2026-09-11T07:00:00.000Z",
+      "dateLabel": "11 Sep",
+      "mode": "Rent",
+      "neighborhood": "Attapur",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Fire breaks out at flat in Hyderabad’s Attapur, no casualties - The Siasat Daily <a href=\" target=\"_blank\">Fire breaks out at flat in Hyd...",
+      "phones": [],
+      "id": 1059
+    },
+    {
+      "hash": "fb7853ee4f670f",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFZPSUEzdjAwOFBLVXk4Q0FJMl9sNXZBQ3E2TW1XQzFlcWhES3hFajV4eGVTR3dLaVA1SDJjTnZvV1g5WHQ3aF90M20tLUdGVDBHLUdxMG5RWHZuTmRGRkpWdjI0MWE1RXVOSW1mY3FTWGg5ZnpDbzloQXdjX09jbG9GUGFzdFE?oc=5",
+      "postedAt": "2026-09-10T07:00:00.000Z",
+      "dateLabel": "10 Sep",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "₹40L",
+      "summary": "TGRERA orders Vasavi Infracon to refund Rs 40 lakh to flat buyer - Hyderabad Mail <a href=\" target=\"_blank\">TGRERA orders Vasavi Infracon...",
+      "phones": [],
+      "id": 1058
+    },
+    {
+      "hash": "8fd2c3723ea8ea",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hQ2N3RGFkcnpaZzFPcWU3eGw1TVpwSk9nNzhJVVZPZDFpM3B5eHE0YkQxN3lNYzA2SGFuOWY0TUswU2JFc2F1TVNERm5WTHd2b3FOd0NMLVlyb0s2b1hvZWxBMFY1akU5SGNDeVpkRS15N0VmNGc?oc=5",
+      "postedAt": "2026-09-09T07:00:00.000Z",
+      "dateLabel": "9 Sep",
+      "mode": "Rent",
+      "neighborhood": "Banjara Hills",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Banjara Hills House Theft Solved, Suspect Held - INDToday <a href=\" target=\"_blank\">Banjara Hills House Theft Solved, Suspect Held</a> <f...",
+      "phones": [],
+      "id": 1057
+    },
+    {
+      "hash": "372a3ad727c739",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1313",
+      "postedAt": "2026-09-07T03:45:46+00:00",
+      "dateLabel": "7 Sep",
+      "mode": "Rent",
+      "neighborhood": "Hyderabad",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "2 BHK FLAT FOR RENT IN UDAYA POLYGON APARTMENTS, SAPPHIRE BLOCK, CHANDANNAGAR, HYDERABAD NO BROKERAGE&;&; OWNER WHATSAPP 9381180345 Mr. S...",
+      "phones": [
+        "93811 80345"
+      ],
+      "id": 1056
+    },
+    {
+      "hash": "c226cc1b7599fe",
+      "source": "Web RSS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLVl6c2dnTlRTSHNwel9reFJ6V3JpdXpsa0RzUVVReFdYUW9tWE9sY0tBY2FxRWxTOElod0NRbW9XVUw2cGJKbDVtLW41azg4blNvR3owbVhLRVpiTW1YRnFkb05UOC1OWndLS21qNElfUUUwWVctSkZHeDIyLUxVeXU3MlMyV0JuX1gtclVaekdfbS1iVFJMRUxmQQ?oc=5",
+      "postedAt": "2026-09-05T07:00:00.000Z",
+      "dateLabel": "5 Sep",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "Property",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Gachibowli: Flat owners battle drainage water after building collapse - Telangana Today <a href=\" target=\"_blank\">Gachibowli: Flat owners...",
+      "phones": [],
+      "id": 1055
+    },
+    {
+      "hash": "8e9e51ad734edd",
+      "source": "Telegram",
+      "sourceUrl": "https://t.me/Hyderabadrental/1308",
+      "postedAt": "2026-09-02T07:23:59+00:00",
+      "dateLabel": "2 Sep",
+      "mode": "Rent",
+      "neighborhood": "Kollur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "3 BHK Flat for Rent in Signature Atlus, Kollur, Hyderabad NO BROKERAGE&;&; OWNER WHATSAPP 9652869992 Mr. Sindhu APARTMENT NAME: Signature...",
+      "phones": [
+        "96528 69992"
+      ],
+      "id": 1054
     }
   ]
 }
