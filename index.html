@@ -11,98 +11,148 @@
     :root {
       --accent: #38bdf8;
       --accent-soft: rgba(56, 189, 248, 0.16);
-      --accent-border: rgba(56, 189, 248, 0.42);
+      --accent-border: rgba(56, 189, 248, 0.45);
+      --bg-base: #070d19;
+      --bg-grad-1: rgba(56, 189, 248, 0.16);
+      --bg-grad-2: rgba(129, 140, 248, 0.16);
+      --glass-bg: rgba(15, 23, 42, 0.64);
+      --glass-subtle: rgba(255, 255, 255, 0.05);
+      --glass-border: rgba(255, 255, 255, 0.11);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --text-subtle: #64748b;
+      --row-hover: rgba(255, 255, 255, 0.04);
+      --bar-bg: rgba(2, 6, 23, 0.52);
+      --tile-filter: brightness(0.82) contrast(1.08) saturate(0.85);
     }
+
     body.mode-sale {
       --accent: #f59e0b;
       --accent-soft: rgba(245, 158, 11, 0.16);
       --accent-border: rgba(245, 158, 11, 0.45);
     }
+
+    body.theme-light {
+      --bg-base: #eef3f9;
+      --bg-grad-1: rgba(14, 165, 233, 0.16);
+      --bg-grad-2: rgba(99, 102, 241, 0.12);
+      --glass-bg: rgba(255, 255, 255, 0.76);
+      --glass-subtle: rgba(15, 23, 42, 0.04);
+      --glass-border: rgba(15, 23, 42, 0.1);
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+      --row-hover: rgba(15, 23, 42, 0.03);
+      --bar-bg: rgba(248, 250, 252, 0.85);
+      --tile-filter: brightness(1) contrast(1) saturate(1);
+    }
+
+    body.theme-light.mode-rent {
+      --accent: #0284c7;
+      --accent-soft: rgba(2, 132, 199, 0.12);
+      --accent-border: rgba(2, 132, 199, 0.45);
+    }
+
+    body.theme-light.mode-sale {
+      --accent: #d97706;
+      --accent-soft: rgba(217, 119, 6, 0.12);
+      --accent-border: rgba(217, 119, 6, 0.45);
+    }
+
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background:
-        radial-gradient(circle at 12% 10%, rgba(56, 189, 248, 0.18), transparent 36%),
-        radial-gradient(circle at 88% 18%, rgba(129, 140, 248, 0.18), transparent 38%),
-        radial-gradient(circle at 50% 95%, rgba(16, 185, 129, 0.12), transparent 42%),
-        #070d19;
-      color: #f1f5f9;
+        radial-gradient(circle at 12% 10%, var(--bg-grad-1), transparent 36%),
+        radial-gradient(circle at 88% 18%, var(--bg-grad-2), transparent 38%),
+        var(--bg-base);
+      color: var(--text-main);
       min-height: 100vh;
+      transition: background-color 0.25s ease, color 0.25s ease;
     }
+
     .glass {
-      background: rgba(15, 23, 42, 0.62);
+      background: var(--glass-bg);
       backdrop-filter: blur(18px) saturate(150%);
       -webkit-backdrop-filter: blur(18px) saturate(150%);
-      border: 1px solid rgba(255, 255, 255, 0.11);
-      box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.45);
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.22);
     }
+
     .glass-subtle {
-      background: rgba(255, 255, 255, 0.05);
+      background: var(--glass-subtle);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      border: 1px solid var(--glass-border);
     }
+
     .pill-btn {
       border-radius: 9999px;
       transition: all 0.15s ease;
     }
+
     .pill-active {
-      background: var(--accent-soft);
-      border-color: var(--accent);
-      color: #ffffff;
-      box-shadow: 0 0 16px -3px var(--accent);
+      background: var(--accent-soft) !important;
+      border-color: var(--accent) !important;
+      color: var(--text-main) !important;
+      box-shadow: 0 0 14px -3px var(--accent);
     }
+
+    .listing-row:hover { background: var(--row-hover); }
     .leaflet-control-zoom { display: none !important; }
-    .leaflet-tile-pane { filter: brightness(0.82) contrast(1.08) saturate(0.85); }
+    .leaflet-tile-pane { filter: var(--tile-filter); }
+
     .area-label {
-      background: rgba(15, 23, 42, 0.86);
+      background: var(--glass-bg);
       backdrop-filter: blur(8px);
-      border: 1px solid rgba(255, 255, 255, 0.22);
+      border: 1px solid var(--glass-border);
       border-radius: 9999px;
       padding: 2px 9px;
       font-size: 11px;
       font-weight: 700;
-      color: #e2e8f0;
+      color: var(--text-main);
       white-space: nowrap;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
       cursor: pointer;
       transition: all 0.12s ease;
     }
-    .area-label:hover {
-      border-color: var(--accent);
-      color: #ffffff;
-    }
+    .area-label:hover { border-color: var(--accent); }
     .area-label.active {
       background: var(--accent-soft);
       border-color: var(--accent);
-      color: #ffffff;
       box-shadow: 0 0 14px var(--accent);
     }
   </style>
 </head>
 <body class="mode-rent antialiased">
 
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden glass px-4 py-2 rounded-full text-xs font-semibold shadow-lg border" style="border-color: var(--accent)">
+    <span id="toastText">Copied!</span>
+  </div>
+
   <!-- GLASS TOP HEADER -->
-  <header class="glass sticky top-0 z-30 border-b border-white/10">
+  <header class="glass sticky top-0 z-30 border-b" style="border-color: var(--glass-border)">
     <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
       <div class="flex items-center gap-3 cursor-pointer" onclick="resetFilters()">
-        <div class="w-8 h-8 rounded-xl border border-white/25 bg-white/10 flex items-end justify-start p-1">
+        <div class="w-8 h-8 rounded-xl border flex items-end justify-start p-1 glass-subtle">
           <div class="w-3 h-3 rounded-sm" style="background: var(--accent)"></div>
         </div>
         <div>
-          <div class="font-extrabold tracking-wider text-base sm:text-lg leading-none text-white">CLAZZIFIEDS</div>
+          <div class="font-extrabold tracking-wider text-base sm:text-lg leading-none">CLAZZIFIEDS</div>
           <div class="text-[9px] tracking-[0.28em] font-semibold mt-0.5" style="color: var(--accent)">HYDERABAD</div>
         </div>
       </div>
 
       <!-- DESKTOP SEARCH PILL -->
       <div class="hidden md:flex items-center flex-1 max-w-md mx-4">
-        <input id="searchInputDesktop" oninput="syncSearch(this.value)" type="text" placeholder="Search Kondapur, Gachibowli, 2 BHK, metro..." class="w-full text-xs text-white placeholder-slate-400 glass-subtle rounded-full px-4 py-2 focus:outline-none focus:border-sky-400" />
+        <input id="searchInputDesktop" oninput="syncSearch(this.value)" type="text" placeholder="Search Kondapur, Gachibowli, 2 BHK, metro..." class="w-full text-xs glass-subtle rounded-full px-4 py-2 focus:outline-none" />
       </div>
 
       <div class="flex items-center gap-2">
-        <span id="lastUpdatedBadge" class="hidden xl:inline-block text-[11px] text-slate-400 mr-1"></span>
-        <button onclick="openPostModal()" class="pill-btn text-xs px-3.5 py-1.5 font-bold text-white border pill-active">+ Post Ad</button>
-        <button onclick="toggleInfoBanner()" class="pill-btn p-2 glass-subtle text-slate-300 hover:text-white" title="Feed Info">
+        <span id="lastUpdatedBadge" class="hidden xl:inline-block text-[11px] mr-1" style="color: var(--text-muted)"></span>
+        <button id="themeToggleBtn" onclick="toggleTheme()" class="pill-btn px-2.5 py-1.5 glass-subtle text-xs font-semibold" title="Switch Day / Night Glass">☀️</button>
+        <button onclick="openPostModal()" class="pill-btn text-xs px-3.5 py-1.5 font-bold border pill-active">+ Post Ad</button>
+        <button onclick="toggleInfoBanner()" class="pill-btn p-2 glass-subtle" style="color: var(--text-muted)" title="Feed Info">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
       </div>
@@ -110,10 +160,10 @@
   </header>
 
   <!-- INFO BANNER -->
-  <div id="infoBanner" class="hidden glass-subtle border-b border-white/10 text-xs text-slate-300">
+  <div id="infoBanner" class="hidden glass-subtle border-b text-xs" style="border-color: var(--glass-border); color: var(--text-muted)">
     <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap justify-between items-center gap-2">
-      <span>Auto-cached hourly from 100+ free Hyderabad Telegram, Reddit & locality RSS sources.</span>
-      <span id="lastUpdatedText" class="font-semibold text-white"></span>
+      <span>Auto-cached hourly from public Hyderabad Telegram, Reddit & locality RSS feeds.</span>
+      <span id="lastUpdatedText" class="font-semibold" style="color: var(--text-main)"></span>
     </div>
   </div>
 
@@ -123,43 +173,54 @@
     <!-- LEFT SIDEBAR: GLASS FILTERS + MAP + AREA PILLS -->
     <aside class="lg:col-span-5 lg:sticky lg:top-20 glass rounded-2xl overflow-hidden">
 
-      <!-- MODE & FILTER PILLS -->
-      <div class="p-3.5 border-b border-white/10 flex flex-wrap items-center gap-2">
-        <div class="inline-flex glass-subtle rounded-full p-0.5 text-xs font-semibold">
-          <button id="btnRent" onclick="setMode('Rent')" class="pill-btn px-4 py-1.5 pill-active">Rent</button>
-          <button id="btnSale" onclick="setMode('Sale')" class="pill-btn px-4 py-1.5 text-slate-300 hover:text-white">Sale</button>
+      <!-- MODE & QUICK FILTER CHIPS -->
+      <div class="p-3.5 border-b space-y-2.5" style="border-color: var(--glass-border)">
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="inline-flex glass-subtle rounded-full p-0.5 text-xs font-semibold">
+            <button id="btnRent" onclick="setMode('Rent')" class="pill-btn px-4 py-1.5 pill-active">Rent</button>
+            <button id="btnSale" onclick="setMode('Sale')" class="pill-btn px-4 py-1.5" style="color: var(--text-muted)">Sale</button>
+          </div>
+
+          <button onclick="toggleMoreFilters()" class="pill-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-semibold glass-subtle">
+            <span>⚙ More</span>
+          </button>
+
+          <input id="searchInputMobile" oninput="syncSearch(this.value)" type="text" placeholder="Area, BHK..." class="md:hidden ml-auto w-32 sm:w-44 text-xs glass-subtle rounded-full px-3 py-1.5 focus:outline-none" />
         </div>
 
-        <button onclick="toggleMoreFilters()" class="pill-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-semibold text-slate-200 glass-subtle hover:border-white/30">
-          <span>⚙ Filters</span>
-        </button>
-
-        <input id="searchInputMobile" oninput="syncSearch(this.value)" type="text" placeholder="Area, BHK..." class="md:hidden ml-auto w-32 sm:w-44 text-xs text-white placeholder-slate-400 glass-subtle rounded-full px-3 py-1.5 focus:outline-none" />
+        <!-- 1-CLICK QUICK FILTER CHIPS -->
+        <div class="flex flex-wrap items-center gap-1.5 text-[11px] font-semibold">
+          <button onclick="toggleQuickChip('2 BHK')" id="chip-2BHK" class="pill-btn px-2.5 py-1 glass-subtle">2 BHK</button>
+          <button onclick="toggleQuickChip('3 BHK')" id="chip-3BHK" class="pill-btn px-2.5 py-1 glass-subtle">3 BHK</button>
+          <button onclick="toggleQuickChip('Flatmate')" id="chip-Flatmate" class="pill-btn px-2.5 py-1 glass-subtle">Flatmate</button>
+          <button onclick="toggleBudgetCap()" id="chip-Budget" class="pill-btn px-2.5 py-1 glass-subtle">Under ₹35K</button>
+          <button onclick="togglePhoneOnly()" id="chip-Phone" class="pill-btn px-2.5 py-1 glass-subtle">Has Phone</button>
+        </div>
       </div>
 
-      <!-- EXPANDABLE FILTERS -->
-      <div id="moreFilters" class="hidden lg:flex px-3.5 py-2.5 border-b border-white/10 bg-white/[0.02] flex-wrap items-center gap-2 text-xs">
-        <select id="bhkFilter" onchange="renderListings()" class="glass-subtle text-slate-200 rounded-full px-3 py-1.5 focus:outline-none">
-          <option value="" class="bg-slate-900">All BHK / Types</option>
-          <option value="1 BHK" class="bg-slate-900">1 BHK</option>
-          <option value="2 BHK" class="bg-slate-900">2 BHK</option>
-          <option value="3 BHK" class="bg-slate-900">3 BHK</option>
-          <option value="Flatmate" class="bg-slate-900">Flatmate</option>
-          <option value="PG / Shared" class="bg-slate-900">PG / Shared</option>
-          <option value="Commercial" class="bg-slate-900">Commercial</option>
-          <option value="Villa / Plot" class="bg-slate-900">Villa / Plot</option>
+      <!-- EXPANDABLE ADVANCED FILTERS -->
+      <div id="moreFilters" class="hidden lg:flex px-3.5 py-2.5 border-b flex-wrap items-center gap-2 text-xs" style="border-color: var(--glass-border); background: var(--glass-subtle)">
+        <select id="bhkFilter" onchange="syncBhkSelect(this.value)" class="glass-subtle rounded-full px-3 py-1.5 focus:outline-none">
+          <option value="">All BHK / Types</option>
+          <option value="1 BHK">1 BHK</option>
+          <option value="2 BHK">2 BHK</option>
+          <option value="3 BHK">3 BHK</option>
+          <option value="Flatmate">Flatmate</option>
+          <option value="PG / Shared">PG / Shared</option>
+          <option value="Commercial">Commercial</option>
+          <option value="Villa / Plot">Villa / Plot</option>
         </select>
 
-        <select id="sourceFilter" onchange="renderListings()" class="glass-subtle text-slate-200 rounded-full px-3 py-1.5 focus:outline-none">
-          <option value="" class="bg-slate-900">All Sources</option>
-          <option value="Telegram" class="bg-slate-900">Telegram</option>
-          <option value="Reddit" class="bg-slate-900">Reddit</option>
-          <option value="Web RSS" class="bg-slate-900">Web RSS</option>
-          <option value="Direct" class="bg-slate-900">Direct</option>
+        <select id="sourceFilter" onchange="renderListings()" class="glass-subtle rounded-full px-3 py-1.5 focus:outline-none">
+          <option value="">All Sources</option>
+          <option value="Telegram">Telegram</option>
+          <option value="Reddit">Reddit</option>
+          <option value="Web RSS">Web RSS</option>
+          <option value="Direct">Direct</option>
         </select>
 
-        <label class="pill-btn inline-flex items-center gap-1.5 px-3 py-1.5 glass-subtle text-slate-200 cursor-pointer">
-          <input type="checkbox" id="savedOnly" onchange="renderListings()" class="accent-sky-400" />
+        <label class="pill-btn inline-flex items-center gap-1.5 px-3 py-1.5 glass-subtle cursor-pointer">
+          <input type="checkbox" id="savedOnly" onchange="renderListings()" />
           <span>Saved</span>
         </label>
 
@@ -167,63 +228,72 @@
       </div>
 
       <!-- INTERACTIVE HYDERABAD MAP -->
-      <div class="relative border-b border-white/10">
-        <div id="map" class="h-44 lg:h-72 w-full z-10"></div>
+      <div class="relative border-b" style="border-color: var(--glass-border)">
+        <div id="map" class="h-44 lg:h-68 w-full z-10"></div>
         <div class="absolute top-2.5 right-2.5 z-20 flex flex-col glass rounded-xl overflow-hidden">
-          <button onclick="map.zoomIn()" class="w-7 h-7 font-bold text-slate-200 hover:bg-white/10 border-b border-white/10">+</button>
-          <button onclick="map.zoomOut()" class="w-7 h-7 font-bold text-slate-200 hover:bg-white/10">−</button>
+          <button onclick="map.zoomIn()" class="w-7 h-7 font-bold hover:bg-white/10 border-b" style="border-color: var(--glass-border)">+</button>
+          <button onclick="map.zoomOut()" class="w-7 h-7 font-bold hover:bg-white/10">−</button>
         </div>
       </div>
 
       <!-- LOCALITY FILTER PILLS -->
       <div class="p-3.5">
-        <div class="text-[10px] font-bold tracking-widest uppercase text-slate-400 mb-2">Tap a Hyderabad Locality</div>
+        <div class="text-[10px] font-bold tracking-widest uppercase mb-2" style="color: var(--text-muted)">Tap a Hyderabad Locality</div>
         <div id="quickAreaPills" class="flex flex-wrap gap-1.5"></div>
       </div>
     </aside>
 
-    <!-- RIGHT COLUMN: CLASSIFIEDS FEED (Clean non-overlapping header + glass cards) -->
+    <!-- RIGHT COLUMN: CLASSIFIEDS FEED -->
     <section class="lg:col-span-7 glass rounded-2xl overflow-hidden">
 
-      <!-- FEED SUMMARY BAR (Normal flow, never overlapping cards) -->
-      <div class="px-4 py-3 border-b border-white/10 bg-slate-950/50 flex items-center justify-between text-xs">
-        <div class="font-bold text-white tracking-wide">
+      <!-- FEED SUMMARY BAR -->
+      <div class="px-4 py-3 border-b flex items-center justify-between text-xs" style="border-color: var(--glass-border); background: var(--bar-bg)">
+        <div class="font-bold tracking-wide">
           <span id="activeAreaLabel">All neighborhoods</span>
-          <span class="text-slate-400 mx-1.5">·</span>
+          <span class="mx-1.5" style="color: var(--text-subtle)">·</span>
           <span id="listingCount" style="color: var(--accent)">0 listings</span>
         </div>
-        <button id="clearAreaBtn" onclick="selectArea('')" class="hidden pill-btn px-3 py-1 glass-subtle text-xs font-semibold text-white hover:border-white/30">Show all</button>
+        <div class="flex items-center gap-2">
+          <button id="unhideBtn" onclick="clearHidden()" class="hidden pill-btn px-2.5 py-1 glass-subtle text-[11px]" style="color: var(--text-muted)">Restore hidden</button>
+          <button id="clearAreaBtn" onclick="selectArea('')" class="hidden pill-btn px-3 py-1 glass-subtle text-xs font-semibold">Show all</button>
+        </div>
       </div>
 
       <!-- LISTINGS CONTAINER -->
-      <main id="listingsContainer" class="divide-y divide-white/[0.08]"></main>
+      <main id="listingsContainer" class="divide-y" style="border-color: var(--glass-border)"></main>
+
+      <!-- TRUST & DISCLAIMER FOOTER -->
+      <footer class="px-4 py-3 border-t text-[11px] leading-relaxed" style="border-color: var(--glass-border); background: var(--bar-bg); color: var(--text-muted)">
+        Aggregated automatically from public Hyderabad channels and direct user submissions. Always inspect properties in person and verify ownership before transferring any deposit or token advance.
+      </footer>
     </section>
 
   </div>
 
   <!-- POST AD MODAL -->
   <div id="postModal" class="hidden fixed inset-0 bg-black/70 backdrop-blur-sm z-50 flex items-center justify-center p-4">
-    <div class="glass rounded-2xl max-w-md w-full p-5 border border-white/15">
-      <div class="flex justify-between items-center border-b border-white/10 pb-2.5 mb-3">
-        <h3 class="font-bold text-sm text-white">Post Hyderabad Classified</h3>
-        <button onclick="closePostModal()" class="text-slate-400 hover:text-white font-bold">✕</button>
+    <div class="glass rounded-2xl max-w-md w-full p-5">
+      <div class="flex justify-between items-center border-b pb-2.5 mb-3" style="border-color: var(--glass-border)">
+        <h3 class="font-bold text-sm">Post Hyderabad Classified</h3>
+        <button onclick="closePostModal()" style="color: var(--text-muted)" class="font-bold">✕</button>
       </div>
       <form onsubmit="submitListing(event)" class="space-y-3 text-xs">
+        <input type="text" id="hpField" class="hidden" tabindex="-1" autocomplete="off" />
         <div class="grid grid-cols-2 gap-2.5">
-          <select id="pMode" class="glass-subtle text-white rounded-xl p-2.5 focus:outline-none">
-            <option value="Rent" class="bg-slate-900">Rent</option>
-            <option value="Sale" class="bg-slate-900">Sale</option>
+          <select id="pMode" class="glass-subtle rounded-xl p-2.5 focus:outline-none">
+            <option value="Rent">Rent</option>
+            <option value="Sale">Sale</option>
           </select>
-          <input id="pArea" required placeholder="Locality (e.g. Kondapur)" class="glass-subtle text-white placeholder-slate-400 rounded-xl p-2.5 focus:outline-none" />
+          <input id="pArea" required placeholder="Locality (e.g. Kondapur)" class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
         </div>
         <div class="grid grid-cols-3 gap-2.5">
-          <input id="pBhk" required placeholder="2 BHK" class="glass-subtle text-white placeholder-slate-400 rounded-xl p-2.5 focus:outline-none" />
-          <input id="pSqft" placeholder="1200 sq.ft." class="glass-subtle text-white placeholder-slate-400 rounded-xl p-2.5 focus:outline-none" />
-          <input id="pPrice" required placeholder="₹35K" class="glass-subtle text-white placeholder-slate-400 rounded-xl p-2.5 focus:outline-none" />
+          <input id="pBhk" required placeholder="2 BHK" class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
+          <input id="pSqft" placeholder="1200 sq.ft." class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
+          <input id="pPrice" required placeholder="₹35K" class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
         </div>
-        <input id="pDesc" required placeholder="Floor, lift, furnishing, metro proximity..." class="w-full glass-subtle text-white placeholder-slate-400 rounded-xl p-2.5 focus:outline-none" />
-        <input id="pPhone" required placeholder="Mobile number (e.g. 98490 12345)" class="w-full glass-subtle text-white placeholder-slate-400 rounded-xl p-2.5 focus:outline-none" />
-        <button type="submit" class="pill-btn w-full py-2.5 font-bold text-white border pill-active">Publish to Feed</button>
+        <input id="pDesc" required maxlength="150" placeholder="Floor, lift, furnishing, metro proximity..." class="w-full glass-subtle rounded-xl p-2.5 focus:outline-none" />
+        <input id="pPhone" required pattern="[0-9\s\+\-]{10,15}" placeholder="10-digit Mobile (e.g. 98490 12345)" class="w-full glass-subtle rounded-xl p-2.5 focus:outline-none" />
+        <button type="submit" class="pill-btn w-full py-2.5 font-bold border pill-active">Publish to Feed</button>
       </form>
     </div>
   </div>
@@ -232,12 +302,37 @@
     let currentMode = 'Rent';
     let selectedArea = '';
     let searchQuery = '';
+    let quickBhk = '';
+    let under35kOnly = false;
+    let phoneOnly = false;
     let savedIds = JSON.parse(localStorage.getItem('hyd_saved_ids') || '[]');
+    let hiddenIds = JSON.parse(localStorage.getItem('hyd_hidden_ids') || '[]');
+    let isLightTheme = localStorage.getItem('hyd_theme') === 'light';
+
     let listings = [
       { id: 1003, date: '28 Nov', neighborhood: 'Kondapur', mode: 'Rent', bhk: '2 BHK', sqft: '1250 sq.ft.', price: '₹32K', desc: '2nd floor, lift, semi-furnished, covered car park, near Botanical Garden', phones: ['98490 12345'], source: 'Direct', sourceUrl: '' },
       { id: 1002, date: '28 Nov', neighborhood: 'Gachibowli', mode: 'Rent', bhk: '3 BHK', sqft: '1680 sq.ft.', price: '₹48K', desc: 'Gated community, clubhouse, 100% power backup, 5 mins to Financial District', phones: ['99891 54321'], source: 'Direct', sourceUrl: '' },
       { id: 1001, date: '27 Nov', neighborhood: 'Kukatpally', mode: 'Sale', bhk: '2 BHK', sqft: '1140 sq.ft.', price: '₹78L', desc: 'East facing, HMDA approved, 1st floor, walkable to KPHB Metro station', phones: ['90001 22334'], source: 'Direct', sourceUrl: '' }
     ];
+
+    function applyTheme() {
+      document.body.classList.toggle('theme-light', isLightTheme);
+      document.getElementById('themeToggleBtn').textContent = isLightTheme ? '🌙' : '☀️';
+    }
+
+    function toggleTheme() {
+      isLightTheme = !isLightTheme;
+      localStorage.setItem('hyd_theme', isLightTheme ? 'light' : 'dark');
+      applyTheme();
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      document.getElementById('toastText').textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => el.classList.add('hidden'), 2200);
+    }
 
     const map = L.map('map', { zoomControl: false, attributionControl: false }).setView([17.435, 78.415], 11);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18 }).addTo(map);
@@ -247,14 +342,14 @@
       { name: 'Kondapur', coords: [17.4622, 78.3568] },
       { name: 'Madhapur', coords: [17.4483, 78.3915] },
       { name: 'Kukatpally', coords: [17.4948, 78.3996] },
-      { name: 'Miyapur', coords: [17.4968, 78.3614] },
+      { name: 'Hafeezpet', coords: [17.4820, 78.3560] },
       { name: 'Manikonda', coords: [17.4058, 78.3827] },
       { name: 'Kokapet', coords: [17.3924, 78.3321] },
       { name: 'Banjara Hills', coords: [17.4126, 78.4392] },
       { name: 'Begumpet', coords: [17.4447, 78.4664] },
       { name: 'LB Nagar', coords: [17.3457, 78.5522] },
       { name: 'Uppal', coords: [17.3984, 78.5583] },
-      { name: 'Hafeezpet', coords: [17.4820, 78.3560] }
+      { name: 'Financial District', coords: [17.4180, 78.3400] }
     ];
 
     const pillsContainer = document.getElementById('quickAreaPills');
@@ -262,8 +357,8 @@
       const icon = L.divIcon({
         className: '',
         html: `<div class="area-label" id="lbl-${a.name.replace(/\s+/g,'')}">${a.name}</div>`,
-        iconSize: [86, 22],
-        iconAnchor: [43, 11]
+        iconSize: [96, 22],
+        iconAnchor: [48, 11]
       });
       const m = L.marker(a.coords, { icon }).addTo(map);
       m.on('click', () => selectArea(selectedArea === a.name ? '' : a.name));
@@ -271,7 +366,7 @@
       const btn = document.createElement('button');
       btn.textContent = a.name;
       btn.id = 'pill-' + a.name.replace(/\s+/g, '');
-      btn.className = 'pill-btn px-3 py-1 glass-subtle text-[11px] font-semibold text-slate-300 hover:text-white';
+      btn.className = 'pill-btn px-3 py-1 glass-subtle text-[11px] font-semibold';
       btn.onclick = () => selectArea(selectedArea === a.name ? '' : a.name);
       pillsContainer.appendChild(btn);
     });
@@ -291,7 +386,7 @@
         if (pill) {
           pill.className = (area === a.name)
             ? 'pill-btn px-3 py-1 text-[11px] font-semibold border pill-active'
-            : 'pill-btn px-3 py-1 glass-subtle text-[11px] font-semibold text-slate-300 hover:text-white';
+            : 'pill-btn px-3 py-1 glass-subtle text-[11px] font-semibold';
         }
       });
 
@@ -309,40 +404,105 @@
 
     function setMode(mode) {
       currentMode = mode;
-      document.body.className = mode === 'Sale' ? 'mode-sale antialiased' : 'mode-rent antialiased';
-      document.getElementById('btnRent').className = mode === 'Rent' ? 'pill-btn px-4 py-1.5 pill-active' : 'pill-btn px-4 py-1.5 text-slate-300 hover:text-white';
-      document.getElementById('btnSale').className = mode === 'Sale' ? 'pill-btn px-4 py-1.5 pill-active' : 'pill-btn px-4 py-1.5 text-slate-300 hover:text-white';
+      document.body.classList.toggle('mode-sale', mode === 'Sale');
+      document.body.classList.toggle('mode-rent', mode !== 'Sale');
+      document.getElementById('btnRent').className = mode === 'Rent' ? 'pill-btn px-4 py-1.5 pill-active' : 'pill-btn px-4 py-1.5';
+      document.getElementById('btnSale').className = mode === 'Sale' ? 'pill-btn px-4 py-1.5 pill-active' : 'pill-btn px-4 py-1.5';
+      document.getElementById('chip-Budget').style.display = mode === 'Rent' ? 'inline-block' : 'none';
       renderListings();
     }
 
-    function toggleMoreFilters() {
-      document.getElementById('moreFilters').classList.toggle('hidden');
+    function toggleQuickChip(bhkVal) {
+      quickBhk = (quickBhk === bhkVal) ? '' : bhkVal;
+      document.getElementById('bhkFilter').value = quickBhk;
+      updateChipStyles();
+      renderListings();
     }
 
-    function toggleInfoBanner() {
-      document.getElementById('infoBanner').classList.toggle('hidden');
+    function syncBhkSelect(val) {
+      quickBhk = val;
+      updateChipStyles();
+      renderListings();
     }
+
+    function toggleBudgetCap() {
+      under35kOnly = !under35kOnly;
+      updateChipStyles();
+      renderListings();
+    }
+
+    function togglePhoneOnly() {
+      phoneOnly = !phoneOnly;
+      updateChipStyles();
+      renderListings();
+    }
+
+    function updateChipStyles() {
+      ['2 BHK', '3 BHK', 'Flatmate'].forEach(label => {
+        const id = 'chip-' + label.replace(/\s+/g, '');
+        const el = document.getElementById(id);
+        if (el) el.className = (quickBhk === label) ? 'pill-btn px-2.5 py-1 border pill-active' : 'pill-btn px-2.5 py-1 glass-subtle';
+      });
+      document.getElementById('chip-Budget').className = under35kOnly ? 'pill-btn px-2.5 py-1 border pill-active' : 'pill-btn px-2.5 py-1 glass-subtle';
+      document.getElementById('chip-Phone').className = phoneOnly ? 'pill-btn px-2.5 py-1 border pill-active' : 'pill-btn px-2.5 py-1 glass-subtle';
+    }
+
+    function toggleMoreFilters() { document.getElementById('moreFilters').classList.toggle('hidden'); }
+    function toggleInfoBanner() { document.getElementById('infoBanner').classList.toggle('hidden'); }
 
     function resetFilters() {
       selectedArea = '';
+      quickBhk = '';
+      under35kOnly = false;
+      phoneOnly = false;
       syncSearch('');
       document.getElementById('bhkFilter').value = '';
       document.getElementById('sourceFilter').value = '';
       document.getElementById('savedOnly').checked = false;
+      updateChipStyles();
       selectArea('');
     }
 
     function toggleSave(id) {
-      if (savedIds.includes(id)) savedIds = savedIds.filter(x => x !== id);
-      else savedIds.push(id);
+      if (savedIds.includes(id)) {
+        savedIds = savedIds.filter(x => x !== id);
+        showToast('Removed from saved');
+      } else {
+        savedIds.push(id);
+        showToast('Saved listing #' + id);
+      }
       localStorage.setItem('hyd_saved_ids', JSON.stringify(savedIds));
       renderListings();
+    }
+
+    function hideListing(id) {
+      if (!hiddenIds.includes(id)) hiddenIds.push(id);
+      localStorage.setItem('hyd_hidden_ids', JSON.stringify(hiddenIds));
+      showToast('Listing #' + id + ' hidden as outdated');
+      renderListings();
+    }
+
+    function clearHidden() {
+      hiddenIds = [];
+      localStorage.removeItem('hyd_hidden_ids');
+      showToast('Restored hidden listings');
+      renderListings();
+    }
+
+    function copyPhone(phone) {
+      navigator.clipboard.writeText(phone);
+      showToast('Copied ' + phone);
     }
 
     function shareItem(item) {
       const text = `#${item.id} ${item.neighborhood} · ${item.bhk} · ${item.price} — ${item.desc} (${item.phones.join(' / ') || item.sourceUrl})`;
       if (navigator.share) navigator.share({ title: 'Clazzifieds Hyderabad', text });
-      else { navigator.clipboard.writeText(text); alert('Listing copied to clipboard!'); }
+      else { navigator.clipboard.writeText(text); showToast('Listing copied to clipboard'); }
+    }
+
+    function parseRentK(priceStr) {
+      const m = (priceStr || '').match(/₹\s*([0-9]+)\s*K/i);
+      return m ? parseInt(m[1], 10) : null;
     }
 
     function renderListings() {
@@ -351,12 +511,20 @@
       const source = document.getElementById('sourceFilter').value;
       const savedOnly = document.getElementById('savedOnly').checked;
 
+      document.getElementById('unhideBtn').classList.toggle('hidden', hiddenIds.length === 0);
+
       const filtered = listings.filter(item => {
+        if (hiddenIds.includes(item.id)) return false;
         if (item.mode !== currentMode) return false;
         if (selectedArea && item.neighborhood.toLowerCase() !== selectedArea.toLowerCase()) return false;
         if (bhk && item.bhk !== bhk) return false;
         if (source && item.source !== source) return false;
         if (savedOnly && !savedIds.includes(item.id)) return false;
+        if (phoneOnly && (!item.phones || item.phones.length === 0)) return false;
+        if (under35kOnly && currentMode === 'Rent') {
+          const k = parseRentK(item.price);
+          if (k === null || k > 35) return false;
+        }
         if (q && !`${item.neighborhood} ${item.bhk} ${item.desc} ${item.price}`.toLowerCase().includes(q)) return false;
         return true;
       });
@@ -365,7 +533,7 @@
       const container = document.getElementById('listingsContainer');
 
       if (filtered.length === 0) {
-        container.innerHTML = `<div class="p-10 text-center text-xs text-slate-400">No matching listings found. Try clearing filters or switching Rent/Sale.</div>`;
+        container.innerHTML = `<div class="p-10 text-center text-xs" style="color: var(--text-muted)">No matching listings found. Try clearing filters or switching Rent/Sale.</div>`;
         return;
       }
 
@@ -377,29 +545,30 @@
           : (item.sourceUrl || '#');
 
         const phoneHtml = (item.phones && item.phones.length > 0)
-          ? item.phones.map(p => `<a href="tel:+91${p.replace(/\s+/g,'')}" class="hover:underline text-white">${p}</a>`).join(' / ')
-          : (item.sourceUrl ? `<a href="${item.sourceUrl}" target="_blank" rel="noopener" class="underline" style="color: var(--accent)">View ${item.source || 'Source'} Post ↗</a>` : 'Contact via Source');
+          ? item.phones.map(p => `<button onclick="copyPhone('${p}')" title="Click to copy number" class="hover:underline font-bold tracking-wide">${p}</button>`).join(' <span style="color:var(--text-subtle)">/</span> ')
+          : (item.sourceUrl ? `<a href="${item.sourceUrl}" target="_blank" rel="noopener" class="underline font-semibold" style="color: var(--accent)">View ${item.source || 'Source'} Post ↗</a>` : '<span style="color:var(--text-muted)">Contact via Source</span>');
 
         return `
-          <article class="px-4 py-3.5 hover:bg-white/[0.04] transition-colors">
+          <article class="listing-row px-4 py-3.5 transition-colors">
             <div class="flex items-baseline justify-between gap-2 text-xs">
               <div class="truncate">
-                <span class="text-slate-500">#${item.id} · ${item.date}</span>
-                <span class="font-bold text-white ml-1.5 text-[13px]">${item.neighborhood}</span>
-                <span class="text-slate-400">· ${item.bhk}${item.sqft ? ' · ' + item.sqft : ''}</span>
+                <span style="color: var(--text-subtle)">#${item.id} · ${item.date}</span>
+                <span class="font-bold ml-1.5 text-[13px]">${item.neighborhood}</span>
+                <span style="color: var(--text-muted)">· ${item.bhk}${item.sqft ? ' · ' + item.sqft : ''}</span>
               </div>
               <div class="font-extrabold text-sm shrink-0" style="color: var(--accent)">${item.price}</div>
             </div>
-            <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">${item.desc}</p>
-            <div class="flex items-center justify-between mt-2.5">
-              <div class="flex items-center gap-2">
-                <span class="text-xs font-bold tracking-wide">${phoneHtml}</span>
-                ${item.source ? `<span class="pill-btn text-[10px] px-2.5 py-0.5 glass-subtle text-slate-400">${item.source}</span>` : ''}
+            <p class="text-xs mt-1.5 leading-relaxed" style="color: var(--text-muted)">${item.desc}</p>
+            <div class="flex items-center justify-between mt-2.5 gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-xs">${phoneHtml}</span>
+                ${item.source ? `<span class="pill-btn text-[10px] px-2.5 py-0.5 glass-subtle" style="color: var(--text-muted)">${item.source}</span>` : ''}
               </div>
-              <div class="flex items-center gap-1.5">
-                <a href="${waUrl}" target="_blank" rel="noopener" title="WhatsApp / Open" class="pill-btn w-7 h-7 glass-subtle flex items-center justify-center text-emerald-400 hover:border-emerald-400/50 text-[11px] font-bold">WA</a>
-                <button onclick='shareItem(${JSON.stringify(item).replace(/'/g, "&#39;")})' title="Share" class="pill-btn w-7 h-7 glass-subtle flex items-center justify-center text-slate-300 hover:text-white text-xs">➤</button>
-                <button onclick="toggleSave(${item.id})" title="Save" class="pill-btn w-7 h-7 glass-subtle ${isSaved ? 'pill-active' : 'text-slate-400 hover:text-white'} flex items-center justify-center text-xs">⚑</button>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <a href="${waUrl}" target="_blank" rel="noopener" title="WhatsApp / Open" class="pill-btn w-7 h-7 glass-subtle flex items-center justify-center text-emerald-500 text-[11px] font-bold">WA</a>
+                <button onclick='shareItem(${JSON.stringify(item).replace(/'/g, "&#39;")})' title="Share" class="pill-btn w-7 h-7 glass-subtle flex items-center justify-center text-xs">➤</button>
+                <button onclick="toggleSave(${item.id})" title="Save" class="pill-btn w-7 h-7 glass-subtle ${isSaved ? 'pill-active' : ''} flex items-center justify-center text-xs">⚑</button>
+                <button onclick="hideListing(${item.id})" title="Mark outdated / hide" class="pill-btn w-7 h-7 glass-subtle flex items-center justify-center text-[11px]" style="color: var(--text-subtle)">✕</button>
               </div>
             </div>
           </article>
@@ -412,6 +581,13 @@
 
     function submitListing(e) {
       e.preventDefault();
+      if (document.getElementById('hpField').value) return; // Honeypot spam block
+      const rawPhone = document.getElementById('pPhone').value.replace(/\D/g, '').slice(-10);
+      if (rawPhone.length !== 10) {
+        showToast('Please enter a valid 10-digit mobile number');
+        return;
+      }
+      const formattedPhone = `${rawPhone.slice(0, 5)} ${rawPhone.slice(5)}`;
       const newId = listings.reduce((m, x) => Math.max(m, x.id), 1000) + 1;
       listings.unshift({
         id: newId,
@@ -422,12 +598,13 @@
         sqft: document.getElementById('pSqft').value.trim(),
         price: document.getElementById('pPrice').value.trim(),
         desc: document.getElementById('pDesc').value.trim(),
-        phones: [document.getElementById('pPhone').value.trim()],
+        phones: [formattedPhone],
         source: 'Direct',
         sourceUrl: ''
       });
       closePostModal();
       e.target.reset();
+      showToast('Published #' + newId + ' to feed');
       renderListings();
     }
 
@@ -462,6 +639,7 @@
       }
     }
 
+    applyTheme();
     renderListings();
     loadCachedListings();
   </script>
