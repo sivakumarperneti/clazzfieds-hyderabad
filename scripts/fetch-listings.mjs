@@ -3,35 +3,31 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 
 // ============================================================================
-// PURE CLASSIFIEDS HYDERABAD AGGREGATOR (Zero News RSS — Only Real Listings)
-// Sources:
-//   1. Public Hyderabad Telegram Channels (deep history up to 35 pages per channel)
-//   2. Hyderabad Real Estate & Rentals Reddit Communities (RSS + JSON fallback)
-//   3. Open Hyderabad Classifieds & Newspaper Print Archives (Eenadu, Siasat, RealEstatee, OpenPlots)
+// HYDERABAD CLASSIFIEDS AGGREGATOR (Telegram + Reddit + Open Rental & Classified Portals)
 // ============================================================================
 
 const LOCALITY_ALIASES = [
-  { canonical: 'Gachibowli', aliases: ['gachibowli'] },
+  { canonical: 'Gachibowli', aliases: ['gachibowli', 'gowlidoddy'] },
   { canonical: 'Kondapur', aliases: ['kondapur', 'whitefields', 'kothaguda'] },
-  { canonical: 'Madhapur', aliases: ['madhapur', 'ayyappa society', 'kavuri hills', 'raidurg'] },
+  { canonical: 'Madhapur', aliases: ['madhapur', 'ayyappa society', 'kavuri hills', 'raidurg', 'rai durg'] },
   { canonical: 'Hitec City', aliases: ['hitec city', 'hi-tech city', 'hitech city', 'cyberabad'] },
   { canonical: 'Kokapet', aliases: ['kokapet', 'neopolis'] },
-  { canonical: 'Manikonda', aliases: ['manikonda', 'puppalaguda', 'al kapoor'] },
+  { canonical: 'Manikonda', aliases: ['manikonda', 'puppalaguda', 'al kapoor', 'lanco hills'] },
   { canonical: 'Narsingi', aliases: ['narsingi'] },
   { canonical: 'Financial District', aliases: ['financial district', 'nanakramguda', 'khajaguda', 'wipro circle'] },
   { canonical: 'Nallagandla', aliases: ['nallagandla', 'tellapur', 'osman nagar', 'velimela', 'kollur'] },
-  { canonical: 'Hafeezpet', aliases: ['hafeezpet', 'miyapur', 'chandanagar', 'lingampally', 'ameenpur', 'patancheru', 'bhel', 'beeramguda'] },
-  { canonical: 'Kukatpally', aliases: ['kukatpally', 'kphb', 'moosapet', 'pragathi nagar', 'nizampet', 'bachupally', 'bowrampet', 'mallampet', 'gajularamaram'] },
-  { canonical: 'Kompally', aliases: ['kompally', 'alwal', 'bowenpally', 'trimulgherry', 'sainikpuri', 'ecil', 'as rao nagar', 'malkajgiri', 'bollaram', 'medchal', 'jeedimetla'] },
+  { canonical: 'Hafeezpet', aliases: ['hafeezpet', 'miyapur', 'chandanagar', 'lingampally', 'ameenpur', 'patancheru', 'bhel', 'beeramguda', 'ramachandra puram'] },
+  { canonical: 'Kukatpally', aliases: ['kukatpally', 'kphb', 'moosapet', 'pragathi nagar', 'nizampet', 'bachupally', 'bowrampet', 'mallampet', 'gajularamaram', 'borabanda', 'kundanpally'] },
+  { canonical: 'Kompally', aliases: ['kompally', 'alwal', 'bowenpally', 'trimulgherry', 'sainikpuri', 'ecil', 'as rao nagar', 'malkajgiri', 'bollaram', 'medchal', 'jeedimetla', 'kapra', 'rampally'] },
   { canonical: 'Begumpet', aliases: ['begumpet', 'secunderabad', 'ameerpet', 'sr nagar', 'somajiguda', 'panjagutta', 'yousufguda', 'moti nagar', 'erragadda', 'marredpally', 'karkhana'] },
-  { canonical: 'Banjara Hills', aliases: ['banjara hills', 'jubilee hills', 'masab tank', 'himayatnagar', 'lakdi ka pul', 'nampally', 'abids', 'koti', 'narayanguda', 'chikkadpally', 'golconda', 'bahadurpura', 'goshamahal'] },
-  { canonical: 'Attapur', aliases: ['attapur', 'mehdipatnam', 'tolichowki', 'shaikpet', 'rajendranagar', 'kismatpur', 'bandlaguda jagir', 'balapur'] },
-  { canonical: 'LB Nagar', aliases: ['lb nagar', 'dilsukhnagar', 'vanasthalipuram', 'vanastalipuram', 'nagole', 'saroornagar', 'karmanghat', 'hayathnagar', 'malakpet', 'chaderghat', 'saidabad', 'santosh nagar'] },
-  { canonical: 'Uppal', aliases: ['uppal', 'habsiguda', 'tarnaka', 'nacharam', 'boduppal', 'peerzadiguda', 'pocharam', 'ghatkesar', 'cherlapally'] },
+  { canonical: 'Banjara Hills', aliases: ['banjara hills', 'jubilee hills', 'masab tank', 'himayatnagar', 'lakdi ka pul', 'nampally', 'abids', 'koti', 'narayanguda', 'chikkadpally', 'golconda', 'bahadurpura', 'goshamahal', 'asif nagar'] },
+  { canonical: 'Attapur', aliases: ['attapur', 'mehdipatnam', 'tolichowki', 'shaikpet', 'rajendranagar', 'kismatpur', 'bandlaguda jagir', 'balapur', 'peeramcheru'] },
+  { canonical: 'LB Nagar', aliases: ['lb nagar', 'dilsukhnagar', 'vanasthalipuram', 'vanastalipuram', 'nagole', 'saroornagar', 'karmanghat', 'hayathnagar', 'malakpet', 'chaderghat', 'saidabad', 'santosh nagar', 'kothapet'] },
+  { canonical: 'Uppal', aliases: ['uppal', 'habsiguda', 'tarnaka', 'nacharam', 'boduppal', 'peerzadiguda', 'pocharam', 'ghatkesar', 'cherlapally', 'bn reddy nagar'] },
   { canonical: 'Shamshabad', aliases: ['shamshabad', 'adibatla', 'maheshwaram', 'tukkuguda', 'shadnagar', 'ibrahimpatnam'] }
 ];
 
-// 1. Public Hyderabad Telegram Channels (walked back 35 pages each = ~500+ messages per active channel)
+// 1. Public Hyderabad Telegram Channels
 const TELEGRAM_CHANNELS = [
   'hyderabadrental',
   'hyderabadrealestateservices',
@@ -45,7 +41,7 @@ const TELEGRAM_CHANNELS = [
   'hyderabadproperties'
 ];
 
-// 2. Hyderabad Real Estate & Rentals Reddit Communities (Pure community posts, zero news sites)
+// 2. Hyderabad Real Estate & Rentals Reddit Communities
 const REDDIT_SUBREDDITS = [
   'HyderabadRentals',
   'HyderabadFlatRentals',
@@ -54,13 +50,18 @@ const REDDIT_SUBREDDITS = [
   'rent_buy_sell_hyd'
 ];
 
-// 3. Open Hyderabad Classifieds & Print Newspaper Ad Archives
+// 3. Open Rental & Classifieds Portals (Classi4U, Nestoria, EazeMyRent, Eenadu, Siasat, RealEstatee, OpenPlots)
 const CLASSIFIED_PORTAL_PAGES = [
+  { url: 'https://in.classi4u.com/hyderabad/', label: 'Classi4U', defaultMode: 'Rent' },
+  { url: 'https://in.classi4u.com/hyderabad/apartments-houses-for-rent/', label: 'Classi4U', defaultMode: 'Rent' },
+  { url: 'https://in.classi4u.com/hyderabad/apartments-houses-for-sale/', label: 'Classi4U', defaultMode: 'Sale' },
+  { url: 'https://www.nestoria.in/hyderabad/property/rent', label: 'Nestoria', defaultMode: 'Rent' },
+  { url: 'https://www.nestoria.in/hyderabad/property/buy', label: 'Nestoria', defaultMode: 'Sale' },
+  { url: 'https://eazemyrent.com/properties-for-rent-sale-in-hyderabad', label: 'EazeMyRent', defaultMode: 'Rent' },
   { url: 'https://www.eenaduclassifieds.com/listings/realestate/any/hyderabad-city', label: 'Eenadu', defaultMode: 'Sale' },
   { url: 'https://siasatdaily.releasemyad.com/classified-ads/property', label: 'Siasat Ads', defaultMode: 'Sale' },
   { url: 'https://www.realestatee.in/all-properties/', label: 'RealEstatee', defaultMode: 'Sale' },
   { url: 'https://www.realestatee.in/all-properties/page/2/', label: 'RealEstatee', defaultMode: 'Sale' },
-  { url: 'https://www.realestatee.in/all-properties/page/3/', label: 'RealEstatee', defaultMode: 'Sale' },
   { url: 'https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/', label: 'OpenPlots', defaultMode: 'Sale' },
   { url: 'https://www.openplotsandvillas.com/properties/open-plots-for-sale-in-hyderabad/', label: 'OpenPlots', defaultMode: 'Sale' },
   { url: 'https://www.openplotsandvillas.com/properties/villas-for-sale-in-hyderabad/', label: 'OpenPlots', defaultMode: 'Sale' }
@@ -102,13 +103,11 @@ function detectNeighborhood(text) {
 }
 
 function isActualClassified(text) {
-  if (!text || text.length < 22) return false;
+  if (!text || text.length < 20) return false;
   const lower = text.toLowerCase();
-  // Reject non-Hyderabad cities unless Hyderabad is explicitly mentioned
   if (/\b(bangalore|bengaluru|chennai|pune|mumbai|delhi|noida|gurgaon|kolkata)\b/i.test(lower) && !/\bhyderabad\b/i.test(lower)) {
     return false;
   }
-  // Reject channel promo headers / rules messages
   if (/\b(for posting your flat|disclaimer: don't pay any advance|join this group|click on whatsapp contact button)\b/i.test(lower)) {
     return false;
   }
@@ -203,7 +202,6 @@ function cleanSummary(text) {
 }
 
 function createHash(item) {
-  // Deduplicate by phone + neighborhood + mode (or normalized summary snippet if no phone)
   const identity = item.phones.length > 0
     ? item.phones[0].replace(/\s+/g, '')
     : item.summary.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 40);
@@ -211,7 +209,6 @@ function createHash(item) {
   return crypto.createHash('sha1').update(key).digest('hex').slice(0, 14);
 }
 
-// 1. Deep Telegram Channel Crawler (up to 35 pages per channel = hundreds of real posts)
 async function fetchTelegramChannelDeep(username, maxPages = 35) {
   const results = [];
   let beforeId = null;
@@ -273,10 +270,8 @@ async function fetchTelegramChannelDeep(username, maxPages = 35) {
   return results;
 }
 
-// 2. Hyderabad Reddit Subreddits (RSS + old.reddit HTML fallback)
 async function fetchRedditSubreddit(subreddit) {
   const results = [];
-  // Try RSS first
   try {
     const res = await fetch(`https://www.reddit.com/r/${subreddit}/new/.rss?limit=100`, {
       headers: { 'User-Agent': 'Mozilla/5.0 (compatible; ClazzifiedsHydBot/1.0)' }
@@ -315,26 +310,27 @@ async function fetchRedditSubreddit(subreddit) {
       }
     }
   } catch {
-    // Ignore and fallback
+    // Ignore
   }
   return results;
 }
 
-// 3. Open Hyderabad Classifieds & Newspaper Print Archives (Eenadu, Siasat, RealEstatee, OpenPlots)
 async function fetchClassifiedPortal(cfg) {
   try {
     const res = await fetch(cfg.url, {
-      headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' }
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
+        'Accept-Language': 'en-IN,en;q=0.9'
+      }
     });
     if (!res.ok) return [];
     const html = await res.text();
     const results = [];
 
-    // Extract structured blocks/cards/paragraphs from classified pages
-    const blocks = html.split(/<(?:article|li|div class="[^"]*(?:listing|property|card|ad|item)[^"]*")[^>]*>/i);
+    const blocks = html.split(/<(?:article|li|div class="[^"]*(?:listing|property|card|ad|item|result)[^"]*")[^>]*>/i);
     for (const block of blocks) {
       const clean = decodeHtml(block);
-      if (clean.length < 30 || clean.length > 650) continue;
+      if (clean.length < 25 || clean.length > 700) continue;
 
       const neighborhood = detectNeighborhood(clean);
       if (!neighborhood || !isActualClassified(clean)) continue;
@@ -343,9 +339,13 @@ async function fetchClassifiedPortal(cfg) {
       const hrefMatch = block.match(/href="(\/[^"]+|https?:\/\/[^"]+)"/i);
       let itemUrl = cfg.url;
       if (hrefMatch) {
-        itemUrl = hrefMatch[1].startsWith('http')
-          ? hrefMatch[1]
-          : new URL(hrefMatch[1], cfg.url).toString();
+        try {
+          itemUrl = hrefMatch[1].startsWith('http')
+            ? hrefMatch[1]
+            : new URL(hrefMatch[1], cfg.url).toString();
+        } catch {
+          itemUrl = cfg.url;
+        }
       }
 
       results.push({
@@ -380,7 +380,6 @@ async function main() {
     existing = [];
   }
 
-  // Purge ALL legacy Web RSS news items and generic "Hyderabad" items
   existing = existing.filter(item =>
     item.source !== 'Web RSS' &&
     item.neighborhood &&
@@ -389,21 +388,18 @@ async function main() {
 
   const fetched = [];
 
-  // 1. Deep Telegram Crawl (35 pages per channel)
   for (const ch of TELEGRAM_CHANNELS) {
     const items = await fetchTelegramChannelDeep(ch, 35);
     console.log(`[Telegram:${ch}] Fetched ${items.length} listings.`);
     fetched.push(...items);
   }
 
-  // 2. Hyderabad Reddit Classified Subreddits
   for (const sub of REDDIT_SUBREDDITS) {
     const items = await fetchRedditSubreddit(sub);
     console.log(`[Reddit:r/${sub}] Fetched ${items.length} listings.`);
     fetched.push(...items);
   }
 
-  // 3. Open Classified Portals & Print Archives
   for (const portal of CLASSIFIED_PORTAL_PAGES) {
     const items = await fetchClassifiedPortal(portal);
     console.log(`[Portal:${portal.label}] Fetched ${items.length} listings.`);
@@ -447,7 +443,7 @@ async function main() {
 
   await fs.mkdir(path.dirname(dataPath), { recursive: true });
   await fs.writeFile(dataPath, JSON.stringify(output, null, 2), 'utf8');
-  console.log(`SUCCESS: Cached ${fresh.length} pure Hyderabad classifieds (0 news articles).`);
+  console.log(`SUCCESS: Cached ${fresh.length} pure Hyderabad classifieds.`);
 }
 
 main();
