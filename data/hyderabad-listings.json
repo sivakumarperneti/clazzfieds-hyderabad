@@ -1,13 +1,15 @@
 {
   "city": "Hyderabad",
-  "updatedAt": "2026-11-28T16:25:23.842Z",
-  "totalCount": 289,
+  "updatedAt": "2026-11-28T16:31:45.567Z",
+  "totalCount": 355,
+  "rentCount": 150,
+  "saleCount": 205,
   "listings": [
     {
       "hash": "ab2d173ed0b9e2",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/commercial-properties-for-sale-in-shamshabad-hyderabad/",
-      "postedAt": "2026-11-28T16:25:23.837Z",
+      "postedAt": "2026-11-28T16:31:45.557Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Shamshabad",
@@ -19,25 +21,10 @@
       "id": 1358
     },
     {
-      "hash": "558491ab93b7d1",
-      "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/properties/commercial-properties-for-sale-in-kokapet-hyderabad/",
-      "postedAt": "2026-11-28T16:25:23.837Z",
-      "dateLabel": "28 Nov",
-      "mode": "Sale",
-      "neighborhood": "Kokapet",
-      "bhk": "Commercial",
-      "sqft": "",
-      "price": "Price on Call",
-      "summary": "Commercial Properties for Sale in Kokapet",
-      "phones": [],
-      "id": 1352
-    },
-    {
       "hash": "8bc90df9d77d09",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/commercial-properties-for-sale-in-kondapur-hyderabad/",
-      "postedAt": "2026-11-28T16:25:23.837Z",
+      "postedAt": "2026-11-28T16:31:45.557Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Kondapur",
@@ -49,25 +36,10 @@
       "id": 1351
     },
     {
-      "hash": "92d929b78d8888",
-      "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/properties/commercial-properties-for-sale-in-financial-district-hyderabad/",
-      "postedAt": "2026-11-28T16:25:23.837Z",
-      "dateLabel": "28 Nov",
-      "mode": "Sale",
-      "neighborhood": "Financial District",
-      "bhk": "Commercial",
-      "sqft": "",
-      "price": "Price on Call",
-      "summary": "Commercial Properties for Sale in Financial District",
-      "phones": [],
-      "id": 1400
-    },
-    {
       "hash": "47b61aa1df4cf8",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/commercial-properties-for-sale-in-shadnagar-hyderabad/",
-      "postedAt": "2026-11-28T16:25:23.837Z",
+      "postedAt": "2026-11-28T16:31:45.557Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Shamshabad",
@@ -79,10 +51,40 @@
       "id": 1399
     },
     {
+      "hash": "558491ab93b7d1",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/commercial-properties-for-sale-in-kokapet-hyderabad/",
+      "postedAt": "2026-11-28T16:31:45.556Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Kokapet",
+      "bhk": "Commercial",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "Commercial Properties for Sale in Kokapet",
+      "phones": [],
+      "id": 1352
+    },
+    {
+      "hash": "1ece024ed45491",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/commercial-properties-for-sale-in-financial-district-hyderabad/",
+      "postedAt": "2026-11-28T16:31:45.556Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Financial District",
+      "bhk": "Commercial",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "Commercial Properties for Sale in Financial District",
+      "phones": [],
+      "id": 1400
+    },
+    {
       "hash": "f0b4aa6b7b1869",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/commercial-properties-for-sale-in-madhapur-hyderabad/",
-      "postedAt": "2026-11-28T16:25:23.836Z",
+      "postedAt": "2026-11-28T16:31:45.556Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Madhapur",
@@ -97,7 +99,7 @@
       "hash": "86c105bd6eea9c",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/commercial-properties-for-sale-in-gachibowli-hyderabad/",
-      "postedAt": "2026-11-28T16:25:23.836Z",
+      "postedAt": "2026-11-28T16:31:45.556Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Gachibowli",
@@ -109,10 +111,10 @@
       "id": 1354
     },
     {
-      "hash": "8adbc262b5d433",
+      "hash": "b7c209f4223afb",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/463/",
-      "postedAt": "2026-11-28T16:25:22.987Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.444Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Kukatpally",
@@ -124,25 +126,10 @@
       "id": 1398
     },
     {
-      "hash": "1f38266e6e22bd",
-      "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/660/",
-      "postedAt": "2026-11-28T16:25:22.977Z",
-      "dateLabel": "28 Nov",
-      "mode": "Sale",
-      "neighborhood": "Uppal",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "Price on Call",
-      "summary": "3 BHK Flat for Sale in Uppal, Hyderabad",
-      "phones": [],
-      "id": 1397
-    },
-    {
       "hash": "4e96ef3feaa449",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/659/",
-      "postedAt": "2026-11-28T16:25:22.977Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.434Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Kondapur",
@@ -154,25 +141,25 @@
       "id": 1396
     },
     {
-      "hash": "bb85bbbf8c6645",
+      "hash": "1f38266e6e22bd",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/664/",
-      "postedAt": "2026-11-28T16:25:22.976Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.433Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
-      "neighborhood": "Nallagandla",
+      "neighborhood": "Uppal",
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Price on Call",
-      "summary": "3 BHK Flat for Sale in Tellapur, Hyderabad",
+      "summary": "3 BHK Flat for Sale in Uppal, Hyderabad",
       "phones": [],
-      "id": 1395
+      "id": 1397
     },
     {
-      "hash": "d8b2d65c61be81",
+      "hash": "245c422c00e5b1",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/662/",
-      "postedAt": "2026-11-28T16:25:22.976Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.433Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Kompally",
@@ -184,10 +171,10 @@
       "id": 1394
     },
     {
-      "hash": "b64e7da5105a29",
+      "hash": "3c6091b830bde2",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/661/",
-      "postedAt": "2026-11-28T16:25:22.976Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.433Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Kompally",
@@ -199,25 +186,25 @@
       "id": 1393
     },
     {
-      "hash": "4378d17a2ce2f3",
+      "hash": "bb85bbbf8c6645",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/667/",
-      "postedAt": "2026-11-28T16:25:22.975Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.432Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
-      "neighborhood": "Hafeezpet",
+      "neighborhood": "Nallagandla",
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Price on Call",
-      "summary": "3 BHK Flat for Sale in Miyapur, Hyderabad – Candeur Twins",
+      "summary": "3 BHK Flat for Sale in Tellapur, Hyderabad",
       "phones": [],
-      "id": 1392
+      "id": 1395
     },
     {
-      "hash": "b2df660d6b28b3",
+      "hash": "25f9d0f8498b65",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/666/",
-      "postedAt": "2026-11-28T16:25:22.975Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.432Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Kokapet",
@@ -229,10 +216,10 @@
       "id": 1391
     },
     {
-      "hash": "b259d7e3cc11c1",
+      "hash": "42151902b5bebf",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/665/",
-      "postedAt": "2026-11-28T16:25:22.975Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.432Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Gachibowli",
@@ -244,25 +231,40 @@
       "id": 1390
     },
     {
-      "hash": "74dcc4b0745320",
+      "hash": "7d21a5ec685efd",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/671/",
-      "postedAt": "2026-11-28T16:25:22.974Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.432Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
-      "neighborhood": "Uppal",
+      "neighborhood": "Manikonda",
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Price on Call",
-      "summary": "3 BHK Flat for Sale in Uppal Main Road, Hyderabad – TNR Phool Deep Greens",
+      "summary": "3 BHK Flat for Sale in Alkapur Township, Hyderabad",
       "phones": [],
-      "id": 1389
+      "id": 1510
+    },
+    {
+      "hash": "292a0255ed82db",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.431Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Hafeezpet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Miyapur, Hyderabad – Candeur Twins",
+      "phones": [],
+      "id": 1392
     },
     {
       "hash": "8357052e3a788f",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/670/",
-      "postedAt": "2026-11-28T16:25:22.974Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.431Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Shamshabad",
@@ -274,40 +276,25 @@
       "id": 1388
     },
     {
-      "hash": "1001970dbd6806",
+      "hash": "89a201cd8230f0",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/676/",
-      "postedAt": "2026-11-28T16:25:22.973Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.430Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
-      "neighborhood": "Hafeezpet",
-      "bhk": "2 BHK",
-      "sqft": "",
-      "price": "Price on Call",
-      "summary": "2 BHK Flat for Sale in Miyapur, Hyderabad – Vertex Viraat",
-      "phones": [],
-      "id": 1387
-    },
-    {
-      "hash": "cf44aeef853d1b",
-      "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/675/",
-      "postedAt": "2026-11-28T16:25:22.973Z",
-      "dateLabel": "28 Nov",
-      "mode": "Sale",
-      "neighborhood": "Gachibowli",
+      "neighborhood": "Uppal",
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Price on Call",
-      "summary": "3 BHK Flat for Sale in Gachibowli, Hyderabad – Niharika Skyline",
+      "summary": "3 BHK Flat for Sale in Uppal Main Road, Hyderabad – TNR Phool Deep Greens",
       "phones": [],
-      "id": 1386
+      "id": 1389
     },
     {
-      "hash": "59fb3c7f318e0a",
+      "hash": "83a56ea1e8216a",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/674/",
-      "postedAt": "2026-11-28T16:25:22.973Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.430Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Uppal",
@@ -319,10 +306,10 @@
       "id": 1385
     },
     {
-      "hash": "3000a2fa2633bb",
+      "hash": "7ce97fafb84875",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/673/",
-      "postedAt": "2026-11-28T16:25:22.973Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.430Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Nallagandla",
@@ -334,25 +321,40 @@
       "id": 1384
     },
     {
-      "hash": "eccb29d1772507",
+      "hash": "030c4d6d5bd004",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/680/",
-      "postedAt": "2026-11-28T16:25:22.972Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.429Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
-      "neighborhood": "Kukatpally",
+      "neighborhood": "Hafeezpet",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "2 BHK Flat for Sale in Miyapur, Hyderabad – Vertex Viraat",
+      "phones": [],
+      "id": 1387
+    },
+    {
+      "hash": "df3fdb3633b463",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.429Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Gachibowli",
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Price on Call",
-      "summary": "3 BHK Flat for Sale in Nizampet, Hyderabad – Pavani Felicity",
+      "summary": "3 BHK Flat for Sale in Gachibowli, Hyderabad – Niharika Skyline",
       "phones": [],
-      "id": 1383
+      "id": 1386
     },
     {
-      "hash": "056478642b1243",
+      "hash": "41bc2493e31a31",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/679/",
-      "postedAt": "2026-11-28T16:25:22.972Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.429Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Hafeezpet",
@@ -364,40 +366,25 @@
       "id": 1382
     },
     {
-      "hash": "843ef523365fc1",
+      "hash": "5a9b96789aeb8d",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/693/",
-      "postedAt": "2026-11-28T16:25:22.971Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.428Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
-      "neighborhood": "Nallagandla",
+      "neighborhood": "Kukatpally",
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Price on Call",
-      "summary": "3 BHK Flat for Sale in Kollur, Hyderabad – Svadha Mackennas",
+      "summary": "3 BHK Flat for Sale in Nizampet, Hyderabad – Pavani Felicity",
       "phones": [],
-      "id": 1381
+      "id": 1383
     },
     {
-      "hash": "37c54df37d53b2",
+      "hash": "5469e639b32101",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/692/",
-      "postedAt": "2026-11-28T16:25:22.971Z",
-      "dateLabel": "28 Nov",
-      "mode": "Sale",
-      "neighborhood": "Hafeezpet",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "Price on Call",
-      "summary": "3 BHK Flat for Sale in Patancheru, Hyderabad – Incor Lake City",
-      "phones": [],
-      "id": 1380
-    },
-    {
-      "hash": "cb7e4db1032908",
-      "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/691/",
-      "postedAt": "2026-11-28T16:25:22.971Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.428Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "Nallagandla",
@@ -409,10 +396,40 @@
       "id": 1379
     },
     {
+      "hash": "8ea5456e520e9c",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.427Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Nallagandla",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Kollur, Hyderabad – Svadha Mackennas",
+      "phones": [],
+      "id": 1381
+    },
+    {
+      "hash": "66171af8bdbd85",
+      "source": "OpenPlots",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.427Z",
+      "dateLabel": "28 Nov",
+      "mode": "Sale",
+      "neighborhood": "Hafeezpet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Price on Call",
+      "summary": "3 BHK Flat for Sale in Patancheru, Hyderabad – Incor Lake City",
+      "phones": [],
+      "id": 1380
+    },
+    {
       "hash": "2afec28bb56333",
       "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/property/694/",
-      "postedAt": "2026-11-28T16:25:22.970Z",
+      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
+      "postedAt": "2026-11-28T16:31:44.427Z",
       "dateLabel": "28 Nov",
       "mode": "Sale",
       "neighborhood": "LB Nagar",
@@ -422,6 +439,1596 @@
       "summary": "2 BHK Flat for Sale in LB Nagar, Hyderabad",
       "phones": [],
       "id": 1378
+    },
+    {
+      "hash": "9cb9777ba18693",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.692Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "Flatmate",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Gachibowli, HITEC City, Madhapur, and Kondapur are the most in-demand areas for IT and corporate employees. Can I find female-only or mal...",
+      "phones": [],
+      "id": 1509
+    },
+    {
+      "hash": "56a7092d567df0",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.692Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹16K",
+      "summary": "“ Male replacement needed for a room in a spacious semi-furnished 3BHK flat at The Lawnz, Kokapet. Immediate move-in with rent plus maint...",
+      "phones": [],
+      "id": 1508
+    },
+    {
+      "hash": "ff078b5cd6068a",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.691Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Private room available for immediate female replacement in a fully furnished duplex 3BHK near AMB Mall, Kondapur. Includes maid and mai...",
+      "phones": [],
+      "id": 1507
+    },
+    {
+      "hash": "87207dc1715481",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.691Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Nallagandla",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Fully furnished room available in a preoccupied 3BHK flat at Aliens Space Station, Tellapur. Suitable for bachelors or couples, with at...",
+      "phones": [],
+      "id": 1506
+    },
+    {
+      "hash": "7d740a93a641f7",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.690Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Spacious master bedroom with attached washroom in a fully furnished 3BHK flat available for a female flatmate at Golden Key Euphoria, M...",
+      "phones": [],
+      "id": 1505
+    },
+    {
+      "hash": "b8496d61785be1",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.690Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kukatpally",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹17K",
+      "summary": "“ Private room available for a working male flatmate in a fully furnished 3BHK at Prajay Megapolis, KPHB Phase 9, Kukatpally. Rent approx...",
+      "phones": [],
+      "id": 1504
+    },
+    {
+      "hash": "835fd1364bb5b3",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.689Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Private bedroom with attached washroom available for a male flatmate in a spacious semi-furnished 3BHK flat at Prestige Beverly Hills,...",
+      "phones": [],
+      "id": 1503
+    },
+    {
+      "hash": "d392fdf2d12843",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.689Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Financial District",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Private room with attached washroom in a fully furnished 3BHK at Golf Edge, Nanakramguda for responsible women. Immediate move-in with...",
+      "phones": [],
+      "id": 1502
+    },
+    {
+      "hash": "986ce6fcd093f5",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.688Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Financial District",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Individual rooms available for male working professionals in a semi-furnished 3BHK premium corner apartment on the 36th floor of ASBL S...",
+      "phones": [],
+      "id": 1501
+    },
+    {
+      "hash": "4df2b99dcebe97",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.687Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹18K",
+      "summary": "“ Furnished master bedroom available in a spacious 3BHK flat at Shilpa Park, Kondapur for female flatmates. Rent ₹18,000/month including...",
+      "phones": [],
+      "id": 1500
+    },
+    {
+      "hash": "fa279295f1f2d1",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.686Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Single occupancy room available for a female flatmate in a fully-furnished 3BHK apartment at Luxor Apartments, Kondapur. Room has an un...",
+      "phones": [],
+      "id": 1499
+    },
+    {
+      "hash": "4c7836381dbb3d",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.685Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Financial District",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹21K",
+      "summary": "“ Single room with attached washroom available in a fully furnished 3BHK flat at Pacifica Hillcrest, Nanakramguda. Rent is 21400 includin...",
+      "phones": [],
+      "id": 1498
+    },
+    {
+      "hash": "1856c8f26488de",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.684Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹15K",
+      "summary": "“ Female single occupancy room in a 3BHK flat at RDB Harmony near Gachibowli, with attached washroom, wardrobe, balcony, and full furnish...",
+      "phones": [],
+      "id": 1497
+    },
+    {
+      "hash": "f894bfb68cbed9",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.683Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Male replacement needed for a private room with shared washroom in a fully furnished 3BHK flat on the 21st floor at Mantri Celestia, Ga...",
+      "phones": [],
+      "id": 1496
+    },
+    {
+      "hash": "35807df3f859fc",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=5",
+      "postedAt": "2026-11-28T16:31:38.682Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹15K",
+      "summary": "“ Double-sharing master bedroom in a fully furnished 3BHK apartment at Aditya DSR Lakeside, Gachibowli, for a female working professional...",
+      "phones": [],
+      "id": 1495
+    },
+    {
+      "hash": "11ad1c58f3518d",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=4",
+      "postedAt": "2026-11-28T16:31:38.341Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Fully furnished single occupancy room for male in a 3BHK flat at Aditya Sunshine, Kothaguda, with attached washroom, AC, and shared fla...",
+      "phones": [],
+      "id": 1494
+    },
+    {
+      "hash": "c03fbf2cd0a027",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=4",
+      "postedAt": "2026-11-28T16:31:38.341Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹14K",
+      "summary": "“ Looking for 2 female flatmates in a 3BHK at 7 Hills Community, Kokapet. Master bedroom with attached balcony and washroom at ₹14,350/mo...",
+      "phones": [],
+      "id": 1493
+    },
+    {
+      "hash": "06936cfd2bc195",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=4",
+      "postedAt": "2026-11-28T16:31:38.340Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Male flatmate wanted to join a spacious fully furnished 3BHK flat in Primark Raghavendra Nilayam Apartment, Gachibowli/Kondapur. Availa...",
+      "phones": [],
+      "id": 1492
+    },
+    {
+      "hash": "c3d2c5bcc60ccb",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=4",
+      "postedAt": "2026-11-28T16:31:38.340Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Single bedroom available for male in a fully furnished 3BHK flat at Mantri Celestia gated community near Wipro Circle, Gachibowli. Room...",
+      "phones": [],
+      "id": 1491
+    },
+    {
+      "hash": "cf54ffe1153f1a",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=4",
+      "postedAt": "2026-11-28T16:31:38.339Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Female flatmate required for double sharing in a fully furnished 3BHK apartment at Chilcon Mayan Apartments, Manikonda. Gated community...",
+      "phones": [],
+      "id": 1490
+    },
+    {
+      "hash": "a39a3563cced98",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=4",
+      "postedAt": "2026-11-28T16:31:38.338Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "4 BHK",
+      "sqft": "",
+      "price": "₹20K",
+      "summary": "“ Fully furnished single room available in a spacious 4BHK flat in a gated society in Gachibowli, seeking a male flatmate. Rent is ₹20,00...",
+      "phones": [],
+      "id": 1489
+    },
+    {
+      "hash": "608af15b584110",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=4",
+      "postedAt": "2026-11-28T16:31:38.338Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹11K",
+      "summary": "“ Fully furnished 3BHK flat in Rai Durg with room sharing (2,2,1) available for male bachelors. Rent ₹11000 per head with fully refundabl...",
+      "phones": [],
+      "id": 1488
+    },
+    {
+      "hash": "8627af58b2f57e",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=4",
+      "postedAt": "2026-11-28T16:31:38.337Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hitec City",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Spacious master bedroom available in a fully furnished 3BHK apartment for a female flatmate in Patrika Nagar, HITEC City. Includes atta...",
+      "phones": [],
+      "id": 1487
+    },
+    {
+      "hash": "a3878c5a742fd1",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=4",
+      "postedAt": "2026-11-28T16:31:38.337Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Attapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Single room available in a 3BHK flat at Aditya Empress Towers, Shaikpet, for a male replacement flatmate. Semi-furnished with attached...",
+      "phones": [],
+      "id": 1486
+    },
+    {
+      "hash": "6c2d9840dc9c04",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=4",
+      "postedAt": "2026-11-28T16:31:38.336Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Financial District",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Female flatmate replacement needed for a private bedroom with attached washroom in a spacious 3BHK flat at Vajra's, Financial District....",
+      "phones": [],
+      "id": 1485
+    },
+    {
+      "hash": "f2719c561e65a4",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=4",
+      "postedAt": "2026-11-28T16:31:38.334Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Single occupancy cozy bedroom in a fully furnished 3BHK flat in Madhapur with attached washroom, all appliances, and maid, maintenance,...",
+      "phones": [],
+      "id": 1484
+    },
+    {
+      "hash": "9c72e193dae597",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=4",
+      "postedAt": "2026-11-28T16:31:38.334Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Nallagandla",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Fully furnished private room with attached washroom and balcony in a spacious 3BHK flat at Aakriti Miro, Nallagandla. Looking for a fem...",
+      "phones": [],
+      "id": 1483
+    },
+    {
+      "hash": "2d60a0c7753c61",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=4",
+      "postedAt": "2026-11-28T16:31:38.333Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Financial District",
+      "bhk": "Flatmate",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Female flatmate replacement needed for a master bedroom with attached washroom and private balcony in a premium gated society at Vasavi...",
+      "phones": [],
+      "id": 1482
+    },
+    {
+      "hash": "12afb444c4993d",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=3",
+      "postedAt": "2026-11-28T16:31:38.054Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "4 BHK",
+      "sqft": "",
+      "price": "₹26K",
+      "summary": "“ Large private room with attached washroom in a 4BHK top-floor duplex at Hill Ridge Springs, Gachibowli, available for a male flatmate....",
+      "phones": [],
+      "id": 1481
+    },
+    {
+      "hash": "543ede7dbcf5d7",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=3",
+      "postedAt": "2026-11-28T16:31:38.052Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hitec City",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹15K",
+      "summary": "“ Fully furnished rooms available in a pre-occupied 3BHK flat with multiple bedroom options ranging from ₹15,000 to ₹26,000, suitable for...",
+      "phones": [],
+      "id": 1480
+    },
+    {
+      "hash": "989de3b512b977",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=3",
+      "postedAt": "2026-11-28T16:31:38.051Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Single room available in a fully-furnished 3BHK flat at Xeno Pearl, Kondapur for a male flatmate. Immediate move-in with zero setup cos...",
+      "phones": [],
+      "id": 1479
+    },
+    {
+      "hash": "837da41dafca01",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=3",
+      "postedAt": "2026-11-28T16:31:38.051Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Financial District",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Semi-furnished room available for a female flatmate in a 3BHK flat at Mantri Celestia, Financial District, from 1st December 2026. Prem...",
+      "phones": [],
+      "id": 1478
+    },
+    {
+      "hash": "084b95cf939601",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=3",
+      "postedAt": "2026-11-28T16:31:38.050Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹16K",
+      "summary": "“ Single occupancy bedroom with attached washroom in a semi-furnished 3BHK flat in RDB Harmony gated society, Gachibowli, available for a...",
+      "phones": [],
+      "id": 1477
+    },
+    {
+      "hash": "f4096e1ff94c38",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=3",
+      "postedAt": "2026-11-28T16:31:38.050Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹18K",
+      "summary": "“ Fully furnished master bedroom available in a spacious 3BHK flat at Shilpa Park, Kondapur, for female flatmates. Rent ₹18,000/month inc...",
+      "phones": [],
+      "id": 1476
+    },
+    {
+      "hash": "85b8a2c1d3b170",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=3",
+      "postedAt": "2026-11-28T16:31:38.049Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Male flatmate required for master bedroom with attached washroom in a fully furnished premium 3BHK apartment at Mantri Celestia, Gachib...",
+      "phones": [],
+      "id": 1475
+    },
+    {
+      "hash": "d9875059eb8d7e",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=3",
+      "postedAt": "2026-11-28T16:31:38.049Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Female flatmate required for a 2-sharing bedroom in a fully furnished 2BHK flat at Sriram Nagar Colony, Kondapur. Rent ₹9,500/month per...",
+      "phones": [],
+      "id": 1474
+    },
+    {
+      "hash": "7b7096ae6e24c9",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=3",
+      "postedAt": "2026-11-28T16:31:38.048Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹15K",
+      "summary": "“ Spacious master bedroom with attached washroom and huge closet in a fully furnished 3BHK apartment at Sarovaram Green Homes, Kondapur....",
+      "phones": [],
+      "id": 1473
+    },
+    {
+      "hash": "2baf59152ad896",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=3",
+      "postedAt": "2026-11-28T16:31:38.048Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹15K",
+      "summary": "“ Room available in a 3BHK flat at Serenity Park Apartments, Kokapet. Rent is ₹15,250/month with a ₹25,000 deposit. Cook and maid service...",
+      "phones": [],
+      "id": 1472
+    },
+    {
+      "hash": "b1ff31dd730b61",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=3",
+      "postedAt": "2026-11-28T16:31:38.047Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Female flatmate needed for master bedroom with attached washroom in a fully furnished 3BHK shared flat at Rajapushpa The Retreat, Kokap...",
+      "phones": [],
+      "id": 1471
+    },
+    {
+      "hash": "6558c602f9c6ca",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=3",
+      "postedAt": "2026-11-28T16:31:38.047Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹22K",
+      "summary": "“ Single room available in a fully furnished 3BHK flat at SMR Vinay Iconia, Kondapur, for male or female working professionals. Rent is ₹...",
+      "phones": [],
+      "id": 1470
+    },
+    {
+      "hash": "39bdb2224b07de",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=3",
+      "postedAt": "2026-11-28T16:31:38.046Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Attapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹17K",
+      "summary": "“ Single room with attached washroom available for male bachelor flatmate in a fully furnished 3BHK flat at Indis Pbel City gated society...",
+      "phones": [],
+      "id": 1469
+    },
+    {
+      "hash": "9f93c39608b4cb",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=2",
+      "postedAt": "2026-11-28T16:31:37.765Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹16K",
+      "summary": "“ Single private room available for a male replacement in a spacious semi-furnished 3BHK flat at VIP Hills, Jaihind Enclave, Madhapur. Re...",
+      "phones": [],
+      "id": 1468
+    },
+    {
+      "hash": "cd78a2af0106b5",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=2",
+      "postedAt": "2026-11-28T16:31:37.764Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Financial District",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹23K",
+      "summary": "“ Male flatmate needed to take over a spacious bedroom with attached washroom in a 3BHK flat at Myhome Vihanga, Financial District, Hyder...",
+      "phones": [],
+      "id": 1467
+    },
+    {
+      "hash": "0b2c34768ce698",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=2",
+      "postedAt": "2026-11-28T16:31:37.763Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Nallagandla",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹21K",
+      "summary": "“ Male flatmate needed for master bedroom in a semi-furnished 3BHK flat at Aakriti Miro, Nallagandla. Rent ₹21,000/month including mainte...",
+      "phones": [],
+      "id": 1466
+    },
+    {
+      "hash": "480b835569cc26",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=2",
+      "postedAt": "2026-11-28T16:31:37.763Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹15K",
+      "summary": "“ Single room available in a 3BHK flat at Serenity Park Apartments, Kokapet, as a replacement for a moving-out flatmate. Rent is ₹15,250/...",
+      "phones": [],
+      "id": 1465
+    },
+    {
+      "hash": "0a6d41d254ff0c",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=2",
+      "postedAt": "2026-11-28T16:31:37.762Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Male replacement needed for a single room with attached washroom in a semi-furnished 3BHK flat on the 5th floor at Trillium Lotus, Kond...",
+      "phones": [],
+      "id": 1464
+    },
+    {
+      "hash": "bcde2b511adbc6",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=2",
+      "postedAt": "2026-11-28T16:31:37.761Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "₹24K",
+      "summary": "“ Semi-furnished master bedroom available in a 2BHK flat at Ambience Courtyard, Manikonda, from 15th January 2027. Rent is 23,500 includi...",
+      "phones": [],
+      "id": 1463
+    },
+    {
+      "hash": "0f75047ca06048",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=2",
+      "postedAt": "2026-11-28T16:31:37.760Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hafeezpet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹15K",
+      "summary": "“ Male flatmate required for a spacious 3BHK corner flat in F Block, Aditya Imperial Heights, Hafeezpet. Room includes attached washroom...",
+      "phones": [],
+      "id": 1462
+    },
+    {
+      "hash": "e54461fd01e912",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=2",
+      "postedAt": "2026-11-28T16:31:37.759Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hafeezpet",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "₹12K",
+      "summary": "“ Fully furnished double-sharing room for female flatmate in a premium 2BHK flat at Kukatpally, Hafeezpet Road, with or setup cost. Rent...",
+      "phones": [],
+      "id": 1461
+    },
+    {
+      "hash": "407a707a433d6a",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=2",
+      "postedAt": "2026-11-28T16:31:37.758Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Spacious semi-furnished 3BHK flat with 2 rooms available for sharing on the 4th floor at High-tension line, Kondapur. Includes AC, ward...",
+      "phones": [],
+      "id": 1460
+    },
+    {
+      "hash": "3f33e9ca3a5294",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=2",
+      "postedAt": "2026-11-28T16:31:37.757Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hitec City",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Room available in a 3BHK flat at Ace Atlantis, Khajaguda for a male flatmate. Gated society with gym, close to Financial District and H...",
+      "phones": [],
+      "id": 1459
+    },
+    {
+      "hash": "7b3ca7c2c9b7c3",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=2",
+      "postedAt": "2026-11-28T16:31:37.757Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kokapet",
+      "bhk": "4 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Private room in a fully furnished 4BHK at 7 Hills Apartments, Kokapet, for a pet-friendly working professional. Shared washroom, , gate...",
+      "phones": [],
+      "id": 1458
+    },
+    {
+      "hash": "5b81ae53df4a49",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad?page=2",
+      "postedAt": "2026-11-28T16:31:37.756Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Single occupancy bedroom in a fully furnished 3BHK flat at Golf Edge Residence, Gachibowli, for a male flatmate. , available immediatel...",
+      "phones": [],
+      "id": 1457
+    },
+    {
+      "hash": "310c4696045a3a",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad",
+      "postedAt": "2026-11-28T16:31:37.469Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Male flatmate replacement needed for a single-occupancy private room with attached washroom in a spacious 3 BHK at VIP Hills, Jaihind E...",
+      "phones": [],
+      "id": 1456
+    },
+    {
+      "hash": "bed010e645d2ae",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad",
+      "postedAt": "2026-11-28T16:31:37.469Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "₹24K",
+      "summary": "“ Master bedroom available in a semi-furnished 2BHK flat at Ambience Courtyard, Manikonda, from 15th January 2027. Rent is 23,500 includi...",
+      "phones": [],
+      "id": 1455
+    },
+    {
+      "hash": "7df7c2d1b97cc1",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad",
+      "postedAt": "2026-11-28T16:31:37.468Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Fully furnished AC master bedroom with attached bathroom in a 3BHK flat at Hillridge Springs, Gachibowli. Ready for occupation with cot...",
+      "phones": [],
+      "id": 1454
+    },
+    {
+      "hash": "2a0f84437e30b5",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad",
+      "postedAt": "2026-11-28T16:31:37.468Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "₹16K",
+      "summary": "“ Private bedroom available in a 2BHK flat in Gachibowli for a friendly flatmate, open to male or female, couples not allowed. Total mont...",
+      "phones": [],
+      "id": 1453
+    },
+    {
+      "hash": "43d87be79235ec",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad",
+      "postedAt": "2026-11-28T16:31:37.467Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Single occupancy room in a fully furnished 3BHK flat at Ace CBR Monte Carlo, Kothaguda, for a male flatmate. Includes AC, geyser, attac...",
+      "phones": [],
+      "id": 1452
+    },
+    {
+      "hash": "08a7617a5d87ef",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad",
+      "postedAt": "2026-11-28T16:31:37.467Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Financial District",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Spacious master bedroom with attached washroom in a fully furnished 2BHK flat at Mantri Celestia, Financial District, available for a f...",
+      "phones": [],
+      "id": 1451
+    },
+    {
+      "hash": "d028d857d3e24e",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad",
+      "postedAt": "2026-11-28T16:31:37.465Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Male flatmate replacement needed for master bedroom in a fully furnished 3BHK apartment at Srinikethan Akshaya Apartments, Madhapur. Ro...",
+      "phones": [],
+      "id": 1450
+    },
+    {
+      "hash": "f830745d2e41c8",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad",
+      "postedAt": "2026-11-28T16:31:37.464Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹12K",
+      "summary": "“ Private bedroom with attached washroom available in a pre-occupied 3BHK for a female flatmate in Alkapur. Rent ₹12,000 with maintenance...",
+      "phones": [],
+      "id": 1449
+    },
+    {
+      "hash": "468c9b7f7be0a0",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad",
+      "postedAt": "2026-11-28T16:31:37.463Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Single-occupancy private room with attached washroom in a spacious 3 BHK flat at VIP Hills, Jaihind Enclave, Madhapur, available immedi...",
+      "phones": [],
+      "id": 1448
+    },
+    {
+      "hash": "226e19977b686f",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad",
+      "postedAt": "2026-11-28T16:31:37.463Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Spacious private master bedroom with attached washroom in a fully furnished premium 3BHK flat at Hirize Rich Park, Kokapet, available f...",
+      "phones": [],
+      "id": 1447
+    },
+    {
+      "hash": "0f4d6369088f82",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad",
+      "postedAt": "2026-11-28T16:31:37.462Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "“ Single-occupancy bedroom in a fully furnished 3BHK flat for a male flatmate, available from 3 December in Kondapur, Hyderabad. Includes...",
+      "phones": [],
+      "id": 1446
+    },
+    {
+      "hash": "ebc008d3c95c85",
+      "source": "NextFlat",
+      "sourceUrl": "https://nextflat.in/flatmates/flatmates-in-hyderabad",
+      "postedAt": "2026-11-28T16:31:37.462Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹20K",
+      "summary": "“ Two male flatmates needed in a fully furnished 3BHK flat in Madhapur. Master bedroom (₹20,000) with attached washroom and private room...",
+      "phones": [],
+      "id": 1445
+    },
+    {
+      "hash": "5ae6e42fca6ede",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.330Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Banjara Hills",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "A 3BHK flat in Sagar Society, Banjara Hills, with 4 washrooms and two living rooms. The available bedroom has an attached washroom with g...",
+      "phones": [],
+      "id": 1444
+    },
+    {
+      "hash": "7e99addfb19bdc",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.329Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹16K",
+      "summary": "Spacious 3 BHK flat in Gachibowli/Kondapur area, available from 20th November. Fully furnished with king-size bed, wardrobe, study table,...",
+      "phones": [],
+      "id": 1443
+    },
+    {
+      "hash": "647cbdeff4bab6",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.329Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹40K",
+      "summary": "A private bedroom with attached washroom is available in a semi-furnished 3 BHK flat on the 32nd floor of Prestige Beverly Hills, Kokapet...",
+      "phones": [],
+      "id": 1442
+    },
+    {
+      "hash": "c53c34a954b5e0",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.329Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "Flatmate",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "A spacious private bedroom is available in a shared flat in Alkapuri Heights, Hitech City. The room has an attached private balcony and a...",
+      "phones": [],
+      "id": 1441
+    },
+    {
+      "hash": "e78ce897d4608b",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.328Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "A semi-furnished 3BHK apartment in Aditya Empress Towers, Shaikpet, with attached washroom, AC and cupboard in the room. The apartment is...",
+      "phones": [],
+      "id": 1440
+    },
+    {
+      "hash": "733d883cc113c4",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/room-in-3-bhk-nanakramguda-hyderabad-0g44c0",
+      "postedAt": "2026-11-28T16:31:36.328Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Financial District",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Room in a 3 BHK, Nanakramguda",
+      "phones": [],
+      "id": 1439
+    },
+    {
+      "hash": "0f4a5665543642",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.328Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Financial District",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "A private room with attached bathroom in a 3BHK fully furnished flat on the 29th floor. The flat includes 5 ACs, a 50-inch TV, dining tab...",
+      "phones": [],
+      "id": 1438
+    },
+    {
+      "hash": "07a0295c2ff8fa",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.328Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "A room is available in a pre-occupied 3BHK flat at Ace Atlantis, Manikonda. The room is semi-furnished with an attached washroom, AC, mat...",
+      "phones": [],
+      "id": 1437
+    },
+    {
+      "hash": "9d57413ae06e3e",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/room-in-3-bhk-kondapur-hyderabad-y70zx2",
+      "postedAt": "2026-11-28T16:31:36.328Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Room in a 3 BHK, Kondapur",
+      "phones": [],
+      "id": 1436
+    },
+    {
+      "hash": "fd2eea10cda79a",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.327Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹16K",
+      "summary": "Newly renovated 3BHK flat in Surakshaa Millenium, Whitefields, Kondapur. Looking for a female flatmate for the 3rd bedroom. The available...",
+      "phones": [],
+      "id": 1435
+    },
+    {
+      "hash": "cdd498ea5ce278",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/room-in-3-bhk-narsingi-puppalaguda-main-road-hyderabad-cx6w1t",
+      "postedAt": "2026-11-28T16:31:36.326Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Room in a 3 BHK, Narsingi Puppalaguda Main Road",
+      "phones": [],
+      "id": 1434
+    },
+    {
+      "hash": "ecd0bb60a47514",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.326Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹14K",
+      "summary": "Looking for 2 female flatmates in a 3BHK flat in 7 Hills Community, Kokapet. The flat is in a gated society with clubhouse, gym, grocery...",
+      "phones": [],
+      "id": 1433
+    },
+    {
+      "hash": "7700a345f2e586",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/room-in-3-bhk-manikonda-hyderabad-chaynv",
+      "postedAt": "2026-11-28T16:31:36.325Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Room in a 3 BHK, Manikonda",
+      "phones": [],
+      "id": 1432
+    },
+    {
+      "hash": "d6aaedbaf83434",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.325Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "A fully furnished 3BHK flat in Mantri Celestia, Gachibowli, on the 21st floor with good ventilation. The society offers a supermarket, AT...",
+      "phones": [],
+      "id": 1431
+    },
+    {
+      "hash": "7ee912be22d7fe",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.325Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹28K",
+      "summary": "A room in a pre-occupied fully furnished 3BHK in Kondapur, Whitefields. The apartment has 24×7 security, lift access, and parking for 2 &...",
+      "phones": [],
+      "id": 1430
+    },
+    {
+      "hash": "a774aa8dbff2bd",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.325Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "One room available in a semi-furnished 3BHK flat in Amrutha Hills gated society, Manikonda. Washroom shared with only one other person. M...",
+      "phones": [],
+      "id": 1429
+    },
+    {
+      "hash": "fe7dfa93ce9f2d",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.324Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹25K",
+      "summary": "A private room in a 3BHK apartment in My Home Mangala, Kondapur, is available for a female flatmate. The apartment is in a well-maintaine...",
+      "phones": [],
+      "id": 1428
+    },
+    {
+      "hash": "4a8614888bf50f",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.324Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Financial District",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹40K",
+      "summary": "A fully furnished 3BHK flat in Pacifica Hillcrest, Nanakramguda. One room with attached washroom is available for replacement. Rent inclu...",
+      "phones": [],
+      "id": 1427
+    },
+    {
+      "hash": "efe60c8212dd78",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/room-in-3-bhk-p-janardhan-reddy-nagar-hyderabad-da7kmx",
+      "postedAt": "2026-11-28T16:31:36.324Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Begumpet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Room in a 3 BHK, P Janardhan Reddy Nagar",
+      "phones": [],
+      "id": 1426
+    },
+    {
+      "hash": "eb4afef3842c1d",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.323Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹18K",
+      "summary": "A semi-furnished 3BHK apartment on the 3rd floor with lift access, one balcony, and a washing area. The washroom is non-attached and shar...",
+      "phones": [],
+      "id": 1425
+    },
+    {
+      "hash": "5c80f3ce0bc723",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/room-in-2-bhk-p-janardhan-reddy-nagar-hyderabad-55sxoi",
+      "postedAt": "2026-11-28T16:31:36.323Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Begumpet",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Room in a 2 BHK, P Janardhan Reddy Nagar",
+      "phones": [],
+      "id": 1424
+    },
+    {
+      "hash": "464e80edcc296f",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.323Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Begumpet",
+      "bhk": "Flatmate",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Fully furnished flat in Prakash Nagar near metro station. One bedroom with bed, washing machine, geyser, refrigerator, Wi-Fi, and fully e...",
+      "phones": [],
+      "id": 1423
+    },
+    {
+      "hash": "b9feb65c563de2",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/room-in-3-bhk-kavuri-hills-hyderabad-z43xpz",
+      "postedAt": "2026-11-28T16:31:36.322Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Room in a 3 BHK, Kavuri Hills",
+      "phones": [],
+      "id": 1422
+    },
+    {
+      "hash": "f976b096a20463",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.322Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "One private room available in a fully furnished 3BHK in a newly constructed apartment in Ayyappa Society, Madhapur. Two rooms are already...",
+      "phones": [],
+      "id": 1421
+    },
+    {
+      "hash": "31875b950275b6",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.322Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "Flatmate",
+      "sqft": "",
+      "price": "₹16K",
+      "summary": "Fully furnished flat in Gowlidoddy, Padmashree Gardens Lane. Rent ₹15,500/month, security deposit ₹15,500, one-time setup cost ₹2,000. Ma...",
+      "phones": [],
+      "id": 1420
+    },
+    {
+      "hash": "6bd09fc309dc99",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.321Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "₹50K",
+      "summary": "A room is available in a fully furnished 3BHK at Aditya Sunshine, Kothaguda, near Hitech City, Hyderabad. The room is spacious with big w...",
+      "phones": [],
+      "id": 1419
+    },
+    {
+      "hash": "c501daa6728311",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.321Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "A room in a fully furnished 3 BHK flat in Manikonda, Hyderabad. Two other rooms are occupied by people from Delhi and Telangana. Prime lo...",
+      "phones": [],
+      "id": 1418
+    },
+    {
+      "hash": "4c491e6fbebf54",
+      "source": "Ghosla",
+      "sourceUrl": "https://findghosla.com/flatmates-in-hyderabad?page=6",
+      "postedAt": "2026-11-28T16:31:36.319Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Single occupancy room in a 3 BHK fully furnished flat at Aishwarya Residency, Shivaji Nagar, Manikonda, Hyderabad. /flatmate deal with ....",
+      "phones": [],
+      "id": 1417
+    },
+    {
+      "hash": "7f35f488fb8d75",
+      "source": "FindMyRoom",
+      "sourceUrl": "https://findmyroom.in/property/2-rooms-in-1rk-independent-house-available-in-bk-guda-sanjeeva-reddy-nagar",
+      "postedAt": "2026-11-28T16:31:35.776Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Male flatmate required in 3BHK flat in Kondapur",
+      "phones": [],
+      "id": 1416
+    },
+    {
+      "hash": "f882f62362c680",
+      "source": "FindMyRoom",
+      "sourceUrl": "https://findmyroom.in/property/male-flatmate-required-in-3bhk-independent-house-in-manikonda",
+      "postedAt": "2026-11-28T16:31:35.775Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Gachibowli",
+      "bhk": "1 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "1BHK flat for rent in Sriram-Nagar-Gachibowli",
+      "phones": [],
+      "id": 1415
+    },
+    {
+      "hash": "c18f8b02060465",
+      "source": "FindMyRoom",
+      "sourceUrl": "https://findmyroom.in/property/2-male-flatmates-required-in-3bhk-apartment-in-kokapet-57377",
+      "postedAt": "2026-11-28T16:31:35.775Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Manikonda",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Male flatmate required in 3BHK independent house in Manikonda",
+      "phones": [],
+      "id": 1414
+    },
+    {
+      "hash": "3deaccb14a89ed",
+      "source": "FindMyRoom",
+      "sourceUrl": "https://findmyroom.in/property/flatmate-required-in-3bhk-flat-in-narsingi-888690",
+      "postedAt": "2026-11-28T16:31:35.775Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "2 male flatmates required in 3BHK apartment in Kokapet",
+      "phones": [],
+      "id": 1413
+    },
+    {
+      "hash": "a51d8ed37121b3",
+      "source": "FindMyRoom",
+      "sourceUrl": "https://findmyroom.in/property/male-flatmate-required-in-3bhk-flat-in-kondapur-262180",
+      "postedAt": "2026-11-28T16:31:35.775Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Narsingi",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Flatmate required in 3BHK flat in Narsingi",
+      "phones": [],
+      "id": 1412
+    },
+    {
+      "hash": "474bf78cd43bd3",
+      "source": "FindMyRoom",
+      "sourceUrl": "https://findmyroom.in/property/1bhk-flat-for-rent-in-kondapur-303926",
+      "postedAt": "2026-11-28T16:31:35.774Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Madhapur",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "3BHK apartment for rent in Madhapur",
+      "phones": [],
+      "id": 1411
+    },
+    {
+      "hash": "f2365ca0c7db5c",
+      "source": "FindMyRoom",
+      "sourceUrl": "https://findmyroom.in/property/1bhk-flat-for-rent-in-sriram-nagar-gachibowli",
+      "postedAt": "2026-11-28T16:31:35.774Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kondapur",
+      "bhk": "1 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "1BHK flat for rent in Kondapur",
+      "phones": [],
+      "id": 1410
+    },
+    {
+      "hash": "d3f049bb5e4952",
+      "source": "RentMeUp",
+      "sourceUrl": "https://rentmeup.in/property/details/927/3bhk-flat-rent-in-miyapur-hyderabad",
+      "postedAt": "2026-11-28T16:31:31.312Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hafeezpet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "3 BHK, Mayuri Nagar, Miyapur",
+      "phones": [],
+      "id": 1409
+    },
+    {
+      "hash": "6b81df5c316ee7",
+      "source": "RentMeUp",
+      "sourceUrl": "https://rentmeup.in/property/details/915/1bhk-flat-rent-in-shaikpet-hyderabad-hyderabad",
+      "postedAt": "2026-11-28T16:31:31.312Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Attapur",
+      "bhk": "1 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "1BHK at Shaikpet for rent Shaikpet Hyderabad",
+      "phones": [],
+      "id": 1408
+    },
+    {
+      "hash": "04ffbb34925be4",
+      "source": "RentMeUp",
+      "sourceUrl": "https://rentmeup.in/property/details/881/2bhk-flat-rent-in-nizampet-hyderabad",
+      "postedAt": "2026-11-28T16:31:31.312Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kukatpally",
+      "bhk": "2 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "2BHK FULLY FURNISHED FLAT IN NIZAMPET, HYDERABAD Nizampet",
+      "phones": [],
+      "id": 1407
+    },
+    {
+      "hash": "db1c8ac642f2de",
+      "source": "RentMeUp",
+      "sourceUrl": "https://rentmeup.in/property/details/873/3bhk-flat-rent-in-kokapet-hyderabad",
+      "postedAt": "2026-11-28T16:31:31.312Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kokapet",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "Fully Furnished 3BHK in Kokapet Kokapet",
+      "phones": [],
+      "id": 1406
+    },
+    {
+      "hash": "0d88c6f112b2ef",
+      "source": "RentMeUp",
+      "sourceUrl": "https://rentmeup.in/property/details/868/3bhk-flat-rent-in-kphbhitechcity-hyderabad",
+      "postedAt": "2026-11-28T16:31:31.312Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Hitec City",
+      "bhk": "3 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "3 BHK Flat for Rent in Mahindra Ashvita KPHP/Hitech City KPHB,HitechCity",
+      "phones": [],
+      "id": 1405
+    },
+    {
+      "hash": "2e27af89dbb279",
+      "source": "RentMeUp",
+      "sourceUrl": "https://rentmeup.in/property/details/957/2bhk-flat-rent-in-pragathi-nagar-hyderabad",
+      "postedAt": "2026-11-28T16:31:31.311Z",
+      "dateLabel": "28 Nov",
+      "mode": "Rent",
+      "neighborhood": "Kukatpally",
+      "bhk": "1 BHK",
+      "sqft": "",
+      "price": "Ask Rent",
+      "summary": "1 Bhk in 2BHK flat in Pragathi Nagar Pragathi Nagar",
+      "phones": [],
+      "id": 1404
     },
     {
       "hash": "71124d96376594",
@@ -439,7 +2046,7 @@
       "id": 1268
     },
     {
-      "hash": "acfcf4372ae2b5",
+      "hash": "c9139330bceb14",
       "source": "RealEstatee",
       "sourceUrl": "https://www.realestatee.in/listing-category/plot/",
       "postedAt": "2026-11-28T16:25:20.381Z",
@@ -454,7 +2061,7 @@
       "id": 1377
     },
     {
-      "hash": "1a6a0e8c0a1266",
+      "hash": "30e23a4bd24ea2",
       "source": "FindMyRoom",
       "sourceUrl": "https://findmyroom.in/property/2-rooms-in-1rk-independent-house-available-in-bk-guda-sanjeeva-reddy-nagar",
       "postedAt": "2026-11-28T16:25:18.424Z",
@@ -469,7 +2076,7 @@
       "id": 1376
     },
     {
-      "hash": "befa1386d024c3",
+      "hash": "2949f2b2011fcd",
       "source": "FindMyRoom",
       "sourceUrl": "https://findmyroom.in/property/male-flatmate-required-in-25bhk-apartment-in-financial-district",
       "postedAt": "2026-11-28T16:25:18.423Z",
@@ -484,7 +2091,7 @@
       "id": 1375
     },
     {
-      "hash": "d1e3571464e6b4",
+      "hash": "0a2fbf0c32275d",
       "source": "FindMyRoom",
       "sourceUrl": "https://findmyroom.in/property/male-flatmate-required-in-3bhk-independent-house-in-manikonda",
       "postedAt": "2026-11-28T16:25:18.422Z",
@@ -499,7 +2106,7 @@
       "id": 1374
     },
     {
-      "hash": "d30afa8e2926be",
+      "hash": "55356e373cc25c",
       "source": "FindMyRoom",
       "sourceUrl": "https://findmyroom.in/property/2-male-flatmates-required-in-3bhk-apartment-in-kokapet-57377",
       "postedAt": "2026-11-28T16:25:18.422Z",
@@ -514,7 +2121,7 @@
       "id": 1373
     },
     {
-      "hash": "504978dfcad68e",
+      "hash": "29d214d62d6031",
       "source": "FindMyRoom",
       "sourceUrl": "https://findmyroom.in/property/flatmate-required-in-3bhk-flat-in-narsingi-888690",
       "postedAt": "2026-11-28T16:25:18.422Z",
@@ -589,7 +2196,7 @@
       "id": 1368
     },
     {
-      "hash": "43201db2633051",
+      "hash": "bdcf8929eff9b6",
       "source": "RentMeUp",
       "sourceUrl": "https://rentmeup.in/property/details/868/3bhk-flat-rent-in-kphbhitechcity-hyderabad",
       "postedAt": "2026-11-28T16:25:17.252Z",
@@ -634,7 +2241,7 @@
       "id": 1365
     },
     {
-      "hash": "9e24bc9239c29b",
+      "hash": "68fa0612dcf8c2",
       "source": "RentMeUp",
       "sourceUrl": "https://rentmeup.in/property/details/881/2bhk-flat-rent-in-nizampet-hyderabad",
       "postedAt": "2026-11-28T16:25:17.251Z",
@@ -649,7 +2256,7 @@
       "id": 1364
     },
     {
-      "hash": "3833c13beed87a",
+      "hash": "6eeba456124ee7",
       "source": "RentMeUp",
       "sourceUrl": "https://rentmeup.in/property/details/957/2bhk-flat-rent-in-pragathi-nagar-hyderabad",
       "postedAt": "2026-11-28T16:25:17.250Z",
@@ -664,7 +2271,7 @@
       "id": 1363
     },
     {
-      "hash": "890b46474a0e4b",
+      "hash": "2a45f08298655b",
       "source": "RentMeUp",
       "sourceUrl": "https://rentmeup.in/property/details/948/3bhk-flat-rent-in-tellapur-hyderabad",
       "postedAt": "2026-11-28T16:25:17.250Z",
@@ -679,7 +2286,7 @@
       "id": 1362
     },
     {
-      "hash": "6d4c3358ca22b1",
+      "hash": "c90aa7cc076fc8",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/commercial-properties-for-sale-in-shadnagar-hyderabad/",
       "postedAt": "2026-11-28T16:19:19.863Z",
@@ -694,22 +2301,7 @@
       "id": 1357
     },
     {
-      "hash": "24c885b946de2f",
-      "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/properties/commercial-properties-for-sale-in-financial-district-hyderabad/",
-      "postedAt": "2026-11-28T16:19:19.863Z",
-      "dateLabel": "28 Nov",
-      "mode": "Sale",
-      "neighborhood": "Financial District",
-      "bhk": "Commercial",
-      "sqft": "",
-      "price": "Price on Call",
-      "summary": "Commercial Properties for Sale in Financial District",
-      "phones": [],
-      "id": 1353
-    },
-    {
-      "hash": "e117cccc946e24",
+      "hash": "484424e1dd48eb",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/farm-houses-for-sale-in-maheshwaram-hyderabad/",
       "postedAt": "2026-11-28T16:19:19.862Z",
@@ -724,7 +2316,7 @@
       "id": 1356
     },
     {
-      "hash": "cbde9050e17069",
+      "hash": "ea4e93b41cd8a7",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-financial-district-hyderabad/",
       "postedAt": "2026-11-28T16:19:19.861Z",
@@ -739,7 +2331,7 @@
       "id": 1350
     },
     {
-      "hash": "ecaaeabcad5d6a",
+      "hash": "68c06e5257799b",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/440/",
       "postedAt": "2026-11-28T16:19:19.859Z",
@@ -754,7 +2346,7 @@
       "id": 1347
     },
     {
-      "hash": "0d714c0214cf29",
+      "hash": "9127e8ef2bbe7d",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/424/",
       "postedAt": "2026-11-28T16:19:19.859Z",
@@ -769,7 +2361,7 @@
       "id": 1346
     },
     {
-      "hash": "aeddf119344637",
+      "hash": "109440ae19e163",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/460/",
       "postedAt": "2026-11-28T16:19:19.859Z",
@@ -784,7 +2376,7 @@
       "id": 1349
     },
     {
-      "hash": "ab72943296543c",
+      "hash": "eaecfda85838fe",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/444/",
       "postedAt": "2026-11-28T16:19:19.859Z",
@@ -799,7 +2391,7 @@
       "id": 1348
     },
     {
-      "hash": "156be99169683d",
+      "hash": "c6c1ef2b59d761",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/468/",
       "postedAt": "2026-11-28T16:19:19.859Z",
@@ -814,7 +2406,7 @@
       "id": 1345
     },
     {
-      "hash": "e07e10043d58a6",
+      "hash": "cf8133cce086cb",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/446/",
       "postedAt": "2026-11-28T16:19:18.597Z",
@@ -829,7 +2421,7 @@
       "id": 1344
     },
     {
-      "hash": "4af05a42149240",
+      "hash": "388afeea945e72",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/445/",
       "postedAt": "2026-11-28T16:19:18.597Z",
@@ -844,7 +2436,7 @@
       "id": 1343
     },
     {
-      "hash": "01ac750a8b04ee",
+      "hash": "1f2029e3d6d9f8",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/442/",
       "postedAt": "2026-11-28T16:19:18.597Z",
@@ -859,7 +2451,7 @@
       "id": 1342
     },
     {
-      "hash": "dbe6f6e6ff09bd",
+      "hash": "e749b82d30461f",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/441/",
       "postedAt": "2026-11-28T16:19:18.597Z",
@@ -874,7 +2466,7 @@
       "id": 1341
     },
     {
-      "hash": "fe5e8fb610b0f1",
+      "hash": "34ce295b964e32",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/449/",
       "postedAt": "2026-11-28T16:19:18.596Z",
@@ -889,7 +2481,7 @@
       "id": 1338
     },
     {
-      "hash": "a0daad26321d8b",
+      "hash": "c68b4570167ea1",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/453/",
       "postedAt": "2026-11-28T16:19:18.596Z",
@@ -904,7 +2496,7 @@
       "id": 1340
     },
     {
-      "hash": "7b80c37be874cb",
+      "hash": "360323a76dcff3",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/451/",
       "postedAt": "2026-11-28T16:19:18.596Z",
@@ -919,7 +2511,7 @@
       "id": 1339
     },
     {
-      "hash": "13d225abccf913",
+      "hash": "a0de13b58eaba5",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/455/",
       "postedAt": "2026-11-28T16:19:18.596Z",
@@ -934,7 +2526,7 @@
       "id": 1334
     },
     {
-      "hash": "c6cedf3ee10d62",
+      "hash": "d5801b9c506dad",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/454/",
       "postedAt": "2026-11-28T16:19:18.596Z",
@@ -949,7 +2541,7 @@
       "id": 1333
     },
     {
-      "hash": "55b497bbe717c4",
+      "hash": "7a2e3128d0a19f",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/459/",
       "postedAt": "2026-11-28T16:19:18.595Z",
@@ -964,7 +2556,7 @@
       "id": 1337
     },
     {
-      "hash": "576cfe5390d22a",
+      "hash": "b6bf18dd89ee8f",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/457/",
       "postedAt": "2026-11-28T16:19:18.595Z",
@@ -979,7 +2571,7 @@
       "id": 1336
     },
     {
-      "hash": "8039778d0b8b78",
+      "hash": "05846ba4a32537",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/456/",
       "postedAt": "2026-11-28T16:19:18.595Z",
@@ -994,7 +2586,7 @@
       "id": 1335
     },
     {
-      "hash": "9ed926858978a3",
+      "hash": "19c24daf6db1b6",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/462/",
       "postedAt": "2026-11-28T16:19:18.595Z",
@@ -1009,7 +2601,7 @@
       "id": 1328
     },
     {
-      "hash": "9350a5e5771792",
+      "hash": "c25db9f86e3e93",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/461/",
       "postedAt": "2026-11-28T16:19:18.595Z",
@@ -1024,7 +2616,7 @@
       "id": 1327
     },
     {
-      "hash": "ae5039250e841c",
+      "hash": "bb204f216e1d4e",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/463/",
       "postedAt": "2026-11-28T16:19:18.595Z",
@@ -1039,7 +2631,7 @@
       "id": 1329
     },
     {
-      "hash": "d5be190ccc84d6",
+      "hash": "eded9cd143785b",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/464/",
       "postedAt": "2026-11-28T16:19:18.594Z",
@@ -1054,7 +2646,7 @@
       "id": 1332
     },
     {
-      "hash": "4338fad2473609",
+      "hash": "308c00896d603f",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/465/",
       "postedAt": "2026-11-28T16:19:18.594Z",
@@ -1069,7 +2661,7 @@
       "id": 1330
     },
     {
-      "hash": "c15722674d5410",
+      "hash": "f30727ed44d0e2",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/466/",
       "postedAt": "2026-11-28T16:19:18.593Z",
@@ -1084,7 +2676,7 @@
       "id": 1331
     },
     {
-      "hash": "d845b12b8cd7ae",
+      "hash": "dfa2af6ec3054c",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/471/",
       "postedAt": "2026-11-28T16:19:18.593Z",
@@ -1099,7 +2691,7 @@
       "id": 1324
     },
     {
-      "hash": "ac08ea6b3b36eb",
+      "hash": "12ea30aaabe35e",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/467/",
       "postedAt": "2026-11-28T16:19:18.593Z",
@@ -1114,7 +2706,7 @@
       "id": 1323
     },
     {
-      "hash": "ba386b9bb1d51b",
+      "hash": "659180cfcd380a",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/473/",
       "postedAt": "2026-11-28T16:19:18.593Z",
@@ -1129,7 +2721,7 @@
       "id": 1326
     },
     {
-      "hash": "cb17d4d8742517",
+      "hash": "164e3dd7cb5db0",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/472/",
       "postedAt": "2026-11-28T16:19:18.593Z",
@@ -1144,7 +2736,7 @@
       "id": 1325
     },
     {
-      "hash": "f77debdb4bfb51",
+      "hash": "205a921288a36a",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/478/",
       "postedAt": "2026-11-28T16:19:18.593Z",
@@ -1159,7 +2751,7 @@
       "id": 1321
     },
     {
-      "hash": "8dceddf553e575",
+      "hash": "1ddcfa9228d75e",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/477/",
       "postedAt": "2026-11-28T16:19:18.593Z",
@@ -1174,7 +2766,7 @@
       "id": 1320
     },
     {
-      "hash": "292d7d9fcfb7f0",
+      "hash": "eaab1631354d79",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/476/",
       "postedAt": "2026-11-28T16:19:18.593Z",
@@ -1189,7 +2781,7 @@
       "id": 1319
     },
     {
-      "hash": "e80134a2a7c519",
+      "hash": "0d7ca322cd68a9",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/475/",
       "postedAt": "2026-11-28T16:19:18.593Z",
@@ -1204,7 +2796,7 @@
       "id": 1318
     },
     {
-      "hash": "d0cf37ea23c240",
+      "hash": "7fd6937924564d",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/480/",
       "postedAt": "2026-11-28T16:19:18.592Z",
@@ -1219,7 +2811,7 @@
       "id": 1322
     },
     {
-      "hash": "e232fa0528688a",
+      "hash": "4984f6d55864a9",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/484/",
       "postedAt": "2026-11-28T16:19:18.592Z",
@@ -1234,7 +2826,7 @@
       "id": 1314
     },
     {
-      "hash": "6a21e1fe6c2af3",
+      "hash": "a0b4805ec9b6b9",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/482/",
       "postedAt": "2026-11-28T16:19:18.592Z",
@@ -1249,7 +2841,7 @@
       "id": 1313
     },
     {
-      "hash": "4fd6a30ae14519",
+      "hash": "4442c594393766",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/481/",
       "postedAt": "2026-11-28T16:19:18.592Z",
@@ -1264,7 +2856,7 @@
       "id": 1312
     },
     {
-      "hash": "748b74fe539031",
+      "hash": "73472d1e54c9bb",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/487/",
       "postedAt": "2026-11-28T16:19:18.592Z",
@@ -1279,7 +2871,7 @@
       "id": 1317
     },
     {
-      "hash": "361493712cc8b3",
+      "hash": "604ad5bddb080e",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/486/",
       "postedAt": "2026-11-28T16:19:18.592Z",
@@ -1294,7 +2886,7 @@
       "id": 1316
     },
     {
-      "hash": "083d2d6f33a409",
+      "hash": "e9e5d290c39112",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/485/",
       "postedAt": "2026-11-28T16:19:18.592Z",
@@ -1309,7 +2901,7 @@
       "id": 1315
     },
     {
-      "hash": "90e57c397eda1c",
+      "hash": "081db7deb5d14b",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/488/",
       "postedAt": "2026-11-28T16:19:18.592Z",
@@ -1324,7 +2916,7 @@
       "id": 1307
     },
     {
-      "hash": "cad07a3845ddc7",
+      "hash": "3ff8063efbff9a",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/491/",
       "postedAt": "2026-11-28T16:19:18.591Z",
@@ -1339,7 +2931,7 @@
       "id": 1308
     },
     {
-      "hash": "13073e9ecc699f",
+      "hash": "a923950298903f",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/494/",
       "postedAt": "2026-11-28T16:19:18.591Z",
@@ -1354,7 +2946,7 @@
       "id": 1311
     },
     {
-      "hash": "985ef07ac88905",
+      "hash": "df503ac350e8bb",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/493/",
       "postedAt": "2026-11-28T16:19:18.591Z",
@@ -1369,7 +2961,7 @@
       "id": 1310
     },
     {
-      "hash": "042f099196f91f",
+      "hash": "489bfa1df88550",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/492/",
       "postedAt": "2026-11-28T16:19:18.591Z",
@@ -1384,7 +2976,7 @@
       "id": 1309
     },
     {
-      "hash": "a3b9bcf29eea90",
+      "hash": "f0dd1e3a621e60",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/501/",
       "postedAt": "2026-11-28T16:19:18.591Z",
@@ -1399,7 +2991,7 @@
       "id": 1302
     },
     {
-      "hash": "a1999bd3ea6043",
+      "hash": "102d7e1cb2bfdf",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/498/",
       "postedAt": "2026-11-28T16:19:18.591Z",
@@ -1414,7 +3006,7 @@
       "id": 1301
     },
     {
-      "hash": "9c83912b8114d7",
+      "hash": "91169d2affa8f9",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/496/",
       "postedAt": "2026-11-28T16:19:18.591Z",
@@ -1429,7 +3021,7 @@
       "id": 1300
     },
     {
-      "hash": "9e497e0c6222f9",
+      "hash": "11c045a3787e72",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/509/",
       "postedAt": "2026-11-28T16:19:18.591Z",
@@ -1444,7 +3036,7 @@
       "id": 1306
     },
     {
-      "hash": "92968ddf73a918",
+      "hash": "b3d2988d0aa674",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/508/",
       "postedAt": "2026-11-28T16:19:18.591Z",
@@ -1459,7 +3051,7 @@
       "id": 1305
     },
     {
-      "hash": "49f1d043659791",
+      "hash": "2f864715540c56",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/506/",
       "postedAt": "2026-11-28T16:19:18.591Z",
@@ -1474,7 +3066,7 @@
       "id": 1304
     },
     {
-      "hash": "7bbaa537145519",
+      "hash": "d350fae259afea",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/505/",
       "postedAt": "2026-11-28T16:19:18.591Z",
@@ -1489,7 +3081,7 @@
       "id": 1303
     },
     {
-      "hash": "668664c2840b1e",
+      "hash": "56dba043a11f28",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/524/",
       "postedAt": "2026-11-28T16:19:18.590Z",
@@ -1504,7 +3096,7 @@
       "id": 1296
     },
     {
-      "hash": "a828a4daf4d6e5",
+      "hash": "a632d4fda501d0",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/518/",
       "postedAt": "2026-11-28T16:19:18.590Z",
@@ -1519,7 +3111,7 @@
       "id": 1295
     },
     {
-      "hash": "a8e9f8ea9ef0ef",
+      "hash": "d2680d71f47682",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/530/",
       "postedAt": "2026-11-28T16:19:18.590Z",
@@ -1534,7 +3126,7 @@
       "id": 1299
     },
     {
-      "hash": "d6e51a1cc3f1d5",
+      "hash": "c1e68caeef1a90",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/529/",
       "postedAt": "2026-11-28T16:19:18.590Z",
@@ -1549,7 +3141,7 @@
       "id": 1298
     },
     {
-      "hash": "e8274f888648ce",
+      "hash": "474c7fac0fa051",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/527/",
       "postedAt": "2026-11-28T16:19:18.590Z",
@@ -1564,7 +3156,7 @@
       "id": 1297
     },
     {
-      "hash": "89ccfd0d45f416",
+      "hash": "a7cef36f96d5d3",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/535/",
       "postedAt": "2026-11-28T16:19:18.590Z",
@@ -1579,7 +3171,7 @@
       "id": 1293
     },
     {
-      "hash": "d245954adbe7fe",
+      "hash": "29428d2d805f2f",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/534/",
       "postedAt": "2026-11-28T16:19:18.590Z",
@@ -1594,7 +3186,7 @@
       "id": 1292
     },
     {
-      "hash": "58303e642db623",
+      "hash": "0df7b3610bea12",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/531/",
       "postedAt": "2026-11-28T16:19:18.590Z",
@@ -1609,7 +3201,7 @@
       "id": 1291
     },
     {
-      "hash": "e96e70b24e1ae4",
+      "hash": "ba078ab8b1a344",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/538/",
       "postedAt": "2026-11-28T16:19:18.590Z",
@@ -1624,7 +3216,7 @@
       "id": 1294
     },
     {
-      "hash": "3179a4bc4d8ea7",
+      "hash": "e6d2f084d40a4b",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/554/",
       "postedAt": "2026-11-28T16:19:18.589Z",
@@ -1639,7 +3231,7 @@
       "id": 1290
     },
     {
-      "hash": "05a8e67e38e223",
+      "hash": "58c0c642e25a8b",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/551/",
       "postedAt": "2026-11-28T16:19:18.589Z",
@@ -1654,7 +3246,7 @@
       "id": 1289
     },
     {
-      "hash": "e0267d7bd2432e",
+      "hash": "5df99479b20838",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/662/",
       "postedAt": "2026-11-28T16:19:18.589Z",
@@ -1669,7 +3261,7 @@
       "id": 1288
     },
     {
-      "hash": "0beb53b53fa055",
+      "hash": "e5818b1a0f581c",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/661/",
       "postedAt": "2026-11-28T16:19:18.589Z",
@@ -1684,7 +3276,7 @@
       "id": 1287
     },
     {
-      "hash": "1290ae59d8e751",
+      "hash": "be3cc552aed6b9",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/660/",
       "postedAt": "2026-11-28T16:19:18.589Z",
@@ -1699,7 +3291,7 @@
       "id": 1286
     },
     {
-      "hash": "777728ef1a50b6",
+      "hash": "69de007a8d3c69",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/659/",
       "postedAt": "2026-11-28T16:19:18.589Z",
@@ -1714,7 +3306,7 @@
       "id": 1285
     },
     {
-      "hash": "48ba57cc59302e",
+      "hash": "4b429f3b2d7f95",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/667/",
       "postedAt": "2026-11-28T16:19:18.588Z",
@@ -1729,7 +3321,7 @@
       "id": 1283
     },
     {
-      "hash": "bd93494a0a5d45",
+      "hash": "f3a8f15e39aeb4",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/666/",
       "postedAt": "2026-11-28T16:19:18.588Z",
@@ -1744,7 +3336,7 @@
       "id": 1282
     },
     {
-      "hash": "9776fd8409c3ec",
+      "hash": "4f95140f23a2af",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/665/",
       "postedAt": "2026-11-28T16:19:18.588Z",
@@ -1759,7 +3351,7 @@
       "id": 1281
     },
     {
-      "hash": "f2e054b01f8e30",
+      "hash": "a616e561e9dc92",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/664/",
       "postedAt": "2026-11-28T16:19:18.588Z",
@@ -1774,7 +3366,7 @@
       "id": 1280
     },
     {
-      "hash": "b244be1b20f046",
+      "hash": "ccd32057e2568d",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/670/",
       "postedAt": "2026-11-28T16:19:18.587Z",
@@ -1789,7 +3381,7 @@
       "id": 1284
     },
     {
-      "hash": "0be5b04b1c3188",
+      "hash": "7c49d1621c8f36",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/673/",
       "postedAt": "2026-11-28T16:19:18.587Z",
@@ -1804,7 +3396,7 @@
       "id": 1277
     },
     {
-      "hash": "7f2fcaa4f2e5b7",
+      "hash": "1ad2a837ece2e1",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/671/",
       "postedAt": "2026-11-28T16:19:18.587Z",
@@ -1819,7 +3411,7 @@
       "id": 1276
     },
     {
-      "hash": "e9ba24d2ea39da",
+      "hash": "8fcc55d7ed57cd",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/675/",
       "postedAt": "2026-11-28T16:19:18.587Z",
@@ -1834,7 +3426,7 @@
       "id": 1279
     },
     {
-      "hash": "f9e4434b407a44",
+      "hash": "adaa628969f944",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/674/",
       "postedAt": "2026-11-28T16:19:18.587Z",
@@ -1849,7 +3441,7 @@
       "id": 1278
     },
     {
-      "hash": "c56dfa8b7e8376",
+      "hash": "881bc1121ecb70",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/679/",
       "postedAt": "2026-11-28T16:19:18.587Z",
@@ -1864,7 +3456,7 @@
       "id": 1272
     },
     {
-      "hash": "218342cc5a944a",
+      "hash": "c3d8d1a37e84b0",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/676/",
       "postedAt": "2026-11-28T16:19:18.587Z",
@@ -1879,7 +3471,7 @@
       "id": 1271
     },
     {
-      "hash": "69ac1bff713753",
+      "hash": "288c5ef256fb91",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/692/",
       "postedAt": "2026-11-28T16:19:18.586Z",
@@ -1894,7 +3486,7 @@
       "id": 1275
     },
     {
-      "hash": "437a9a7ae58bf8",
+      "hash": "d45f7ebee06fee",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/691/",
       "postedAt": "2026-11-28T16:19:18.586Z",
@@ -1909,7 +3501,7 @@
       "id": 1274
     },
     {
-      "hash": "81aac09574d6ec",
+      "hash": "e0081e01f26678",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/680/",
       "postedAt": "2026-11-28T16:19:18.586Z",
@@ -1924,7 +3516,7 @@
       "id": 1273
     },
     {
-      "hash": "fee7a2fae56aba",
+      "hash": "ad30d129655e5c",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/693/",
       "postedAt": "2026-11-28T16:19:18.586Z",
@@ -1939,7 +3531,7 @@
       "id": 1269
     },
     {
-      "hash": "befc22ab689dcc",
+      "hash": "7ee159844c3563",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/property/694/",
       "postedAt": "2026-11-28T16:19:18.586Z",
@@ -1952,21 +3544,6 @@
       "summary": "not_applicable 2 BHK Flat for Sale in LB Nagar, Hyderabad LB Nagar, Hyderabad Area 915 Sq Ft Type Apartment / Flat Bedrooms 2 BHK St...",
       "phones": [],
       "id": 1270
-    },
-    {
-      "hash": "ef90310059579d",
-      "source": "RealEstatee",
-      "sourceUrl": "https://www.realestatee.in/listing-category/plot/",
-      "postedAt": "2026-11-28T16:19:15.625Z",
-      "dateLabel": "28 Nov",
-      "mode": "Sale",
-      "neighborhood": "Shamshabad",
-      "bhk": "Villa / Plot",
-      "sqft": "",
-      "price": "Price on Call",
-      "summary": "Plot Plots for Sale in Seetharama Housing Mangalpally Ibrahimpatnam",
-      "phones": [],
-      "id": 1267
     },
     {
       "hash": "e2290fb70e3041",
@@ -1984,7 +3561,7 @@
       "id": 1265
     },
     {
-      "hash": "6850f4c869d851",
+      "hash": "dc4118413e65e5",
       "source": "Eenadu",
       "sourceUrl": "https://www.eenaduclassifieds.com/listings/realestate/any/hyderabad-city",
       "postedAt": "2026-11-28T16:19:14.734Z",
@@ -1999,7 +3576,7 @@
       "id": 1264
     },
     {
-      "hash": "20e4aa13ece623",
+      "hash": "63aa925548dd27",
       "source": "Eenadu",
       "sourceUrl": "https://www.eenaduclassifieds.com/listings/realestate/any/hyderabad-city",
       "postedAt": "2026-11-28T16:19:14.734Z",
@@ -2014,7 +3591,7 @@
       "id": 1266
     },
     {
-      "hash": "45a44f7fb29eaf",
+      "hash": "7627393257ec75",
       "source": "Eenadu",
       "sourceUrl": "https://www.eenaduclassifieds.com/listings/realestate/any/hyderabad-city",
       "postedAt": "2026-11-28T16:19:14.733Z",
@@ -2044,7 +3621,7 @@
       "id": 1263
     },
     {
-      "hash": "6a7935f3b37ab1",
+      "hash": "0b028384da0668",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.370Z",
@@ -2061,7 +3638,7 @@
       "id": 1205
     },
     {
-      "hash": "517a7372d2e8c8",
+      "hash": "2522016fad9662",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.370Z",
@@ -2078,7 +3655,7 @@
       "id": 1204
     },
     {
-      "hash": "d5f0a2e51b8807",
+      "hash": "444892c4a2ce4b",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.370Z",
@@ -2095,7 +3672,7 @@
       "id": 1191
     },
     {
-      "hash": "6a2019c71ee95e",
+      "hash": "3108a3bece5849",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.370Z",
@@ -2112,7 +3689,7 @@
       "id": 1190
     },
     {
-      "hash": "11e97eade93886",
+      "hash": "36e9cd8cf3dace",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.370Z",
@@ -2129,7 +3706,7 @@
       "id": 1189
     },
     {
-      "hash": "6757601511f792",
+      "hash": "e0b3ff94e19d3a",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.370Z",
@@ -2146,7 +3723,7 @@
       "id": 1188
     },
     {
-      "hash": "2b423a24d428c2",
+      "hash": "2b995de77f8cd4",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.369Z",
@@ -2163,7 +3740,7 @@
       "id": 1200
     },
     {
-      "hash": "f60f65b9fb4d8d",
+      "hash": "f530652f03b8b5",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.369Z",
@@ -2180,7 +3757,7 @@
       "id": 1199
     },
     {
-      "hash": "4b01eee87db4d0",
+      "hash": "f88bbac8878ae8",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.369Z",
@@ -2197,7 +3774,7 @@
       "id": 1198
     },
     {
-      "hash": "b4e995ec85688a",
+      "hash": "eb785cfd146411",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.369Z",
@@ -2214,7 +3791,7 @@
       "id": 1197
     },
     {
-      "hash": "dda55403599c20",
+      "hash": "ebb2456129db0e",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.369Z",
@@ -2231,7 +3808,7 @@
       "id": 1192
     },
     {
-      "hash": "e49b9df7a000e7",
+      "hash": "227eeb49540c95",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.369Z",
@@ -2248,7 +3825,7 @@
       "id": 1240
     },
     {
-      "hash": "926c2e167e7136",
+      "hash": "967d9a6417baca",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.369Z",
@@ -2265,7 +3842,7 @@
       "id": 1239
     },
     {
-      "hash": "ae6f90cc54aea4",
+      "hash": "f582e989b201dd",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.369Z",
@@ -2282,7 +3859,7 @@
       "id": 1238
     },
     {
-      "hash": "4a10fbe1cbba81",
+      "hash": "630bb5b7f86191",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.369Z",
@@ -2299,7 +3876,7 @@
       "id": 1237
     },
     {
-      "hash": "cb42ebce9bf002",
+      "hash": "26462bb14b3cff",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.368Z",
@@ -2316,7 +3893,7 @@
       "id": 1185
     },
     {
-      "hash": "6ffbd5e2aecf43",
+      "hash": "6d71a037f91cfc",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.368Z",
@@ -2333,7 +3910,7 @@
       "id": 1180
     },
     {
-      "hash": "40cf730c772bec",
+      "hash": "2430420478d419",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.368Z",
@@ -2350,7 +3927,7 @@
       "id": 1179
     },
     {
-      "hash": "e827ed397b6d32",
+      "hash": "628d490eb63431",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.368Z",
@@ -2367,7 +3944,7 @@
       "id": 1236
     },
     {
-      "hash": "608abaee0c65c3",
+      "hash": "08c8b13b714efd",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.368Z",
@@ -2384,7 +3961,7 @@
       "id": 1235
     },
     {
-      "hash": "86999631d5587e",
+      "hash": "afd85572b354e2",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.368Z",
@@ -2401,7 +3978,7 @@
       "id": 1234
     },
     {
-      "hash": "32be7847fdad1a",
+      "hash": "aad1c747df1fcc",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.367Z",
@@ -2418,7 +3995,7 @@
       "id": 1187
     },
     {
-      "hash": "7c2bd27b5200d1",
+      "hash": "2aa5f30528a9bc",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.367Z",
@@ -2435,7 +4012,7 @@
       "id": 1186
     },
     {
-      "hash": "dbacf18e1a496a",
+      "hash": "8a957de01116b9",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.367Z",
@@ -2452,7 +4029,7 @@
       "id": 1233
     },
     {
-      "hash": "5aa75ceb502fe3",
+      "hash": "b873540bd5eead",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.367Z",
@@ -2469,7 +4046,7 @@
       "id": 1232
     },
     {
-      "hash": "0b466b26106129",
+      "hash": "ccf1ba2bc0278c",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.367Z",
@@ -2486,7 +4063,7 @@
       "id": 1231
     },
     {
-      "hash": "08ef4b8b869f18",
+      "hash": "8c999203e5dcc6",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.367Z",
@@ -2503,7 +4080,7 @@
       "id": 1230
     },
     {
-      "hash": "a23183bea5e59c",
+      "hash": "67b313808c7770",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.367Z",
@@ -2520,7 +4097,7 @@
       "id": 1229
     },
     {
-      "hash": "61434b7c51c689",
+      "hash": "fad0f05311718d",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.366Z",
@@ -2537,7 +4114,7 @@
       "id": 1173
     },
     {
-      "hash": "fd88ee638c4f2b",
+      "hash": "a5aa9888611b74",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.366Z",
@@ -2554,7 +4131,7 @@
       "id": 1172
     },
     {
-      "hash": "20fa1255b95cbc",
+      "hash": "d4c3760becb872",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.366Z",
@@ -2571,7 +4148,7 @@
       "id": 1171
     },
     {
-      "hash": "044dbbe504a522",
+      "hash": "9980eb23734b09",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.366Z",
@@ -2586,7 +4163,7 @@
       "id": 1154
     },
     {
-      "hash": "7b5ea57466551d",
+      "hash": "dd35715a25166a",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.366Z",
@@ -2601,7 +4178,7 @@
       "id": 1153
     },
     {
-      "hash": "40a56bdcf89c49",
+      "hash": "162fe0e190a182",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.366Z",
@@ -2616,52 +4193,7 @@
       "id": 1152
     },
     {
-      "hash": "1ca51efa427064",
-      "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
-      "postedAt": "2026-11-28T15:46:03.365Z",
-      "dateLabel": "28 Nov",
-      "mode": "Sale",
-      "neighborhood": "Kokapet",
-      "bhk": "3 BHK",
-      "sqft": "1685 sq.ft.",
-      "price": "Price on Call",
-      "summary": "3 BHK Flat for Sale in Kokapet, Hyderabad – Fortune Greenspace Celestial Kokapet, Hyderabad Area 1685 Sq Yards Type Apartment / Flat...",
-      "phones": [],
-      "id": 1159
-    },
-    {
-      "hash": "72a5a6700303de",
-      "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
-      "postedAt": "2026-11-28T15:46:03.365Z",
-      "dateLabel": "28 Nov",
-      "mode": "Sale",
-      "neighborhood": "Gachibowli",
-      "bhk": "2 BHK",
-      "sqft": "1000 sq.ft.",
-      "price": "Price on Call",
-      "summary": "2 BHK Flat for Sale in Nallagandla Kanchi Gachibowli Rd, Hyderabad Nallagandla Kanchi Gachibowli Rd, Hyderabad Area 1000 Sq Yards Ty...",
-      "phones": [],
-      "id": 1158
-    },
-    {
-      "hash": "619faa522c44e9",
-      "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
-      "postedAt": "2026-11-28T15:46:03.365Z",
-      "dateLabel": "28 Nov",
-      "mode": "Sale",
-      "neighborhood": "Kompally",
-      "bhk": "2 BHK",
-      "sqft": "1000 sq.ft.",
-      "price": "Price on Call",
-      "summary": "2 BHK Flat for Sale in Kompally, Hyderabad – Lake Way Golden Homes Kompally, Hyderabad Area 1000 Sq Yards Type Apartment / Flat Bedr...",
-      "phones": [],
-      "id": 1155
-    },
-    {
-      "hash": "cfb62064bb6265",
+      "hash": "bdd97a65be166b",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.365Z",
@@ -2676,7 +4208,7 @@
       "id": 1228
     },
     {
-      "hash": "6ccc63831d28e8",
+      "hash": "a41bbe6a931ca3",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.365Z",
@@ -2691,7 +4223,7 @@
       "id": 1227
     },
     {
-      "hash": "1791c36b98dfb6",
+      "hash": "7c019344a6d050",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.365Z",
@@ -2706,22 +4238,7 @@
       "id": 1226
     },
     {
-      "hash": "62270c2f0b7e72",
-      "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
-      "postedAt": "2026-11-28T15:46:03.364Z",
-      "dateLabel": "28 Nov",
-      "mode": "Sale",
-      "neighborhood": "Gachibowli",
-      "bhk": "3 BHK",
-      "sqft": "1560 sq.ft.",
-      "price": "₹83.88Cr",
-      "summary": "3 BHK Flat for Sale in Gachibowli, Hyderabad – Niharika Skyline Gachibowli, Hyderabad Area 1560 Sq Yards Type Apartment / Flat Bedro...",
-      "phones": [],
-      "id": 1145
-    },
-    {
-      "hash": "5e3c4ae4fb02b1",
+      "hash": "107954cdca032e",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.364Z",
@@ -2736,37 +4253,7 @@
       "id": 1144
     },
     {
-      "hash": "6a21664af9b0eb",
-      "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
-      "postedAt": "2026-11-28T15:46:03.364Z",
-      "dateLabel": "28 Nov",
-      "mode": "Sale",
-      "neighborhood": "Uppal",
-      "bhk": "3 BHK",
-      "sqft": "1411 sq.ft.",
-      "price": "₹50.00Cr",
-      "summary": "3 BHK Flat for Sale in Uppal Main Road, Hyderabad – TNR Phool Deep Greens Uppal Main Road, Hyderabad Area 1411 Sq Yards Type Apartme...",
-      "phones": [],
-      "id": 1141
-    },
-    {
-      "hash": "dacc5e3332a0ac",
-      "source": "OpenPlots",
-      "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
-      "postedAt": "2026-11-28T15:46:03.364Z",
-      "dateLabel": "28 Nov",
-      "mode": "Sale",
-      "neighborhood": "Kukatpally",
-      "bhk": "3 BHK",
-      "sqft": "2514 sq.ft.",
-      "price": "Price on Call",
-      "summary": "3 BHK Flat for Sale in Nizampet, Hyderabad – Pavani Felicity Nizampet, Hyderabad Area 2514 Sq Yards Type Apartment / Flat Bedrooms 3...",
-      "phones": [],
-      "id": 1225
-    },
-    {
-      "hash": "6208ebab99e84c",
+      "hash": "39d98fb7952a0d",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.364Z",
@@ -2781,7 +4268,7 @@
       "id": 1224
     },
     {
-      "hash": "2ba37bbe7b57c5",
+      "hash": "6de6e2a2c789e9",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.364Z",
@@ -2796,7 +4283,7 @@
       "id": 1223
     },
     {
-      "hash": "53b9629e2f540a",
+      "hash": "1ee3616aaf5d59",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.363Z",
@@ -2811,7 +4298,7 @@
       "id": 1136
     },
     {
-      "hash": "27116840bde567",
+      "hash": "a4c571257031c6",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:46:03.363Z",
@@ -2826,7 +4313,7 @@
       "id": 1222
     },
     {
-      "hash": "f4b535b4c474bd",
+      "hash": "9a2b025f074c3d",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.715Z",
@@ -2843,7 +4330,7 @@
       "id": 1203
     },
     {
-      "hash": "8eaed47984de33",
+      "hash": "6b8d379ea070ae",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.715Z",
@@ -2860,7 +4347,7 @@
       "id": 1202
     },
     {
-      "hash": "5683a98306bb0e",
+      "hash": "a1d2bc247dd3f0",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.714Z",
@@ -2877,7 +4364,7 @@
       "id": 1201
     },
     {
-      "hash": "7c6af770585d34",
+      "hash": "3a8be67fc5dcc0",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.714Z",
@@ -2894,7 +4381,7 @@
       "id": 1196
     },
     {
-      "hash": "76ba30e856e848",
+      "hash": "7445656d908bad",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.714Z",
@@ -2911,7 +4398,7 @@
       "id": 1195
     },
     {
-      "hash": "386e53196737a4",
+      "hash": "3b17f101e65802",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.714Z",
@@ -2928,7 +4415,7 @@
       "id": 1194
     },
     {
-      "hash": "aea7f1f6b3a9ee",
+      "hash": "2723c7c35b5528",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.714Z",
@@ -2945,7 +4432,7 @@
       "id": 1193
     },
     {
-      "hash": "51c4903ceea985",
+      "hash": "f9ee31054c7453",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.713Z",
@@ -2962,7 +4449,7 @@
       "id": 1184
     },
     {
-      "hash": "98e104e34a25ba",
+      "hash": "12b1f642b4e457",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.713Z",
@@ -2979,7 +4466,7 @@
       "id": 1183
     },
     {
-      "hash": "1d81f8a9055509",
+      "hash": "bc2cf47d6fba3e",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.713Z",
@@ -2996,7 +4483,7 @@
       "id": 1182
     },
     {
-      "hash": "2282d5de4e76b8",
+      "hash": "bc10ca636bf3ca",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.713Z",
@@ -3013,7 +4500,7 @@
       "id": 1181
     },
     {
-      "hash": "f065881f5f83f0",
+      "hash": "db90141c6ef88d",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.713Z",
@@ -3030,7 +4517,7 @@
       "id": 1178
     },
     {
-      "hash": "94661662e06c3e",
+      "hash": "85c21de591ffbd",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.713Z",
@@ -3047,7 +4534,7 @@
       "id": 1177
     },
     {
-      "hash": "5ef6aca1cbe598",
+      "hash": "4bfed6c8d5eaa2",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.713Z",
@@ -3064,7 +4551,7 @@
       "id": 1176
     },
     {
-      "hash": "7723611df9510a",
+      "hash": "dac96aa20ce8b6",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.713Z",
@@ -3081,7 +4568,7 @@
       "id": 1175
     },
     {
-      "hash": "8e2cb326d771c5",
+      "hash": "83177c38eddd37",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.712Z",
@@ -3098,7 +4585,7 @@
       "id": 1174
     },
     {
-      "hash": "32ee6280edfbdb",
+      "hash": "115c098b311d95",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.712Z",
@@ -3115,7 +4602,7 @@
       "id": 1170
     },
     {
-      "hash": "00fbd3cb71bd1e",
+      "hash": "e6cdd9fda0e8f5",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.712Z",
@@ -3132,7 +4619,7 @@
       "id": 1169
     },
     {
-      "hash": "cf41892e488098",
+      "hash": "cc1f7108f90da2",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.712Z",
@@ -3149,7 +4636,7 @@
       "id": 1168
     },
     {
-      "hash": "7dbe6488c446b8",
+      "hash": "692c84b09afe69",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.712Z",
@@ -3166,7 +4653,7 @@
       "id": 1167
     },
     {
-      "hash": "30ac1b3e9bd5f6",
+      "hash": "998fac7c28cf05",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.712Z",
@@ -3183,7 +4670,7 @@
       "id": 1166
     },
     {
-      "hash": "35ca4127070e9e",
+      "hash": "80b953f3239a97",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.712Z",
@@ -3200,7 +4687,7 @@
       "id": 1165
     },
     {
-      "hash": "6f996907ddde3b",
+      "hash": "88b9be08764596",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.712Z",
@@ -3217,7 +4704,7 @@
       "id": 1164
     },
     {
-      "hash": "2021de7c695c1e",
+      "hash": "08ea9fa83881fc",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.712Z",
@@ -3234,7 +4721,7 @@
       "id": 1163
     },
     {
-      "hash": "4cd54a95967fc2",
+      "hash": "221bdc29b92cd6",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.712Z",
@@ -3251,7 +4738,7 @@
       "id": 1162
     },
     {
-      "hash": "96cf8059ca4686",
+      "hash": "c8e78208d6816c",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.711Z",
@@ -3266,7 +4753,7 @@
       "id": 1161
     },
     {
-      "hash": "b2a1832d06113d",
+      "hash": "d2824f9f10501f",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.711Z",
@@ -3281,7 +4768,7 @@
       "id": 1160
     },
     {
-      "hash": "77b1fd22402fe2",
+      "hash": "7c6699897d6afe",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.711Z",
@@ -3296,7 +4783,7 @@
       "id": 1157
     },
     {
-      "hash": "5e43ee3c957204",
+      "hash": "b62ff035e1d626",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.711Z",
@@ -3311,7 +4798,7 @@
       "id": 1156
     },
     {
-      "hash": "18bde2947506f6",
+      "hash": "88f3d8ccf26a83",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.711Z",
@@ -3328,7 +4815,7 @@
       "id": 1151
     },
     {
-      "hash": "a6c936de2735fe",
+      "hash": "0bee57d5c57f19",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.710Z",
@@ -3343,7 +4830,7 @@
       "id": 1150
     },
     {
-      "hash": "c51d5990451376",
+      "hash": "b78018cbc97edf",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.710Z",
@@ -3358,7 +4845,7 @@
       "id": 1149
     },
     {
-      "hash": "19fa89b848d8bb",
+      "hash": "34d46b5d109089",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.710Z",
@@ -3373,7 +4860,7 @@
       "id": 1148
     },
     {
-      "hash": "2b3ba0700bb858",
+      "hash": "fac5e5b46dff3d",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.710Z",
@@ -3388,7 +4875,7 @@
       "id": 1147
     },
     {
-      "hash": "70c7f181597c8d",
+      "hash": "3245e864280285",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.710Z",
@@ -3403,7 +4890,7 @@
       "id": 1146
     },
     {
-      "hash": "1eb2ba781816fa",
+      "hash": "918ff08442a953",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.710Z",
@@ -3418,7 +4905,7 @@
       "id": 1143
     },
     {
-      "hash": "a5aceba3d48be6",
+      "hash": "29c1432b71b919",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.710Z",
@@ -3433,7 +4920,7 @@
       "id": 1142
     },
     {
-      "hash": "ef185b5ac4109b",
+      "hash": "d42ded34981448",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.710Z",
@@ -3448,7 +4935,7 @@
       "id": 1140
     },
     {
-      "hash": "e5b23944406278",
+      "hash": "d82eda3f8c4e72",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.710Z",
@@ -3463,7 +4950,7 @@
       "id": 1139
     },
     {
-      "hash": "51edff47b505c0",
+      "hash": "4e19e6f6779e74",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.709Z",
@@ -3478,7 +4965,7 @@
       "id": 1137
     },
     {
-      "hash": "d877d8878b4723",
+      "hash": "5f07ea412ee3e3",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.709Z",
@@ -3493,7 +4980,7 @@
       "id": 1135
     },
     {
-      "hash": "8acba00978ddda",
+      "hash": "b0bed318b4f383",
       "source": "OpenPlots",
       "sourceUrl": "https://www.openplotsandvillas.com/properties/flats-for-sale-in-hyderabad/",
       "postedAt": "2026-11-28T15:27:58.709Z",
@@ -3509,7 +4996,7 @@
     },
     {
       "id": 1003,
-      "hash": "seed001",
+      "hash": "8c618b04795faa",
       "source": "Direct",
       "sourceUrl": "",
       "postedAt": "2026-11-28T10:00:00.000Z",
@@ -3526,7 +5013,7 @@
     },
     {
       "id": 1002,
-      "hash": "seed002",
+      "hash": "c4047bb56624f6",
       "source": "Direct",
       "sourceUrl": "",
       "postedAt": "2026-11-28T09:15:00.000Z",
@@ -3544,7 +5031,7 @@
     },
     {
       "id": 1001,
-      "hash": "seed003",
+      "hash": "97f79a1ee016b4",
       "source": "Direct",
       "sourceUrl": "",
       "postedAt": "2026-11-27T18:30:00.000Z",
@@ -3560,7 +5047,7 @@
       ]
     },
     {
-      "hash": "90082df8950a",
+      "hash": "ac3366ed30b564",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1385",
       "postedAt": "2026-11-24T04:01:30+00:00",
@@ -3570,48 +5057,31 @@
       "bhk": "2 BHK",
       "sqft": "",
       "price": "₹32K",
-      "summary": "Female Flatmate needed in Ayappa Society, Madhapur NO BROKERAGE&;&; I am looking for a working female professional as a replacement...",
+      "summary": "Female Flatmate needed in Ayappa Society, Madhapur &;&; I am looking for a working female professional as a replacement for a room with d...",
       "phones": [
         "79781 94742"
       ],
       "id": 1012
     },
     {
-      "hash": "90082df8950acb",
+      "hash": "1426626a846faa",
       "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1385",
-      "postedAt": "2026-11-24T04:01:30+00:00",
-      "dateLabel": "24 Nov",
+      "sourceUrl": "https://t.me/Hyderabadrental/1384",
+      "postedAt": "2026-11-22T08:15:26+00:00",
+      "dateLabel": "22 Nov",
       "mode": "Rent",
-      "neighborhood": "Madhapur",
-      "bhk": "2 BHK",
+      "neighborhood": "Kukatpally",
+      "bhk": "PG / Shared",
       "sqft": "",
-      "price": "₹32K",
-      "summary": "Female Flatmate needed in Ayappa Society, Madhapur &;&; I am looking for a working female professional as a replacement for a room w...",
+      "price": "Ask Rent",
+      "summary": "PG for Rent for Males in Kukatpally, Hyderabad &;&; OWNER WHATSAPP 9391756155 Mr. Ajit Chander Dembla Cooking and consuming Non Veg not a...",
       "phones": [
-        "79781 94742"
+        "93917 56155"
       ],
-      "id": 1122
+      "id": 1403
     },
     {
-      "hash": "eba9442a3be029",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1385",
-      "postedAt": "2026-11-24T04:01:30+00:00",
-      "dateLabel": "24 Nov",
-      "mode": "Rent",
-      "neighborhood": "Madhapur",
-      "bhk": "2 BHK",
-      "sqft": "",
-      "price": "₹32K",
-      "summary": "Female Flatmate needed in Ayappa Society, Madhapur &;&; I am looking for a working female professional as a replacement for a room w...",
-      "phones": [
-        "79781 94742"
-      ],
-      "id": 1261
-    },
-    {
-      "hash": "b0c8d3828bc1",
+      "hash": "3181f1d46cd9a9",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1379",
       "postedAt": "2026-11-15T09:17:49+00:00",
@@ -3621,48 +5091,14 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "₹1L",
-      "summary": "*Gated Community* / *No Brokers* / *Premium Interiors* *Panaromic Lawn View - East Facing with Blissful morning Sunrise* NO BROKERAG...",
+      "summary": "*Gated Community* / *No Brokers* / *Premium Interiors* *Panaromic Lawn View - East Facing with Blissful morning Sunrise* &;&; CONTACT 939...",
       "phones": [
         "93917 56155"
       ],
       "id": 1009
     },
     {
-      "hash": "b0c8d3828bc1e3",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1379",
-      "postedAt": "2026-11-15T09:17:49+00:00",
-      "dateLabel": "15 Nov",
-      "mode": "Rent",
-      "neighborhood": "Hafeezpet",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "₹1L",
-      "summary": "*Gated Community* / *No Brokers* / *Premium Interiors* *Panaromic Lawn View - East Facing with Blissful morning Sunrise* &;&; CONTAC...",
-      "phones": [
-        "93917 56155"
-      ],
-      "id": 1114
-    },
-    {
-      "hash": "17f8d1f7f28f2b",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1379",
-      "postedAt": "2026-11-15T09:17:49+00:00",
-      "dateLabel": "15 Nov",
-      "mode": "Rent",
-      "neighborhood": "Hafeezpet",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "₹1L",
-      "summary": "*Gated Community* / *No Brokers* / *Premium Interiors* *Panaromic Lawn View - East Facing with Blissful morning Sunrise* &;&; CONTAC...",
-      "phones": [
-        "93917 56155"
-      ],
-      "id": 1260
-    },
-    {
-      "hash": "3260c5152fe6",
+      "hash": "280a77cbab6420",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1377",
       "postedAt": "2026-11-14T10:45:58+00:00",
@@ -3671,49 +5107,15 @@
       "neighborhood": "Kondapur",
       "bhk": "Property",
       "sqft": "",
-      "price": "Ask Rent",
-      "summary": "One Fully Furnished Room with AC available for Rent in Kondapur, Jubilee Gardens, Hyderabad NO BROKERAGE&;&; MESSAGE ON WHATSAPP FOR...",
+      "price": "₹377K",
+      "summary": "One Fully Furnished Room with AC available for Rent in Kondapur, Jubilee Gardens, Hyderabad &;&; MESSAGE ON WHATSAPP FOR COMPLETE DETAILS...",
       "phones": [
         "89783 77249"
       ],
       "id": 1008
     },
     {
-      "hash": "3260c5152fe672",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1377",
-      "postedAt": "2026-11-14T10:45:58+00:00",
-      "dateLabel": "14 Nov",
-      "mode": "Rent",
-      "neighborhood": "Kondapur",
-      "bhk": "Property",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "One Fully Furnished Room with AC available for Rent in Kondapur, Jubilee Gardens, Hyderabad &;&; MESSAGE ON WHATSAPP FOR COMPLETE DE...",
-      "phones": [
-        "89783 77249"
-      ],
-      "id": 1113
-    },
-    {
-      "hash": "863ca8640132c1",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1377",
-      "postedAt": "2026-11-14T10:45:58+00:00",
-      "dateLabel": "14 Nov",
-      "mode": "Rent",
-      "neighborhood": "Kondapur",
-      "bhk": "Property",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "One Fully Furnished Room with AC available for Rent in Kondapur, Jubilee Gardens, Hyderabad &;&; MESSAGE ON WHATSAPP FOR COMPLETE DE...",
-      "phones": [
-        "89783 77249"
-      ],
-      "id": 1259
-    },
-    {
-      "hash": "0bf3582fee6e",
+      "hash": "1ec55de2a04fcc",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1376",
       "postedAt": "2026-11-14T10:04:45+00:00",
@@ -3723,48 +5125,14 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "3 BHK House for Rent in Sardar Patel Nagar, Kukatpally, Hyderabad NO BROKERAGE&;&; BROKERS/ AGENTS WILL BE BLOCKED&;&; OWNER WHATSAP...",
+      "summary": "3 BHK House for Rent in Sardar Patel Nagar, Kukatpally, Hyderabad &;&; BROKERS/ AGENTS WILL BE BLOCKED&;&; OWNER WHATSAPP 7337539399 ‍‍‍...",
       "phones": [
         "73375 39399"
       ],
       "id": 1007
     },
     {
-      "hash": "0bf3582fee6ec0",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1376",
-      "postedAt": "2026-11-14T10:04:45+00:00",
-      "dateLabel": "14 Nov",
-      "mode": "Rent",
-      "neighborhood": "Kukatpally",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "3 BHK House for Rent in Sardar Patel Nagar, Kukatpally, Hyderabad &;&; BROKERS/ AGENTS WILL BE BLOCKED&;&; OWNER WHATSAPP 7337539399...",
-      "phones": [
-        "73375 39399"
-      ],
-      "id": 1112
-    },
-    {
-      "hash": "0329b80aa5abd0",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1376",
-      "postedAt": "2026-11-14T10:04:45+00:00",
-      "dateLabel": "14 Nov",
-      "mode": "Rent",
-      "neighborhood": "Kukatpally",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "3 BHK House for Rent in Sardar Patel Nagar, Kukatpally, Hyderabad &;&; BROKERS/ AGENTS WILL BE BLOCKED&;&; OWNER WHATSAPP 7337539399...",
-      "phones": [
-        "73375 39399"
-      ],
-      "id": 1258
-    },
-    {
-      "hash": "a40ffa1a96f7",
+      "hash": "f99008c838bdcb",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1375",
       "postedAt": "2026-11-12T09:28:25+00:00",
@@ -3781,24 +5149,7 @@
       "id": 1029
     },
     {
-      "hash": "a40ffa1a96f7dd",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1375",
-      "postedAt": "2026-11-12T09:28:25+00:00",
-      "dateLabel": "12 Nov",
-      "mode": "Rent",
-      "neighborhood": "Pragathi Nagar",
-      "bhk": "2 BHK",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "2 BHK Flat for Rent in Pragathi Nagar, Hyderabad NO BROKERAGE&;&; MESSAGE ON WHATSAPP FOR COMPLETE DETAILS BY CLICKING ANYWHERE ON the WH...",
-      "phones": [
-        "90633 85342"
-      ],
-      "id": 1109
-    },
-    {
-      "hash": "2197836857be69",
+      "hash": "8571b4d824d028",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1375",
       "postedAt": "2026-11-12T09:28:25+00:00",
@@ -3807,32 +5158,15 @@
       "neighborhood": "Kukatpally",
       "bhk": "2 BHK",
       "sqft": "",
-      "price": "Ask Rent",
-      "summary": "2 BHK Flat for Rent in Pragathi Nagar, Hyderabad &;&; MESSAGE ON WHATSAPP FOR COMPLETE DETAILS BY CLICKING ANYWHERE ON the WHATSAPP...",
+      "price": "₹385K",
+      "summary": "2 BHK Flat for Rent in Pragathi Nagar, Hyderabad &;&; MESSAGE ON WHATSAPP FOR COMPLETE DETAILS BY CLICKING ANYWHERE ON the WHATSAPP LINK...",
       "phones": [
         "90633 85342"
       ],
       "id": 1213
     },
     {
-      "hash": "94c3c1a9a31725",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1375",
-      "postedAt": "2026-11-12T09:28:25+00:00",
-      "dateLabel": "12 Nov",
-      "mode": "Rent",
-      "neighborhood": "Kukatpally",
-      "bhk": "2 BHK",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "2 BHK Flat for Rent in Pragathi Nagar, Hyderabad &;&; MESSAGE ON WHATSAPP FOR COMPLETE DETAILS BY CLICKING ANYWHERE ON the WHATSAPP...",
-      "phones": [
-        "90633 85342"
-      ],
-      "id": 1257
-    },
-    {
-      "hash": "ef7191468788",
+      "hash": "b3138d01ae8143",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1374",
       "postedAt": "2026-11-11T12:54:08+00:00",
@@ -3842,7 +5176,7 @@
       "bhk": "3 BHK",
       "sqft": "640 sq.ft.",
       "price": "Ask Rent",
-      "summary": "3 BHK PARTIALLY FURNISHED FLAT FOR RENT – KUKATPALLY Kukatpally NO BROKERAGE&;&; CONTACT WHATSAPP 9392523129 3 BHK | 1,640 Sq. Ft. |...",
+      "summary": "3 BHK PARTIALLY FURNISHED FLAT FOR RENT – KUKATPALLY Kukatpally &;&; CONTACT WHATSAPP 9392523129 3 BHK | 1,640 Sq. Ft. | Partially Furnis...",
       "phones": [
         "93925 23129",
         "90140 13767"
@@ -3850,43 +5184,7 @@
       "id": 1006
     },
     {
-      "hash": "ef719146878822",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1374",
-      "postedAt": "2026-11-11T12:54:08+00:00",
-      "dateLabel": "11 Nov",
-      "mode": "Rent",
-      "neighborhood": "Kukatpally",
-      "bhk": "3 BHK",
-      "sqft": "640 sq.ft.",
-      "price": "Ask Rent",
-      "summary": "3 BHK PARTIALLY FURNISHED FLAT FOR RENT – KUKATPALLY Kukatpally &;&; CONTACT WHATSAPP 9392523129 3 BHK | 1,640 Sq. Ft. | Partially F...",
-      "phones": [
-        "93925 23129",
-        "90140 13767"
-      ],
-      "id": 1108
-    },
-    {
-      "hash": "425d59cb3e8596",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1374",
-      "postedAt": "2026-11-11T12:54:08+00:00",
-      "dateLabel": "11 Nov",
-      "mode": "Rent",
-      "neighborhood": "Kukatpally",
-      "bhk": "3 BHK",
-      "sqft": "640 sq.ft.",
-      "price": "Ask Rent",
-      "summary": "3 BHK PARTIALLY FURNISHED FLAT FOR RENT – KUKATPALLY Kukatpally &;&; CONTACT WHATSAPP 9392523129 3 BHK | 1,640 Sq. Ft. | Partially F...",
-      "phones": [
-        "93925 23129",
-        "90140 13767"
-      ],
-      "id": 1256
-    },
-    {
-      "hash": "9c34a0c7b2f2",
+      "hash": "6f4fcf51c5e708",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1372",
       "postedAt": "2026-11-10T16:12:55+00:00",
@@ -3896,48 +5194,14 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "₹25K",
-      "summary": "2 Female Flatmates needed in a Fully furnished 3 BHK Flat in Golf edge Nanakramguda, Gachibowli, Hyderabad FULLY FURNISHED ONLY FOR...",
+      "summary": "2 Female Flatmates needed in a Fully furnished 3 BHK Flat in Golf edge Nanakramguda, Gachibowli, Hyderabad FULLY FURNISHED ONLY FOR FEMAL...",
       "phones": [
         "99899 33701"
       ],
       "id": 1005
     },
     {
-      "hash": "9c34a0c7b2f2d6",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1372",
-      "postedAt": "2026-11-10T16:12:55+00:00",
-      "dateLabel": "10 Nov",
-      "mode": "Rent",
-      "neighborhood": "Gachibowli",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "₹25K",
-      "summary": "2 Female Flatmates needed in a Fully furnished 3 BHK Flat in Golf edge Nanakramguda, Gachibowli, Hyderabad FULLY FURNISHED ONLY FOR...",
-      "phones": [
-        "99899 33701"
-      ],
-      "id": 1106
-    },
-    {
-      "hash": "dd8c24134f8ec2",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1372",
-      "postedAt": "2026-11-10T16:12:55+00:00",
-      "dateLabel": "10 Nov",
-      "mode": "Rent",
-      "neighborhood": "Gachibowli",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "₹25K",
-      "summary": "2 Female Flatmates needed in a Fully furnished 3 BHK Flat in Golf edge Nanakramguda, Gachibowli, Hyderabad FULLY FURNISHED ONLY FOR...",
-      "phones": [
-        "99899 33701"
-      ],
-      "id": 1255
-    },
-    {
-      "hash": "2a481b4de951",
+      "hash": "a21073395106d2",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1371",
       "postedAt": "2026-11-08T13:18:29+00:00",
@@ -3946,49 +5210,15 @@
       "neighborhood": "Kondapur",
       "bhk": "Flatmate",
       "sqft": "",
-      "price": "Ask Rent",
-      "summary": "Male Flatmate needed in a Penthouse in Kondapur, Hyderabad NO BROKERAGE&;&; EXACT ADDRESS: Location : H.No 4, SRI SAPPHIRE,PLOT NO 1...",
+      "price": "₹500K",
+      "summary": "Male Flatmate needed in a Penthouse in Kondapur, Hyderabad &;&; EXACT ADDRESS: Location : H.No 4, SRI SAPPHIRE,PLOT NO 1858, 1858,O, U CO...",
       "phones": [
         "87945 50541"
       ],
       "id": 1004
     },
     {
-      "hash": "2a481b4de951cd",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1371",
-      "postedAt": "2026-11-08T13:18:29+00:00",
-      "dateLabel": "8 Nov",
-      "mode": "Rent",
-      "neighborhood": "Kondapur",
-      "bhk": "Flatmate",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "Male Flatmate needed in a Penthouse in Kondapur, Hyderabad &;&; EXACT ADDRESS: Location : H.No 4, SRI SAPPHIRE,PLOT NO 1858, 1858,O,...",
-      "phones": [
-        "87945 50541"
-      ],
-      "id": 1102
-    },
-    {
-      "hash": "9933fe51118c9d",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1371",
-      "postedAt": "2026-11-08T13:18:29+00:00",
-      "dateLabel": "8 Nov",
-      "mode": "Rent",
-      "neighborhood": "Kondapur",
-      "bhk": "Flatmate",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "Male Flatmate needed in a Penthouse in Kondapur, Hyderabad &;&; EXACT ADDRESS: Location : H.No 4, SRI SAPPHIRE,PLOT NO 1858, 1858,O,...",
-      "phones": [
-        "87945 50541"
-      ],
-      "id": 1254
-    },
-    {
-      "hash": "2c39f8d4a6ba",
+      "hash": "54e4ecd267023a",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1368",
       "postedAt": "2026-11-07T03:09:18+00:00",
@@ -4003,22 +5233,7 @@
       "id": 1016
     },
     {
-      "hash": "2697f38d347c8e",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1368",
-      "postedAt": "2026-11-07T03:09:18+00:00",
-      "dateLabel": "7 Nov",
-      "mode": "Rent",
-      "neighborhood": "Yousufguda",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "Female Flatmate needed in a 3 BHK Fully Furnished Flat in Srinagar Colony, Yousufguda (5.5 kms from DE Shaw Office), Hyderabad NO BROKERA...",
-      "phones": [],
-      "id": 1101
-    },
-    {
-      "hash": "b07e542139c92f",
+      "hash": "1067874a4ea1ef",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1368",
       "postedAt": "2026-11-07T03:09:18+00:00",
@@ -4028,42 +5243,12 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "Female Flatmate needed in a 3 BHK Fully Furnished Flat in Srinagar Colony, Yousufguda (5.5 kms from DE Shaw Office), Hyderabad &;&;...",
+      "summary": "Female Flatmate needed in a 3 BHK Fully Furnished Flat in Srinagar Colony, Yousufguda (5.5 kms from DE Shaw Office), Hyderabad &;&; ONLY...",
       "phones": [],
       "id": 1212
     },
     {
-      "hash": "3ce23cb9044ba1",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1368",
-      "postedAt": "2026-11-07T03:09:18+00:00",
-      "dateLabel": "7 Nov",
-      "mode": "Rent",
-      "neighborhood": "Begumpet",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "Female Flatmate needed in a 3 BHK Fully Furnished Flat in Srinagar Colony, Yousufguda (5.5 kms from DE Shaw Office), Hyderabad &;&;...",
-      "phones": [],
-      "id": 1253
-    },
-    {
-      "hash": "a7d9a1af55d73c",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1368",
-      "postedAt": "2026-11-07T03:09:18+00:00",
-      "dateLabel": "7 Nov",
-      "mode": "Rent",
-      "neighborhood": "Begumpet",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "Female Flatmate needed in a 3 BHK Fully Furnished Flat in Srinagar Colony, Yousufguda (5.5 kms from DE Shaw Office), Hyderabad &;&;...",
-      "phones": [],
-      "id": 1361
-    },
-    {
-      "hash": "a1bc222596f8",
+      "hash": "8e05705966d795",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1367",
       "postedAt": "2026-11-06T16:19:56+00:00",
@@ -4073,57 +5258,12 @@
       "bhk": "Flatmate",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "Female Flatmate needed for Single Occupancy in Kondapur, Hyderabad NO BROKERAGE&;&; ONLY FOR FEMALE&;&; CLICK on the LINK BELOW FOR...",
+      "summary": "Female Flatmate needed for Single Occupancy in Kondapur, Hyderabad &;&; ONLY FOR FEMALE&;&; CLICK on the LINK BELOW FOR COMPLETE DETAILS&;&;",
       "phones": [],
       "id": 1015
     },
     {
-      "hash": "33bc723e9871d0",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1367",
-      "postedAt": "2026-11-06T16:19:56+00:00",
-      "dateLabel": "6 Nov",
-      "mode": "Rent",
-      "neighborhood": "Kondapur",
-      "bhk": "Flatmate",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "Female Flatmate needed for Single Occupancy in Kondapur, Hyderabad &;&; ONLY FOR FEMALE&;&; CLICK on the LINK BELOW FOR COMPLETE DET...",
-      "phones": [],
-      "id": 1100
-    },
-    {
-      "hash": "25260ad9693141",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1367",
-      "postedAt": "2026-11-06T16:19:56+00:00",
-      "dateLabel": "6 Nov",
-      "mode": "Rent",
-      "neighborhood": "Kondapur",
-      "bhk": "Flatmate",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "Female Flatmate needed for Single Occupancy in Kondapur, Hyderabad &;&; ONLY FOR FEMALE&;&; CLICK on the LINK BELOW FOR COMPLETE DET...",
-      "phones": [],
-      "id": 1252
-    },
-    {
-      "hash": "cb078fc859fe92",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1367",
-      "postedAt": "2026-11-06T16:19:56+00:00",
-      "dateLabel": "6 Nov",
-      "mode": "Rent",
-      "neighborhood": "Kondapur",
-      "bhk": "Flatmate",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "Female Flatmate needed for Single Occupancy in Kondapur, Hyderabad &;&; ONLY FOR FEMALE&;&; CLICK on the LINK BELOW FOR COMPLETE DET...",
-      "phones": [],
-      "id": 1360
-    },
-    {
-      "hash": "d9063f2f300d",
+      "hash": "17c2b903c1d690",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1366",
       "postedAt": "2026-11-04T12:20:07+00:00",
@@ -4132,49 +5272,15 @@
       "neighborhood": "Manikonda",
       "bhk": "3 BHK",
       "sqft": "",
-      "price": "₹27K",
-      "summary": "PREMIUM PRIVATE ROOMS FOR RENT – MANIKONDA (LUXURY DUPLEX FLAT) NO BROKERAGE&;&; OWNER WHATSAPP 8091180955 Mr. Surya Location: Manik...",
+      "price": "₹181K",
+      "summary": "PREMIUM PRIVATE ROOMS FOR RENT – MANIKONDA (LUXURY DUPLEX FLAT) &;&; OWNER WHATSAPP 8091180955 Mr. Surya Location: Manikonda (peaceful re...",
       "phones": [
         "80911 80955"
       ],
       "id": 1014
     },
     {
-      "hash": "d9063f2f300dce",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1366",
-      "postedAt": "2026-11-04T12:20:07+00:00",
-      "dateLabel": "4 Nov",
-      "mode": "Rent",
-      "neighborhood": "Manikonda",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "₹27K",
-      "summary": "PREMIUM PRIVATE ROOMS FOR RENT – MANIKONDA (LUXURY DUPLEX FLAT) &;&; OWNER WHATSAPP 8091180955 Mr. Surya Location: Manikonda (peacef...",
-      "phones": [
-        "80911 80955"
-      ],
-      "id": 1099
-    },
-    {
-      "hash": "b986987740df32",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1366",
-      "postedAt": "2026-11-04T12:20:07+00:00",
-      "dateLabel": "4 Nov",
-      "mode": "Rent",
-      "neighborhood": "Manikonda",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "₹27K",
-      "summary": "PREMIUM PRIVATE ROOMS FOR RENT – MANIKONDA (LUXURY DUPLEX FLAT) &;&; OWNER WHATSAPP 8091180955 Mr. Surya Location: Manikonda (peacef...",
-      "phones": [
-        "80911 80955"
-      ],
-      "id": 1251
-    },
-    {
-      "hash": "a272ee795731",
+      "hash": "8921f516018357",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1364",
       "postedAt": "2026-10-31T07:48:50+00:00",
@@ -4184,48 +5290,14 @@
       "bhk": "2 BHK",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "2 BHK Flat for Rent in Begumpet Bharamwari Lane no 1 Meher Apartment near shivam medical, Hyderabad NO BROKERAGE&;&; OWNER WHATSAPP...",
+      "summary": "2 BHK Flat for Rent in Begumpet Bharamwari Lane no 1 Meher Apartment near shivam medical, Hyderabad &;&; OWNER WHATSAPP 8789537152 WATCH...",
       "phones": [
         "87895 37152"
       ],
       "id": 1013
     },
     {
-      "hash": "a272ee79573117",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1364",
-      "postedAt": "2026-10-31T07:48:50+00:00",
-      "dateLabel": "31 Oct",
-      "mode": "Rent",
-      "neighborhood": "Begumpet",
-      "bhk": "2 BHK",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "2 BHK Flat for Rent in Begumpet Bharamwari Lane no 1 Meher Apartment near shivam medical, Hyderabad &;&; OWNER WHATSAPP 8789537152 W...",
-      "phones": [
-        "87895 37152"
-      ],
-      "id": 1096
-    },
-    {
-      "hash": "f003b7dff4fd4d",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1364",
-      "postedAt": "2026-10-31T07:48:50+00:00",
-      "dateLabel": "31 Oct",
-      "mode": "Rent",
-      "neighborhood": "Begumpet",
-      "bhk": "2 BHK",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "2 BHK Flat for Rent in Begumpet Bharamwari Lane no 1 Meher Apartment near shivam medical, Hyderabad &;&; OWNER WHATSAPP 8789537152 W...",
-      "phones": [
-        "87895 37152"
-      ],
-      "id": 1250
-    },
-    {
-      "hash": "c0ef779722cc65",
+      "hash": "d5dd965db86a0d",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1362",
       "postedAt": "2026-10-29T08:43:03+00:00",
@@ -4234,32 +5306,15 @@
       "neighborhood": "Banjara Hills",
       "bhk": "3 BHK",
       "sqft": "",
-      "price": "Ask Rent",
-      "summary": "3 BHK apartment 4th Floor for Rent in Banjara hills Road Number 10, Hyderabad &;&; MESSAGE ON WHATSAPP FOR COMPLETE DETAILS BY CLICK...",
+      "price": "₹292K",
+      "summary": "3 BHK apartment 4th Floor for Rent in Banjara hills Road Number 10, Hyderabad &;&; MESSAGE ON WHATSAPP FOR COMPLETE DETAILS BY CLICKING A...",
       "phones": [
         "90632 91912"
       ],
       "id": 1092
     },
     {
-      "hash": "02612555ac8fe0",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1362",
-      "postedAt": "2026-10-29T08:43:03+00:00",
-      "dateLabel": "29 Oct",
-      "mode": "Rent",
-      "neighborhood": "Banjara Hills",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "3 BHK apartment 4th Floor for Rent in Banjara hills Road Number 10, Hyderabad &;&; MESSAGE ON WHATSAPP FOR COMPLETE DETAILS BY CLICK...",
-      "phones": [
-        "90632 91912"
-      ],
-      "id": 1249
-    },
-    {
-      "hash": "2cdbe43b51f92d",
+      "hash": "796d6931417b35",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1361",
       "postedAt": "2026-10-27T01:59:16+00:00",
@@ -4269,31 +5324,14 @@
       "bhk": "1 BHK",
       "sqft": "",
       "price": "₹22K",
-      "summary": "1 BHK independent house Duplex for Rent in Banjara hills Road Number 10, Hyderabad 22k rent 1Ac and Bed ️ in Side location MESSAGE O...",
+      "summary": "1 BHK independent house Duplex for Rent in Banjara hills Road Number 10, Hyderabad 22k rent 1Ac and Bed ️ in Side location MESSAGE ON WHA...",
       "phones": [
         "90632 91912"
       ],
       "id": 1090
     },
     {
-      "hash": "ac8c6b3ddaa542",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1361",
-      "postedAt": "2026-10-27T01:59:16+00:00",
-      "dateLabel": "27 Oct",
-      "mode": "Rent",
-      "neighborhood": "Banjara Hills",
-      "bhk": "1 BHK",
-      "sqft": "",
-      "price": "₹22K",
-      "summary": "1 BHK independent house Duplex for Rent in Banjara hills Road Number 10, Hyderabad 22k rent 1Ac and Bed ️ in Side location MESSAGE O...",
-      "phones": [
-        "90632 91912"
-      ],
-      "id": 1248
-    },
-    {
-      "hash": "ef0a1252cbc663",
+      "hash": "17c19a90dfb345",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1357",
       "postedAt": "2026-10-25T12:33:26+00:00",
@@ -4303,31 +5341,14 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "Female Flatmate needed in a 3 BHK Fully Furnished Flat in Rajapushpa Atria, Kokapet, Hyderabad &;&; ONLY FOR FEMALE&;&; CONTACT WHAT...",
+      "summary": "Female Flatmate needed in a 3 BHK Fully Furnished Flat in Rajapushpa Atria, Kokapet, Hyderabad &;&; ONLY FOR FEMALE&;&; CONTACT WHATSAPP...",
       "phones": [
         "74159 13820"
       ],
       "id": 1088
     },
     {
-      "hash": "73cfdddfeeba1e",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1357",
-      "postedAt": "2026-10-25T12:33:26+00:00",
-      "dateLabel": "25 Oct",
-      "mode": "Rent",
-      "neighborhood": "Kokapet",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "Female Flatmate needed in a 3 BHK Fully Furnished Flat in Rajapushpa Atria, Kokapet, Hyderabad &;&; ONLY FOR FEMALE&;&; CONTACT WHAT...",
-      "phones": [
-        "74159 13820"
-      ],
-      "id": 1247
-    },
-    {
-      "hash": "73780fc804b8d4",
+      "hash": "6e5e76ec44e691",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1356",
       "postedAt": "2026-10-23T16:51:05+00:00",
@@ -4336,32 +5357,32 @@
       "neighborhood": "Kondapur",
       "bhk": "3 BHK",
       "sqft": "",
-      "price": "Ask Rent",
-      "summary": "3 BHK Flat for Rent in Rent in SMR Vinay Iconia, Kondapur, Hyderabad &;&; OWNER WHATSAPP 9849189734 Kiran Guntupalli WATCH this You...",
+      "price": "₹190K",
+      "summary": "3 BHK Flat for Rent in Rent in SMR Vinay Iconia, Kondapur, Hyderabad &;&; OWNER WHATSAPP 9849189734 Kiran Guntupalli WATCH this You Tube...",
       "phones": [
         "98491 89734"
       ],
       "id": 1087
     },
     {
-      "hash": "367a8687ef97d2",
+      "hash": "7cc9d5261c6e4c",
       "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1356",
-      "postedAt": "2026-10-23T16:51:05+00:00",
-      "dateLabel": "23 Oct",
+      "sourceUrl": "https://t.me/Hyderabadrental/1349",
+      "postedAt": "2026-10-12T08:01:12+00:00",
+      "dateLabel": "12 Oct",
       "mode": "Rent",
-      "neighborhood": "Kondapur",
+      "neighborhood": "Hafeezpet",
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "3 BHK Flat for Rent in Rent in SMR Vinay Iconia, Kondapur, Hyderabad &;&; OWNER WHATSAPP 9849189734 Kiran Guntupalli WATCH this You...",
+      "summary": "Female Flatmate needed in a 3 BHK Flat in My Home Jewel, opposite to GSM Mall, Hafeezpet &;&; ONLY FOR FEMALE&;&; FOR MASTER BEDROOM&;&;...",
       "phones": [
-        "98491 89734"
+        "94948 27470"
       ],
-      "id": 1246
+      "id": 1402
     },
     {
-      "hash": "30dc97567749f4",
+      "hash": "5bbe2e3931e87d",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1346",
       "postedAt": "2026-10-11T08:23:30+00:00",
@@ -4371,31 +5392,14 @@
       "bhk": "1 BHK",
       "sqft": "",
       "price": "₹12K",
-      "summary": "Female Flatmate Needed in a 1 BHK Flat near Wipro Circle , Hyderabad Location: Near Wipro Circle, Hyderabad &;&; Rent: ₹9,000/month...",
+      "summary": "Female Flatmate Needed in a 1 BHK Flat near Wipro Circle , Hyderabad Location: Near Wipro Circle, Hyderabad &;&; Rent: ₹9,000/month ✅ Adv...",
       "phones": [
         "73824 67732"
       ],
       "id": 1210
     },
     {
-      "hash": "9d8b8f66e243d6",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1346",
-      "postedAt": "2026-10-11T08:23:30+00:00",
-      "dateLabel": "11 Oct",
-      "mode": "Rent",
-      "neighborhood": "Financial District",
-      "bhk": "1 BHK",
-      "sqft": "",
-      "price": "₹12K",
-      "summary": "Female Flatmate Needed in a 1 BHK Flat near Wipro Circle , Hyderabad Location: Near Wipro Circle, Hyderabad &;&; Rent: ₹9,000/month...",
-      "phones": [
-        "73824 67732"
-      ],
-      "id": 1245
-    },
-    {
-      "hash": "fedfd2a71a4ca2",
+      "hash": "8c84973495770a",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1345",
       "postedAt": "2026-10-10T16:45:01+00:00",
@@ -4405,31 +5409,14 @@
       "bhk": "2 BHK",
       "sqft": "",
       "price": "₹17K",
-      "summary": "Female Flatmate needed in a 2 BHK Flat in Kondapur Female Flatmate Needed | Owner’s Post IMMEDIATE MOVE IN Single occupancy room in...",
+      "summary": "Female Flatmate needed in a 2 BHK Flat in Kondapur Female Flatmate Needed | Owner’s Post IMMEDIATE MOVE IN Single occupancy room in a ful...",
       "phones": [
         "99666 93007"
       ],
       "id": 1077
     },
     {
-      "hash": "aa094460df4a50",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1345",
-      "postedAt": "2026-10-10T16:45:01+00:00",
-      "dateLabel": "10 Oct",
-      "mode": "Rent",
-      "neighborhood": "Kondapur",
-      "bhk": "2 BHK",
-      "sqft": "",
-      "price": "₹17K",
-      "summary": "Female Flatmate needed in a 2 BHK Flat in Kondapur Female Flatmate Needed | Owner’s Post IMMEDIATE MOVE IN Single occupancy room in...",
-      "phones": [
-        "99666 93007"
-      ],
-      "id": 1244
-    },
-    {
-      "hash": "47f24a3791034e",
+      "hash": "13dd7192a94ef2",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1340",
       "postedAt": "2026-10-07T07:20:43+00:00",
@@ -4439,42 +5426,12 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "Female Flatmate needed in a Fully Furnished 3 BHK Brand New Flat for Rent in Jaswitha Cyber Nest, Kondapur, Hyderabad ONLY FOR FEMAL...",
+      "summary": "Female Flatmate needed in a Fully Furnished 3 BHK Brand New Flat for Rent in Jaswitha Cyber Nest, Kondapur, Hyderabad ONLY FOR FEMALE&;&;...",
       "phones": [],
       "id": 1074
     },
     {
-      "hash": "562c23552a0938",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1340",
-      "postedAt": "2026-10-07T07:20:43+00:00",
-      "dateLabel": "7 Oct",
-      "mode": "Rent",
-      "neighborhood": "Kondapur",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "Female Flatmate needed in a Fully Furnished 3 BHK Brand New Flat for Rent in Jaswitha Cyber Nest, Kondapur, Hyderabad ONLY FOR FEMAL...",
-      "phones": [],
-      "id": 1243
-    },
-    {
-      "hash": "77bb6d05b336e5",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1340",
-      "postedAt": "2026-10-07T07:20:43+00:00",
-      "dateLabel": "7 Oct",
-      "mode": "Rent",
-      "neighborhood": "Kondapur",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "Female Flatmate needed in a Fully Furnished 3 BHK Brand New Flat for Rent in Jaswitha Cyber Nest, Kondapur, Hyderabad ONLY FOR FEMAL...",
-      "phones": [],
-      "id": 1359
-    },
-    {
-      "hash": "8b1b36ce17a236",
+      "hash": "d892524b56ba89",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1339",
       "postedAt": "2026-10-06T08:02:04+00:00",
@@ -4484,31 +5441,31 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "₹22K",
-      "summary": "Female Flatmate needed in a Fully Furnished 3 BHK Brand New Flat for Rent in Jaswitha Cyber Nest, Kondapur, Hyderabad &;&; ONLY FOR...",
+      "summary": "Female Flatmate needed in a Fully Furnished 3 BHK Brand New Flat for Rent in Jaswitha Cyber Nest, Kondapur, Hyderabad &;&; ONLY FOR FEMAL...",
       "phones": [
         "82975 89083"
       ],
       "id": 1072
     },
     {
-      "hash": "9c74d945482a81",
+      "hash": "c7b80ed4832cb7",
       "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1339",
-      "postedAt": "2026-10-06T08:02:04+00:00",
-      "dateLabel": "6 Oct",
+      "sourceUrl": "https://t.me/Hyderabadrental/1309",
+      "postedAt": "2026-09-03T07:31:54+00:00",
+      "dateLabel": "3 Sep",
       "mode": "Rent",
-      "neighborhood": "Kondapur",
-      "bhk": "3 BHK",
+      "neighborhood": "Kompally",
+      "bhk": "Property",
       "sqft": "",
-      "price": "₹22K",
-      "summary": "Female Flatmate needed in a Fully Furnished 3 BHK Brand New Flat for Rent in Jaswitha Cyber Nest, Kondapur, Hyderabad &;&; ONLY FOR...",
+      "price": "Ask Rent",
+      "summary": "Single Bedroom for rent in Bowenpally, Secunderabad &;&; CONTACT WHATSAPP 9866509615 Prasad Ravi CLICK on the LINK BELOW FOR COMPLETE DET...",
       "phones": [
-        "82975 89083"
+        "98665 09615"
       ],
-      "id": 1242
+      "id": 1401
     },
     {
-      "hash": "8e9e51ad734edd",
+      "hash": "13303faf6c3e1a",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1308",
       "postedAt": "2026-09-02T07:23:59+00:00",
@@ -4525,7 +5482,7 @@
       "id": 1054
     },
     {
-      "hash": "b34601492450f1",
+      "hash": "00e544dc2e2335",
       "source": "Telegram",
       "sourceUrl": "https://t.me/Hyderabadrental/1308",
       "postedAt": "2026-09-02T07:23:59+00:00",
@@ -4535,28 +5492,11 @@
       "bhk": "3 BHK",
       "sqft": "",
       "price": "Ask Rent",
-      "summary": "3 BHK Flat for Rent in Signature Atlus, Kollur, Hyderabad &;&; OWNER WHATSAPP 9652869992 Mr. Sindhu APARTMENT NAME: Signature Atlus...",
+      "summary": "3 BHK Flat for Rent in Signature Atlus, Kollur, Hyderabad &;&; OWNER WHATSAPP 9652869992 Mr. Sindhu APARTMENT NAME: Signature Atlus CLICK...",
       "phones": [
         "96528 69992"
       ],
       "id": 1206
-    },
-    {
-      "hash": "929730e57966b6",
-      "source": "Telegram",
-      "sourceUrl": "https://t.me/Hyderabadrental/1308",
-      "postedAt": "2026-09-02T07:23:59+00:00",
-      "dateLabel": "2 Sep",
-      "mode": "Rent",
-      "neighborhood": "Nallagandla",
-      "bhk": "3 BHK",
-      "sqft": "",
-      "price": "Ask Rent",
-      "summary": "3 BHK Flat for Rent in Signature Atlus, Kollur, Hyderabad &;&; OWNER WHATSAPP 9652869992 Mr. Sindhu APARTMENT NAME: Signature Atlus...",
-      "phones": [
-        "96528 69992"
-      ],
-      "id": 1241
     }
   ]
 }
