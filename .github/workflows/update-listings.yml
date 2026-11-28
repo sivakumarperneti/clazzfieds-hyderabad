@@ -1,0 +1,32 @@
+name: Update Hyderabad Classifieds Cache
+
+on:
+  schedule:
+    - cron: '15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-cache:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run Hyderabad Aggregator Script
+        run: node scripts/fetch-listings.mjs
+
+      - name: Commit and push updated JSON cache
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/hyderabad-listings.json
+          git diff --staged --quiet || git commit -m "chore: update Hyderabad listings cache [skip ci]"
+          git push
