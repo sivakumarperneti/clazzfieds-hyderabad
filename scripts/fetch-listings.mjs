@@ -3,24 +3,29 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 
 // ============================================================================
-// PRE-CONFIGURED FREE HYDERABAD DATA SOURCES
+// EXPANDED FREE HYDERABAD DATA SOURCES
 // ============================================================================
 const SOURCES = {
-  // 1. Verified Active Public Telegram Channels (https://t.me/s/<username>)
+  // 1. Public Telegram Channels (fetches latest page + 3 older pages = ~80-100 posts per channel)
   telegramChannels: [
-    'hyderabadrental',           // Flats and Flatmates Hyderabad (active daily listings)
-    'flatsandflatmateshyderabad' // Hyderabad Flatmates & Rentals
+    'hyderabadrental',
+    'flatsandflatmateshyderabad',
+    'hyderabadflats',
+    'hydflatmates'
   ],
+  telegramPagesToFetch: 4,
 
-  // 2. Live RSS Feeds (Reddit Hyderabad RSS + Google News/Web RSS for Hyderabad Rentals/Sales)
+  // 2. Targeted RSS Feeds (Reddit + Locality-specific Google News/Web RSS)
   rssFeeds: [
-    'https://www.reddit.com/r/HyderabadBuySell/new/.rss',
-    'https://www.reddit.com/r/hyderabad/search.rss?q=BHK+OR+rent+OR+flatmate+OR+flat&restrict_sr=1&sort=new',
-    'https://news.google.com/rss/search?q=%22BHK%22+%22Hyderabad%22+(rent+OR+sale)+when:7d&hl=en-IN&gl=IN&ceid=IN:en'
+    'https://www.reddit.com/r/HyderabadBuySell/new/.rss?limit=100',
+    'https://www.reddit.com/r/hyderabad/search.rss?q=BHK+OR+rent+OR+flatmate+OR+flat&restrict_sr=1&sort=new&limit=100',
+    'https://news.google.com/rss/search?q=%22BHK%22+%22Hyderabad%22+(rent+OR+sale)+when:14d&hl=en-IN&gl=IN&ceid=IN:en',
+    'https://news.google.com/rss/search?q=(Gachibowli+OR+Kondapur+OR+Madhapur+OR+Kokapet)+%22BHK%22+(rent+OR+flat)+when:14d&hl=en-IN&gl=IN&ceid=IN:en',
+    'https://news.google.com/rss/search?q=(Kukatpally+OR+Miyapur+OR+Manikonda+OR+%22Banjara+Hills%22)+%22BHK%22+(rent+OR+flat)+when:14d&hl=en-IN&gl=IN&ceid=IN:en'
   ]
 };
 
-const MAX_AGE_DAYS = 21;
+const MAX_AGE_DAYS = 30;
 
 const HYDERABAD_AREAS = [
   'Gachibowli', 'Kondapur', 'Madhapur', 'Hitec City', 'HITEC City', 'Kokapet',
@@ -32,7 +37,7 @@ const HYDERABAD_AREAS = [
   'ECIL', 'AS Rao Nagar', 'Sainikpuri', 'Kompally', 'Alwal', 'Bowenpally',
   'Attapur', 'Mehdipatnam', 'Tolichowki', 'Shaikpet', 'Raidurg', 'Puppalaguda',
   'Khajaguda', 'Nanakramguda', 'Shamshabad', 'Adibatla', 'Pocharam', 'Boduppal',
-  'Hafeezpet', 'Yousufguda', 'Nampally', 'Ameenpur'
+  'Hafeezpet', 'Yousufguda', 'Nampally', 'Ameenpur', 'Masab Tank', 'Himayatnagar'
 ];
 
 function decodeHtml(str) {
@@ -45,6 +50,8 @@ function decodeHtml(str) {
     .replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
+    .replace(/&#x27;/gi, "'")
+    .replace(/&#x2F;/gi, '/')
     .replace(/&nbsp;/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
@@ -57,6 +64,8 @@ function detectNeighborhood(text) {
       return area === 'HITEC City' ? 'Hitec City' : area;
     }
   }
+  // Fallback if post mentions Hyderabad generally
+  if (/\bhyderabad\b/i.test(lower)) return 'Hyderabad';
   return null;
 }
 
@@ -72,7 +81,7 @@ function detectBhk(text) {
   const match = text.match(/\b([1-5](?:\.5)?)\s*BHK\b/i);
   if (match) return `${match[1]} BHK`;
   if (/\b(studio|1\s*rk)\b/i.test(text)) return '1 RK';
-  if (/\b(flatmate|roommate|single occupancy|master bedroom)\b/i.test(text)) return 'Flatmate';
+  if (/\b(flatmate|roommate|single occupancy|master bedroom|sharing room)\b/i.test(text)) return 'Flatmate';
   if (/\b(pg|hostel|co-?living|shared)\b/i.test(text)) return 'PG / Shared';
   if (/\b(commercial|office space|shop)\b/i.test(text)) return 'Commercial';
   if (/\b(plot|open land|villa)\b/i.test(text)) return 'Villa / Plot';
@@ -94,13 +103,13 @@ function detectPrice(text, mode) {
     return val >= 100 ? `₹${(val / 100).toFixed(2)}Cr` : `₹${lakhMatch[1]}L`;
   }
 
-  const kMatch = text.match(/(?:₹|rs\.?|inr)?\s*([1-9][0-9]{1,2})\s*k\b/i);
+  const kMatch = text.match(/(?:₹|rs\.?|inr|rent)?\s*[:\-]?\s*([1-9][0-9]{1,2})\s*k\b/i);
   if (kMatch) return `₹${kMatch[1]}K`;
 
   const numMatch = text.match(/(?:₹|rs\.?|inr|rent)\s*[:\-]?\s*([1-9][0-9]{1,2}),?([0-9]{3})\b/i);
   if (numMatch) {
     const thousands = Math.round(parseInt(numMatch[1] + numMatch[2], 10) / 1000);
-    if (thousands >= 5 && thousands <= 500) return `₹${thousands}K`;
+    if (thousands >= 4 && thousands <= 500) return `₹${thousands}K`;
   }
 
   return mode === 'Sale' ? 'Price on Call' : 'Ask Rent';
@@ -127,10 +136,11 @@ function cleanSummary(text) {
   let s = text
     .replace(/https?:\/\/\S+/g, '')
     .replace(/#[a-zA-Z0-9_]+/g, '')
+    .replace(/CLICK on the LINK BELOW!!|MESSAGE ON WHATSAPP BY CLICKING ANYWHERE ON the WHATSAPP LINK BELOW!!/gi, '')
     .replace(/[\u{1F300}-\u{1FAFF}]/gu, '')
     .replace(/\s+/g, ' ')
     .trim();
-  return s.length > 115 ? `${s.slice(0, 112).trim()}...` : s;
+  return s.length > 130 ? `${s.slice(0, 127).trim()}...` : s;
 }
 
 function createHash(item) {
@@ -138,60 +148,81 @@ function createHash(item) {
   return crypto.createHash('sha1').update(key).digest('hex').slice(0, 12);
 }
 
-async function fetchTelegramChannel(username) {
-  const url = `https://t.me/s/${username}`;
-  try {
-    const res = await fetch(url, {
-      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; ClazzifiedsHydBot/1.0)' }
-    });
-    if (!res.ok) return [];
-    const html = await res.text();
+// Fetches multiple pages of a public Telegram channel using ?before=<msgId>
+async function fetchTelegramChannelDeep(username, pages = 4) {
+  const results = [];
+  let beforeId = null;
 
-    const results = [];
-    const blocks = html.split('tgme_widget_message_wrap');
-    for (let i = 1; i < blocks.length; i++) {
-      const block = blocks[i];
-      const textMatch = block.match(/<div class="tgme_widget_message_text[^"]*"[^>]*>([\s\S]*?)<\/div>/);
-      const timeMatch = block.match(/datetime="([^"]+)"/);
-      const linkMatch = block.match(/data-post="([^"]+)"/);
-
-      if (!textMatch) continue;
-      const rawText = decodeHtml(textMatch[1]);
-      if (rawText.length < 25) continue;
-
-      const neighborhood = detectNeighborhood(rawText);
-      if (!neighborhood) continue;
-
-      const mode = detectMode(rawText);
-      const phones = detectPhones(rawText);
-
-      results.push({
-        hash: '',
-        source: 'Telegram',
-        sourceUrl: linkMatch ? `https://t.me/${linkMatch[1]}` : url,
-        postedAt: timeMatch ? timeMatch[1] : new Date().toISOString(),
-        dateLabel: formatShortDate(timeMatch ? timeMatch[1] : new Date().toISOString()),
-        mode,
-        neighborhood,
-        bhk: detectBhk(rawText),
-        sqft: detectSqft(rawText),
-        price: detectPrice(rawText, mode),
-        summary: cleanSummary(rawText),
-        phones
+  for (let page = 0; page < pages; page++) {
+    const url = beforeId ? `https://t.me/s/${username}?before=${beforeId}` : `https://t.me/s/${username}`;
+    try {
+      const res = await fetch(url, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' }
       });
+      if (!res.ok) break;
+      const html = await res.text();
+
+      const blocks = html.split('tgme_widget_message_wrap');
+      if (blocks.length <= 1) break;
+
+      let lowestId = Infinity;
+      for (let i = 1; i < blocks.length; i++) {
+        const block = blocks[i];
+        const textMatch = block.match(/<div class="tgme_widget_message_text[^"]*"[^>]*>([\s\S]*?)<\/div>/);
+        const timeMatch = block.match(/datetime="([^"]+)"/);
+        const linkMatch = block.match(/data-post="([^"]+)"/);
+
+        if (linkMatch) {
+          const msgNum = parseInt(linkMatch[1].split('/')[1], 10);
+          if (!Number.isNaN(msgNum) && msgNum < lowestId) lowestId = msgNum;
+        }
+
+        if (!textMatch) continue;
+        const rawText = decodeHtml(textMatch[1]);
+        if (rawText.length < 25) continue;
+
+        // Skip posts clearly meant for Bangalore/Chennai/Pune unless Hyderabad is mentioned
+        if (/\b(bangalore|bengaluru|chennai|pune|mumbai)\b/i.test(rawText) && !/\bhyderabad\b/i.test(rawText)) {
+          continue;
+        }
+
+        const neighborhood = detectNeighborhood(rawText);
+        if (!neighborhood) continue;
+
+        const mode = detectMode(rawText);
+        const phones = detectPhones(rawText);
+
+        results.push({
+          hash: '',
+          source: 'Telegram',
+          sourceUrl: linkMatch ? `https://t.me/${linkMatch[1]}` : url,
+          postedAt: timeMatch ? timeMatch[1] : new Date().toISOString(),
+          dateLabel: formatShortDate(timeMatch ? timeMatch[1] : new Date().toISOString()),
+          mode,
+          neighborhood,
+          bhk: detectBhk(rawText),
+          sqft: detectSqft(rawText),
+          price: detectPrice(rawText, mode),
+          summary: cleanSummary(rawText),
+          phones
+        });
+      }
+
+      if (lowestId === Infinity || lowestId <= 1) break;
+      beforeId = lowestId;
+    } catch (err) {
+      console.warn(`[Telegram:${username}:p${page}] Failed:`, err.message);
+      break;
     }
-    return results;
-  } catch (err) {
-    console.warn(`[Telegram:${username}] Failed:`, err.message);
-    return [];
   }
+  return results;
 }
 
 async function fetchRssFeed(feedUrl) {
   if (!feedUrl) return [];
   try {
     const res = await fetch(feedUrl, {
-      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; ClazzifiedsHydBot/1.0)' }
+      headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' }
     });
     if (!res.ok) return [];
     const xml = await res.text();
@@ -206,7 +237,6 @@ async function fetchRssFeed(feedUrl) {
       const dateMatch = entry.match(/<(?:published|updated|pubDate)>([\s\S]*?)<\/(?:published|updated|pubDate)>/i);
 
       const combined = decodeHtml(`${titleMatch ? titleMatch[1] : ''} ${contentMatch ? contentMatch[1] : ''}`);
-      // Ensure it is a property/rental post
       if (!/\b(bhk|rent|flat|flatmate|room|house|villa|plot|pg|apartment|tenant|brokerage)\b/i.test(combined)) continue;
 
       const neighborhood = detectNeighborhood(combined);
@@ -251,11 +281,13 @@ async function main() {
 
   const fetched = [];
   for (const ch of SOURCES.telegramChannels) {
-    const items = await fetchTelegramChannel(ch);
+    const items = await fetchTelegramChannelDeep(ch, SOURCES.telegramPagesToFetch);
+    console.log(`[Telegram:${ch}] Fetched ${items.length} Hyderabad items.`);
     fetched.push(...items);
   }
   for (const feed of SOURCES.rssFeeds) {
     const items = await fetchRssFeed(feed);
+    console.log(`[RSS] Fetched ${items.length} Hyderabad items.`);
     fetched.push(...items);
   }
 
@@ -296,7 +328,7 @@ async function main() {
 
   await fs.mkdir(path.dirname(dataPath), { recursive: true });
   await fs.writeFile(dataPath, JSON.stringify(output, null, 2), 'utf8');
-  console.log(`Cached ${fresh.length} Hyderabad listings (${fetched.length} fetched this run).`);
+  console.log(`Cached ${fresh.length} total Hyderabad listings.`);
 }
 
 main();
