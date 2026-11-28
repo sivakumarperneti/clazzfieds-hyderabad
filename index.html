@@ -162,7 +162,7 @@
   <!-- INFO BANNER -->
   <div id="infoBanner" class="hidden glass-subtle border-b text-xs" style="border-color: var(--glass-border); color: var(--text-muted)">
     <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap justify-between items-center gap-2">
-      <span>Auto-cached hourly from public Hyderabad Telegram, Reddit & locality RSS feeds.</span>
+      <span>Auto-cached hourly from public Hyderabad Telegram, Reddit & classified directories.</span>
       <span id="lastUpdatedText" class="font-semibold" style="color: var(--text-main)"></span>
     </div>
   </div>
@@ -215,7 +215,10 @@
           <option value="">All Sources</option>
           <option value="Telegram">Telegram</option>
           <option value="Reddit">Reddit</option>
-          <option value="Web RSS">Web RSS</option>
+          <option value="Eenadu">Eenadu</option>
+          <option value="Siasat Ads">Siasat Ads</option>
+          <option value="RealEstatee">RealEstatee</option>
+          <option value="OpenPlots">OpenPlots</option>
           <option value="Direct">Direct</option>
         </select>
 
@@ -254,7 +257,7 @@
           <span id="listingCount" style="color: var(--accent)">0 listings</span>
         </div>
         <div class="flex items-center gap-2">
-          <button id="unhideBtn" onclick="clearHidden()" class="hidden pill-btn px-2.5 py-1 glass-subtle text-[11px]" style="color: var(--text-muted)">Restore hidden</button>
+          <button id="unhideBtn" onclick="clearHidden()" class="hidden pill-btn px-2.5 py-1 glass-subtle text-[11px]" style="color: var(--text-muted)">Restore reported (<span id="hiddenCount">0</span>)</button>
           <button id="clearAreaBtn" onclick="selectArea('')" class="hidden pill-btn px-3 py-1 glass-subtle text-xs font-semibold">Show all</button>
         </div>
       </div>
@@ -262,15 +265,17 @@
       <!-- LISTINGS CONTAINER -->
       <main id="listingsContainer" class="divide-y" style="border-color: var(--glass-border)"></main>
 
-      <!-- TRUST & DISCLAIMER FOOTER -->
-      <footer class="px-4 py-3 border-t text-[11px] leading-relaxed" style="border-color: var(--glass-border); background: var(--bar-bg); color: var(--text-muted)">
-        Aggregated automatically from public Hyderabad channels and direct user submissions. Always inspect properties in person and verify ownership before transferring any deposit or token advance.
+      <!-- TRANSPARENT DISCLAIMER FOOTER -->
+      <footer class="px-4 py-3.5 border-t text-[11px] leading-relaxed flex flex-col sm:flex-row sm:items-center justify-between gap-2" style="border-color: var(--glass-border); background: var(--bar-bg); color: var(--text-muted)">
+        <p>
+          <strong>Disclaimer:</strong> Aggregated listings are collected automatically from public Hyderabad channels and direct user submissions. Always inspect properties in person and verify ownership documents before paying any deposit or token advance.
+        </p>
       </footer>
     </section>
 
   </div>
 
-  <!-- POST AD MODAL -->
+  <!-- POST AD MODAL (WITH ANTI-SPAM VALIDATION & HONEYPOT) -->
   <div id="postModal" class="hidden fixed inset-0 bg-black/70 backdrop-blur-sm z-50 flex items-center justify-center p-4">
     <div class="glass rounded-2xl max-w-md w-full p-5">
       <div class="flex justify-between items-center border-b pb-2.5 mb-3" style="border-color: var(--glass-border)">
@@ -278,23 +283,62 @@
         <button onclick="closePostModal()" style="color: var(--text-muted)" class="font-bold">✕</button>
       </div>
       <form onsubmit="submitListing(event)" class="space-y-3 text-xs">
-        <input type="text" id="hpField" class="hidden" tabindex="-1" autocomplete="off" />
+        <!-- Hidden Honeypot Field for Bot Prevention -->
+        <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;">
+          <label for="website_url_hp">Leave this blank</label>
+          <input type="text" id="website_url_hp" name="website_url_hp" tabindex="-1" autocomplete="off" />
+        </div>
+
         <div class="grid grid-cols-2 gap-2.5">
           <select id="pMode" class="glass-subtle rounded-xl p-2.5 focus:outline-none">
             <option value="Rent">Rent</option>
             <option value="Sale">Sale</option>
           </select>
-          <input id="pArea" required placeholder="Locality (e.g. Kondapur)" class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
+          <input id="pArea" required minlength="3" maxlength="35" placeholder="Locality (e.g. Kondapur)" class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
         </div>
         <div class="grid grid-cols-3 gap-2.5">
-          <input id="pBhk" required placeholder="2 BHK" class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
-          <input id="pSqft" placeholder="1200 sq.ft." class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
-          <input id="pPrice" required placeholder="₹35K" class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
+          <input id="pBhk" required maxlength="20" placeholder="2 BHK" class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
+          <input id="pSqft" maxlength="15" placeholder="1200 sq.ft." class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
+          <input id="pPrice" required maxlength="15" placeholder="₹35K or ₹85L" class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
         </div>
-        <input id="pDesc" required maxlength="150" placeholder="Floor, lift, furnishing, metro proximity..." class="w-full glass-subtle rounded-xl p-2.5 focus:outline-none" />
-        <input id="pPhone" required pattern="[0-9\s\+\-]{10,15}" placeholder="10-digit Mobile (e.g. 98490 12345)" class="w-full glass-subtle rounded-xl p-2.5 focus:outline-none" />
+        <div>
+          <input id="pDesc" required minlength="12" maxlength="140" oninput="document.getElementById('descCounter').textContent = this.value.length + '/140'" placeholder="Floor, lift, furnishing, metro proximity..." class="w-full glass-subtle rounded-xl p-2.5 focus:outline-none" />
+          <div class="flex justify-between text-[10px] mt-1 px-1" style="color: var(--text-subtle)">
+            <span>Min 12 characters · No all-caps spam</span>
+            <span id="descCounter">0/140</span>
+          </div>
+        </div>
+        <div>
+          <input id="pPhone" required placeholder="10-digit Indian Mobile (e.g. 98490 12345)" class="w-full glass-subtle rounded-xl p-2.5 focus:outline-none" />
+          <div class="text-[10px] mt-1 px-1" style="color: var(--text-subtle)">Must be a valid 10-digit Indian mobile number starting with 6–9.</div>
+        </div>
         <button type="submit" class="pill-btn w-full py-2.5 font-bold border pill-active">Publish to Feed</button>
       </form>
+    </div>
+  </div>
+
+  <!-- REPORT / OUTDATED MODAL -->
+  <div id="reportModal" class="hidden fixed inset-0 bg-black/70 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div class="glass rounded-2xl max-w-sm w-full p-5">
+      <div class="flex justify-between items-center border-b pb-2.5 mb-3" style="border-color: var(--glass-border)">
+        <h3 class="font-bold text-sm">Report or Flag Listing <span id="reportTargetId" style="color: var(--accent)"></span></h3>
+        <button onclick="closeReportModal()" style="color: var(--text-muted)" class="font-bold">✕</button>
+      </div>
+      <p class="text-xs mb-3" style="color: var(--text-muted)">Select a reason to immediately prune this listing from your feed and log it for review:</p>
+      <div class="space-y-2 text-xs">
+        <button onclick="confirmReport('Already Rented / Sold')" class="w-full text-left px-3.5 py-2.5 rounded-xl glass-subtle hover:border-sky-400 font-semibold flex items-center justify-between">
+          <span>Already Rented / Sold</span>
+          <span style="color: var(--text-subtle)">→</span>
+        </button>
+        <button onclick="confirmReport('Wrong / Unreachable Number')" class="w-full text-left px-3.5 py-2.5 rounded-xl glass-subtle hover:border-sky-400 font-semibold flex items-center justify-between">
+          <span>Wrong / Unreachable Number</span>
+          <span style="color: var(--text-subtle)">→</span>
+        </button>
+        <button onclick="confirmReport('Spam / Fake / Duplicate')" class="w-full text-left px-3.5 py-2.5 rounded-xl glass-subtle hover:border-sky-400 font-semibold flex items-center justify-between">
+          <span>Spam / Fake / Duplicate</span>
+          <span style="color: var(--text-subtle)">→</span>
+        </button>
+      </div>
     </div>
   </div>
 
@@ -305,8 +349,11 @@
     let quickBhk = '';
     let under35kOnly = false;
     let phoneOnly = false;
+    let activeReportItem = null;
+    let postModalOpenedAt = 0;
+
     let savedIds = JSON.parse(localStorage.getItem('hyd_saved_ids') || '[]');
-    let hiddenIds = JSON.parse(localStorage.getItem('hyd_hidden_ids') || '[]');
+    let reportedRecords = JSON.parse(localStorage.getItem('hyd_reported_records') || '[]');
     let isLightTheme = localStorage.getItem('hyd_theme') === 'light';
 
     let listings = [
@@ -331,7 +378,7 @@
       document.getElementById('toastText').textContent = msg;
       el.classList.remove('hidden');
       clearTimeout(window._toastTimer);
-      window._toastTimer = setTimeout(() => el.classList.add('hidden'), 2200);
+      window._toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
     }
 
     const map = L.map('map', { zoomControl: false, attributionControl: false }).setView([17.435, 78.415], 11);
@@ -425,17 +472,8 @@
       renderListings();
     }
 
-    function toggleBudgetCap() {
-      under35kOnly = !under35kOnly;
-      updateChipStyles();
-      renderListings();
-    }
-
-    function togglePhoneOnly() {
-      phoneOnly = !phoneOnly;
-      updateChipStyles();
-      renderListings();
-    }
+    function toggleBudgetCap() { under35kOnly = !under35kOnly; updateChipStyles(); renderListings(); }
+    function togglePhoneOnly() { phoneOnly = !phoneOnly; updateChipStyles(); renderListings(); }
 
     function updateChipStyles() {
       ['2 BHK', '3 BHK', 'Flatmate'].forEach(label => {
@@ -475,17 +513,37 @@
       renderListings();
     }
 
-    function hideListing(id) {
-      if (!hiddenIds.includes(id)) hiddenIds.push(id);
-      localStorage.setItem('hyd_hidden_ids', JSON.stringify(hiddenIds));
-      showToast('Listing #' + id + ' hidden as outdated');
+    // Report / Outdated Workflow
+    function openReportModal(item) {
+      activeReportItem = item;
+      document.getElementById('reportTargetId').textContent = '#' + item.id;
+      document.getElementById('reportModal').classList.remove('hidden');
+    }
+
+    function closeReportModal() {
+      activeReportItem = null;
+      document.getElementById('reportModal').classList.add('hidden');
+    }
+
+    function confirmReport(reason) {
+      if (!activeReportItem) return;
+      reportedRecords.push({
+        id: activeReportItem.id,
+        neighborhood: activeReportItem.neighborhood,
+        reason,
+        reportedAt: new Date().toISOString()
+      });
+      localStorage.setItem('hyd_reported_records', JSON.stringify(reportedRecords));
+      const reportedId = activeReportItem.id;
+      closeReportModal();
+      showToast(`Flagged #${reportedId} (${reason}) & pruned`);
       renderListings();
     }
 
     function clearHidden() {
-      hiddenIds = [];
-      localStorage.removeItem('hyd_hidden_ids');
-      showToast('Restored hidden listings');
+      reportedRecords = [];
+      localStorage.removeItem('hyd_reported_records');
+      showToast('Restored flagged listings');
       renderListings();
     }
 
@@ -510,11 +568,13 @@
       const bhk = document.getElementById('bhkFilter').value;
       const source = document.getElementById('sourceFilter').value;
       const savedOnly = document.getElementById('savedOnly').checked;
+      const hiddenSet = new Set(reportedRecords.map(r => r.id));
 
-      document.getElementById('unhideBtn').classList.toggle('hidden', hiddenIds.length === 0);
+      document.getElementById('hiddenCount').textContent = hiddenSet.size;
+      document.getElementById('unhideBtn').classList.toggle('hidden', hiddenSet.size === 0);
 
       const filtered = listings.filter(item => {
-        if (hiddenIds.includes(item.id)) return false;
+        if (hiddenSet.has(item.id)) return false;
         if (item.mode !== currentMode) return false;
         if (selectedArea && item.neighborhood.toLowerCase() !== selectedArea.toLowerCase()) return false;
         if (bhk && item.bhk !== bhk) return false;
@@ -548,6 +608,8 @@
           ? item.phones.map(p => `<button onclick="copyPhone('${p}')" title="Click to copy number" class="hover:underline font-bold tracking-wide">${p}</button>`).join(' <span style="color:var(--text-subtle)">/</span> ')
           : (item.sourceUrl ? `<a href="${item.sourceUrl}" target="_blank" rel="noopener" class="underline font-semibold" style="color: var(--accent)">View ${item.source || 'Source'} Post ↗</a>` : '<span style="color:var(--text-muted)">Contact via Source</span>');
 
+        const safeItemJson = JSON.stringify(item).replace(/'/g, "&#39;");
+
         return `
           <article class="listing-row px-4 py-3.5 transition-colors">
             <div class="flex items-baseline justify-between gap-2 text-xs">
@@ -566,9 +628,9 @@
               </div>
               <div class="flex items-center gap-1.5 shrink-0">
                 <a href="${waUrl}" target="_blank" rel="noopener" title="WhatsApp / Open" class="pill-btn w-7 h-7 glass-subtle flex items-center justify-center text-emerald-500 text-[11px] font-bold">WA</a>
-                <button onclick='shareItem(${JSON.stringify(item).replace(/'/g, "&#39;")})' title="Share" class="pill-btn w-7 h-7 glass-subtle flex items-center justify-center text-xs">➤</button>
+                <button onclick='shareItem(${safeItemJson})' title="Share" class="pill-btn w-7 h-7 glass-subtle flex items-center justify-center text-xs">➤</button>
                 <button onclick="toggleSave(${item.id})" title="Save" class="pill-btn w-7 h-7 glass-subtle ${isSaved ? 'pill-active' : ''} flex items-center justify-center text-xs">⚑</button>
-                <button onclick="hideListing(${item.id})" title="Mark outdated / hide" class="pill-btn w-7 h-7 glass-subtle flex items-center justify-center text-[11px]" style="color: var(--text-subtle)">✕</button>
+                <button onclick='openReportModal(${safeItemJson})' title="Report / Outdated" class="pill-btn px-2 h-7 glass-subtle flex items-center justify-center text-[10px] font-semibold" style="color: var(--text-subtle)">Report</button>
               </div>
             </div>
           </article>
@@ -576,19 +638,47 @@
       }).join('');
     }
 
-    function openPostModal() { document.getElementById('postModal').classList.remove('hidden'); }
+    function openPostModal() {
+      postModalOpenedAt = Date.now();
+      document.getElementById('postModal').classList.remove('hidden');
+    }
     function closePostModal() { document.getElementById('postModal').classList.add('hidden'); }
 
+    // Anti-Spam & Validation on + Post Ad
     function submitListing(e) {
       e.preventDefault();
-      if (document.getElementById('hpField').value) return; // Honeypot spam block
-      const rawPhone = document.getElementById('pPhone').value.replace(/\D/g, '').slice(-10);
-      if (rawPhone.length !== 10) {
-        showToast('Please enter a valid 10-digit mobile number');
+
+      // 1. Honeypot & instant-bot submission check (< 1.5s)
+      if (document.getElementById('website_url_hp').value) return;
+      if (Date.now() - postModalOpenedAt < 1500) {
+        showToast('Please review your listing before submitting');
         return;
       }
-      const formattedPhone = `${rawPhone.slice(0, 5)} ${rawPhone.slice(5)}`;
+
+      // 2. Strict Indian 10-digit mobile validation (starts with 6-9, not repeating digits)
+      const cleanedDigits = document.getElementById('pPhone').value.replace(/\D/g, '').replace(/^91(?=[6-9]\d{9}$)/, '');
+      if (!/^(?!(\d)\1{9})[6-9]\d{9}$/.test(cleanedDigits)) {
+        showToast('Enter a valid 10-digit Indian mobile number (6–9)');
+        return;
+      }
+
+      // 3. Sensible price & description validation
+      const priceVal = document.getElementById('pPrice').value.trim();
+      if (!/\d/.test(priceVal) || priceVal.length > 15) {
+        showToast('Enter a valid price (e.g. ₹28K or ₹85L)');
+        return;
+      }
+
+      const descVal = document.getElementById('pDesc').value.trim();
+      if (descVal.length < 12 || descVal.length > 140) {
+        showToast('Description must be between 12 and 140 characters');
+        return;
+      }
+
+      const formattedPhone = `${cleanedDigits.slice(0, 5)} ${cleanedDigits.slice(5)}`;
+      const formattedPrice = priceVal.startsWith('₹') ? priceVal : `₹${priceVal}`;
       const newId = listings.reduce((m, x) => Math.max(m, x.id), 1000) + 1;
+
       listings.unshift({
         id: newId,
         date: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }),
@@ -596,14 +686,16 @@
         mode: document.getElementById('pMode').value,
         bhk: document.getElementById('pBhk').value.trim(),
         sqft: document.getElementById('pSqft').value.trim(),
-        price: document.getElementById('pPrice').value.trim(),
-        desc: document.getElementById('pDesc').value.trim(),
+        price: formattedPrice,
+        desc: descVal,
         phones: [formattedPhone],
         source: 'Direct',
         sourceUrl: ''
       });
+
       closePostModal();
       e.target.reset();
+      document.getElementById('descCounter').textContent = '0/140';
       showToast('Published #' + newId + ' to feed');
       renderListings();
     }
