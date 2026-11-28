@@ -3,174 +3,227 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CLAZZIFIEDS HYDERABAD — Real Estate & Rentals</title>
+  <title>CLAZZIFIEDS HYDERABAD — Glassmorphic Classifieds</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #eef2f6; }
+    :root {
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.16);
+      --accent-border: rgba(56, 189, 248, 0.42);
+    }
+    body.mode-sale {
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.16);
+      --accent-border: rgba(245, 158, 11, 0.45);
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 12% 10%, rgba(56, 189, 248, 0.18), transparent 36%),
+        radial-gradient(circle at 88% 18%, rgba(129, 140, 248, 0.18), transparent 38%),
+        radial-gradient(circle at 50% 95%, rgba(16, 185, 129, 0.12), transparent 42%),
+        #070d19;
+      color: #f1f5f9;
+      min-height: 100vh;
+    }
+    .glass {
+      background: rgba(15, 23, 42, 0.62);
+      backdrop-filter: blur(18px) saturate(150%);
+      -webkit-backdrop-filter: blur(18px) saturate(150%);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.45);
+    }
+    .glass-subtle {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .pill-btn {
+      border-radius: 9999px;
+      transition: all 0.15s ease;
+    }
+    .pill-active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 0 16px -3px var(--accent);
+    }
     .leaflet-control-zoom { display: none !important; }
+    .leaflet-tile-pane { filter: brightness(0.82) contrast(1.08) saturate(0.85); }
     .area-label {
-      background: rgba(255,255,255,0.95);
-      border: 1px solid #94a3b8;
-      border-radius: 4px;
-      padding: 2px 7px;
+      background: rgba(15, 23, 42, 0.86);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 9999px;
+      padding: 2px 9px;
       font-size: 11px;
       font-weight: 700;
-      color: #0b2c59;
+      color: #e2e8f0;
       white-space: nowrap;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.35);
       cursor: pointer;
       transition: all 0.12s ease;
     }
-    .area-label:hover { background: #e0e7ff; border-color: #0f52ba; }
-    .area-label.active {
-      background: #0b2c59;
+    .area-label:hover {
+      border-color: var(--accent);
       color: #ffffff;
-      border-color: #0b2c59;
+    }
+    .area-label.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 0 14px var(--accent);
     }
   </style>
 </head>
-<body class="min-h-screen text-gray-900">
+<body class="mode-rent antialiased">
 
-  <!-- FULL-WIDTH TOP HEADER -->
-  <header class="bg-[#0b2c59] text-white sticky top-0 z-30 shadow-sm">
-    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+  <!-- GLASS TOP HEADER -->
+  <header class="glass sticky top-0 z-30 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
       <div class="flex items-center gap-3 cursor-pointer" onclick="resetFilters()">
-        <div class="w-8 h-8 border-2 border-white flex items-end justify-start p-0.5">
-          <div class="w-3.5 h-3.5 bg-white"></div>
+        <div class="w-8 h-8 rounded-xl border border-white/25 bg-white/10 flex items-end justify-start p-1">
+          <div class="w-3 h-3 rounded-sm" style="background: var(--accent)"></div>
         </div>
         <div>
-          <div class="font-extrabold tracking-wider text-lg leading-none">CLAZZIFIEDS</div>
-          <div class="text-[10px] tracking-[0.28em] text-blue-200 font-semibold mt-0.5">HYDERABAD</div>
+          <div class="font-extrabold tracking-wider text-base sm:text-lg leading-none text-white">CLAZZIFIEDS</div>
+          <div class="text-[9px] tracking-[0.28em] font-semibold mt-0.5" style="color: var(--accent)">HYDERABAD</div>
         </div>
       </div>
 
-      <!-- DESKTOP QUICK SEARCH -->
-      <div class="hidden md:flex items-center gap-2 flex-1 max-w-md mx-6">
-        <input id="searchInputDesktop" oninput="syncSearch(this.value)" type="text" placeholder="Search locality, BHK, gated community, metro..." class="w-full text-xs text-gray-900 bg-white rounded px-3 py-2 focus:outline-none" />
+      <!-- DESKTOP SEARCH PILL -->
+      <div class="hidden md:flex items-center flex-1 max-w-md mx-4">
+        <input id="searchInputDesktop" oninput="syncSearch(this.value)" type="text" placeholder="Search Kondapur, Gachibowli, 2 BHK, metro..." class="w-full text-xs text-white placeholder-slate-400 glass-subtle rounded-full px-4 py-2 focus:outline-none focus:border-sky-400" />
       </div>
 
-      <div class="flex items-center gap-2.5">
-        <span id="lastUpdatedBadge" class="hidden lg:inline-block text-[11px] text-blue-200"></span>
-        <button onclick="openPostModal()" class="text-xs bg-white text-[#0b2c59] hover:bg-blue-50 px-3 py-1.5 rounded font-bold shadow-sm">+ Post Ad</button>
-        <button onclick="toggleInfoBanner()" class="p-1.5 hover:bg-white/10 rounded" title="Feed Info">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <div class="flex items-center gap-2">
+        <span id="lastUpdatedBadge" class="hidden xl:inline-block text-[11px] text-slate-400 mr-1"></span>
+        <button onclick="openPostModal()" class="pill-btn text-xs px-3.5 py-1.5 font-bold text-white border pill-active">+ Post Ad</button>
+        <button onclick="toggleInfoBanner()" class="pill-btn p-2 glass-subtle text-slate-300 hover:text-white" title="Feed Info">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
       </div>
     </div>
   </header>
 
   <!-- INFO BANNER -->
-  <div id="infoBanner" class="hidden bg-blue-50 border-b border-blue-200 text-xs text-slate-700">
+  <div id="infoBanner" class="hidden glass-subtle border-b border-white/10 text-xs text-slate-300">
     <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap justify-between items-center gap-2">
-      <span>Auto-cached hourly from public Hyderabad Telegram channels, Reddit & Web RSS feeds.</span>
-      <span id="lastUpdatedText" class="font-semibold text-[#0b2c59]"></span>
+      <span>Auto-cached hourly from 100+ free Hyderabad Telegram, Reddit & locality RSS sources.</span>
+      <span id="lastUpdatedText" class="font-semibold text-white"></span>
     </div>
   </div>
 
-  <!-- MAIN RESPONSIVE CONTAINER (Phone single-column -> Windows Desktop 2-column split) -->
-  <div class="max-w-7xl mx-auto lg:px-4 lg:py-4 lg:grid lg:grid-cols-12 lg:gap-5 items-start">
+  <!-- MAIN RESPONSIVE LAYOUT -->
+  <div class="max-w-7xl mx-auto px-3 sm:px-4 py-4 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
 
-    <!-- LEFT SIDEBAR ON DESKTOP / TOP SECTION ON MOBILE (Map + Filters) -->
-    <aside class="lg:col-span-5 lg:sticky lg:top-16 bg-white lg:rounded-lg lg:border lg:border-gray-200 lg:shadow-sm overflow-hidden">
-      
-      <!-- FILTER CONTROLS -->
-      <div class="px-3.5 py-3 bg-white border-b border-gray-200 flex flex-wrap items-center gap-2">
-        <div class="inline-flex rounded border border-gray-300 overflow-hidden text-xs font-semibold">
-          <button id="btnRent" onclick="setMode('Rent')" class="px-4 py-1.5 bg-[#0f52ba] text-white">Rent</button>
-          <button id="btnSale" onclick="setMode('Sale')" class="px-4 py-1.5 bg-gray-100 text-gray-700">Sale</button>
+    <!-- LEFT SIDEBAR: GLASS FILTERS + MAP + AREA PILLS -->
+    <aside class="lg:col-span-5 lg:sticky lg:top-20 glass rounded-2xl overflow-hidden">
+
+      <!-- MODE & FILTER PILLS -->
+      <div class="p-3.5 border-b border-white/10 flex flex-wrap items-center gap-2">
+        <div class="inline-flex glass-subtle rounded-full p-0.5 text-xs font-semibold">
+          <button id="btnRent" onclick="setMode('Rent')" class="pill-btn px-4 py-1.5 pill-active">Rent</button>
+          <button id="btnSale" onclick="setMode('Sale')" class="pill-btn px-4 py-1.5 text-slate-300 hover:text-white">Sale</button>
         </div>
-        <button onclick="toggleMoreFilters()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-gray-300 text-xs font-semibold text-gray-700 bg-white hover:bg-gray-50">
+
+        <button onclick="toggleMoreFilters()" class="pill-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-semibold text-slate-200 glass-subtle hover:border-white/30">
           <span>⚙ Filters</span>
         </button>
-        <input id="searchInputMobile" oninput="syncSearch(this.value)" type="text" placeholder="Area, BHK..." class="md:hidden ml-auto w-32 sm:w-44 text-xs border border-gray-300 rounded px-2.5 py-1.5 focus:outline-none focus:border-[#0f52ba]" />
+
+        <input id="searchInputMobile" oninput="syncSearch(this.value)" type="text" placeholder="Area, BHK..." class="md:hidden ml-auto w-32 sm:w-44 text-xs text-white placeholder-slate-400 glass-subtle rounded-full px-3 py-1.5 focus:outline-none" />
       </div>
 
       <!-- EXPANDABLE FILTERS -->
-      <div id="moreFilters" class="hidden lg:flex px-3.5 py-2.5 bg-slate-50 border-b border-gray-200 flex-wrap items-center gap-2 text-xs">
-        <select id="bhkFilter" onchange="renderListings()" class="border border-gray-300 rounded px-2.5 py-1.5 bg-white">
-          <option value="">All BHK / Types</option>
-          <option value="1 BHK">1 BHK</option>
-          <option value="2 BHK">2 BHK</option>
-          <option value="3 BHK">3 BHK</option>
-          <option value="Flatmate">Flatmate / Shared</option>
-          <option value="PG / Shared">PG / Hostel</option>
-          <option value="Commercial">Commercial</option>
-          <option value="Villa / Plot">Villa / Plot</option>
+      <div id="moreFilters" class="hidden lg:flex px-3.5 py-2.5 border-b border-white/10 bg-white/[0.02] flex-wrap items-center gap-2 text-xs">
+        <select id="bhkFilter" onchange="renderListings()" class="glass-subtle text-slate-200 rounded-full px-3 py-1.5 focus:outline-none">
+          <option value="" class="bg-slate-900">All BHK / Types</option>
+          <option value="1 BHK" class="bg-slate-900">1 BHK</option>
+          <option value="2 BHK" class="bg-slate-900">2 BHK</option>
+          <option value="3 BHK" class="bg-slate-900">3 BHK</option>
+          <option value="Flatmate" class="bg-slate-900">Flatmate</option>
+          <option value="PG / Shared" class="bg-slate-900">PG / Shared</option>
+          <option value="Commercial" class="bg-slate-900">Commercial</option>
+          <option value="Villa / Plot" class="bg-slate-900">Villa / Plot</option>
         </select>
-        <select id="sourceFilter" onchange="renderListings()" class="border border-gray-300 rounded px-2.5 py-1.5 bg-white">
-          <option value="">All Sources</option>
-          <option value="Telegram">Telegram</option>
-          <option value="Reddit">Reddit</option>
-          <option value="Web RSS">Web RSS</option>
-          <option value="Direct">Direct</option>
+
+        <select id="sourceFilter" onchange="renderListings()" class="glass-subtle text-slate-200 rounded-full px-3 py-1.5 focus:outline-none">
+          <option value="" class="bg-slate-900">All Sources</option>
+          <option value="Telegram" class="bg-slate-900">Telegram</option>
+          <option value="Reddit" class="bg-slate-900">Reddit</option>
+          <option value="Web RSS" class="bg-slate-900">Web RSS</option>
+          <option value="Direct" class="bg-slate-900">Direct</option>
         </select>
-        <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-white border border-gray-300 rounded cursor-pointer">
-          <input type="checkbox" id="savedOnly" onchange="renderListings()" />
+
+        <label class="pill-btn inline-flex items-center gap-1.5 px-3 py-1.5 glass-subtle text-slate-200 cursor-pointer">
+          <input type="checkbox" id="savedOnly" onchange="renderListings()" class="accent-sky-400" />
           <span>Saved</span>
         </label>
-        <button onclick="resetFilters()" class="ml-auto text-[#0f52ba] font-semibold hover:underline">Reset</button>
+
+        <button onclick="resetFilters()" class="ml-auto text-xs font-semibold hover:underline" style="color: var(--accent)">Reset</button>
       </div>
 
-      <!-- INTERACTIVE HYDERABAD MAP (Clean OpenStreetMap tiles without API key watermark) -->
-      <div class="relative border-b lg:border-b-0 border-gray-200">
-        <div id="map" class="h-40 lg:h-80 w-full z-10"></div>
-        <div class="absolute top-2.5 right-2.5 z-20 flex flex-col bg-white border border-gray-300 rounded shadow-sm overflow-hidden">
-          <button onclick="map.zoomIn()" class="w-7 h-7 font-bold text-gray-700 hover:bg-gray-100 border-b border-gray-200">+</button>
-          <button onclick="map.zoomOut()" class="w-7 h-7 font-bold text-gray-700 hover:bg-gray-100">−</button>
-        </div>
-        <div class="hidden lg:block px-3.5 py-2 bg-slate-50 border-t border-gray-200 text-[11px] text-gray-500">
-          Tip: Click any neighborhood pill on the map to filter listings in that area.
+      <!-- INTERACTIVE HYDERABAD MAP -->
+      <div class="relative border-b border-white/10">
+        <div id="map" class="h-44 lg:h-72 w-full z-10"></div>
+        <div class="absolute top-2.5 right-2.5 z-20 flex flex-col glass rounded-xl overflow-hidden">
+          <button onclick="map.zoomIn()" class="w-7 h-7 font-bold text-slate-200 hover:bg-white/10 border-b border-white/10">+</button>
+          <button onclick="map.zoomOut()" class="w-7 h-7 font-bold text-slate-200 hover:bg-white/10">−</button>
         </div>
       </div>
 
-      <!-- QUICK LOCALITY PILLS (Desktop helper) -->
-      <div class="hidden lg:flex flex-wrap gap-1.5 p-3.5 bg-white border-t border-gray-200">
-        <span class="text-[11px] font-semibold text-gray-400 w-full mb-0.5">POPULAR AREAS</span>
+      <!-- LOCALITY FILTER PILLS -->
+      <div class="p-3.5">
+        <div class="text-[10px] font-bold tracking-widest uppercase text-slate-400 mb-2">Tap a Hyderabad Locality</div>
         <div id="quickAreaPills" class="flex flex-wrap gap-1.5"></div>
       </div>
     </aside>
 
-    <!-- RIGHT COLUMN ON DESKTOP / MAIN FEED ON MOBILE -->
-    <section class="lg:col-span-7 bg-white lg:rounded-lg lg:border lg:border-gray-200 lg:shadow-sm overflow-hidden">
-      <!-- STATUS BAR -->
-      <div class="px-4 py-2.5 bg-white border-b border-gray-200 flex items-center justify-between text-xs sticky top-[52px] lg:top-16 z-20">
-        <div class="font-bold text-gray-900">
-          <span id="activeAreaLabel">All neighborhoods</span> · <span id="listingCount">0 listings</span>
+    <!-- RIGHT COLUMN: CLASSIFIEDS FEED (Clean non-overlapping header + glass cards) -->
+    <section class="lg:col-span-7 glass rounded-2xl overflow-hidden">
+
+      <!-- FEED SUMMARY BAR (Normal flow, never overlapping cards) -->
+      <div class="px-4 py-3 border-b border-white/10 bg-slate-950/50 flex items-center justify-between text-xs">
+        <div class="font-bold text-white tracking-wide">
+          <span id="activeAreaLabel">All neighborhoods</span>
+          <span class="text-slate-400 mx-1.5">·</span>
+          <span id="listingCount" style="color: var(--accent)">0 listings</span>
         </div>
-        <button id="clearAreaBtn" onclick="selectArea('')" class="hidden text-[#0f52ba] font-semibold hover:underline">Show all areas</button>
+        <button id="clearAreaBtn" onclick="selectArea('')" class="hidden pill-btn px-3 py-1 glass-subtle text-xs font-semibold text-white hover:border-white/30">Show all</button>
       </div>
 
-      <!-- CLASSIFIEDS LIST -->
-      <main id="listingsContainer" class="divide-y divide-gray-200"></main>
+      <!-- LISTINGS CONTAINER -->
+      <main id="listingsContainer" class="divide-y divide-white/[0.08]"></main>
     </section>
 
   </div>
 
   <!-- POST AD MODAL -->
-  <div id="postModal" class="hidden fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4">
-    <div class="bg-white rounded-lg max-w-md w-full p-5 shadow-xl">
-      <div class="flex justify-between items-center border-b pb-2.5 mb-3">
-        <h3 class="font-bold text-sm text-[#0b2c59]">Post Hyderabad Classified</h3>
-        <button onclick="closePostModal()" class="text-gray-400 hover:text-gray-700 font-bold">✕</button>
+  <div id="postModal" class="hidden fixed inset-0 bg-black/70 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+    <div class="glass rounded-2xl max-w-md w-full p-5 border border-white/15">
+      <div class="flex justify-between items-center border-b border-white/10 pb-2.5 mb-3">
+        <h3 class="font-bold text-sm text-white">Post Hyderabad Classified</h3>
+        <button onclick="closePostModal()" class="text-slate-400 hover:text-white font-bold">✕</button>
       </div>
       <form onsubmit="submitListing(event)" class="space-y-3 text-xs">
         <div class="grid grid-cols-2 gap-2.5">
-          <select id="pMode" class="border rounded p-2">
-            <option value="Rent">Rent</option>
-            <option value="Sale">Sale</option>
+          <select id="pMode" class="glass-subtle text-white rounded-xl p-2.5 focus:outline-none">
+            <option value="Rent" class="bg-slate-900">Rent</option>
+            <option value="Sale" class="bg-slate-900">Sale</option>
           </select>
-          <input id="pArea" required placeholder="Neighborhood (e.g. Kondapur)" class="border rounded p-2" />
+          <input id="pArea" required placeholder="Locality (e.g. Kondapur)" class="glass-subtle text-white placeholder-slate-400 rounded-xl p-2.5 focus:outline-none" />
         </div>
         <div class="grid grid-cols-3 gap-2.5">
-          <input id="pBhk" required placeholder="2 BHK" class="border rounded p-2" />
-          <input id="pSqft" placeholder="1200 sq.ft." class="border rounded p-2" />
-          <input id="pPrice" required placeholder="₹35K" class="border rounded p-2" />
+          <input id="pBhk" required placeholder="2 BHK" class="glass-subtle text-white placeholder-slate-400 rounded-xl p-2.5 focus:outline-none" />
+          <input id="pSqft" placeholder="1200 sq.ft." class="glass-subtle text-white placeholder-slate-400 rounded-xl p-2.5 focus:outline-none" />
+          <input id="pPrice" required placeholder="₹35K" class="glass-subtle text-white placeholder-slate-400 rounded-xl p-2.5 focus:outline-none" />
         </div>
-        <input id="pDesc" required placeholder="Floor, parking, furnishing, metro proximity..." class="w-full border rounded p-2" />
-        <input id="pPhone" required placeholder="Mobile number (e.g. 98490 12345)" class="w-full border rounded p-2" />
-        <button type="submit" class="w-full bg-[#0b2c59] hover:bg-[#0f3a75] text-white font-bold py-2.5 rounded">Publish to Feed</button>
+        <input id="pDesc" required placeholder="Floor, lift, furnishing, metro proximity..." class="w-full glass-subtle text-white placeholder-slate-400 rounded-xl p-2.5 focus:outline-none" />
+        <input id="pPhone" required placeholder="Mobile number (e.g. 98490 12345)" class="w-full glass-subtle text-white placeholder-slate-400 rounded-xl p-2.5 focus:outline-none" />
+        <button type="submit" class="pill-btn w-full py-2.5 font-bold text-white border pill-active">Publish to Feed</button>
       </form>
     </div>
   </div>
@@ -186,7 +239,6 @@
       { id: 1001, date: '27 Nov', neighborhood: 'Kukatpally', mode: 'Sale', bhk: '2 BHK', sqft: '1140 sq.ft.', price: '₹78L', desc: 'East facing, HMDA approved, 1st floor, walkable to KPHB Metro station', phones: ['90001 22334'], source: 'Direct', sourceUrl: '' }
     ];
 
-    // Standard OpenStreetMap raster tiles (no API key watermark)
     const map = L.map('map', { zoomControl: false, attributionControl: false }).setView([17.435, 78.415], 11);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18 }).addTo(map);
 
@@ -210,8 +262,8 @@
       const icon = L.divIcon({
         className: '',
         html: `<div class="area-label" id="lbl-${a.name.replace(/\s+/g,'')}">${a.name}</div>`,
-        iconSize: [84, 22],
-        iconAnchor: [42, 11]
+        iconSize: [86, 22],
+        iconAnchor: [43, 11]
       });
       const m = L.marker(a.coords, { icon }).addTo(map);
       m.on('click', () => selectArea(selectedArea === a.name ? '' : a.name));
@@ -219,7 +271,7 @@
       const btn = document.createElement('button');
       btn.textContent = a.name;
       btn.id = 'pill-' + a.name.replace(/\s+/g, '');
-      btn.className = 'px-2.5 py-1 rounded border border-gray-300 text-[11px] font-semibold text-gray-700 hover:bg-blue-50';
+      btn.className = 'pill-btn px-3 py-1 glass-subtle text-[11px] font-semibold text-slate-300 hover:text-white';
       btn.onclick = () => selectArea(selectedArea === a.name ? '' : a.name);
       pillsContainer.appendChild(btn);
     });
@@ -238,8 +290,8 @@
         const pill = document.getElementById('pill-' + a.name.replace(/\s+/g, ''));
         if (pill) {
           pill.className = (area === a.name)
-            ? 'px-2.5 py-1 rounded border border-[#0b2c59] bg-[#0b2c59] text-white text-[11px] font-semibold'
-            : 'px-2.5 py-1 rounded border border-gray-300 text-[11px] font-semibold text-gray-700 hover:bg-blue-50';
+            ? 'pill-btn px-3 py-1 text-[11px] font-semibold border pill-active'
+            : 'pill-btn px-3 py-1 glass-subtle text-[11px] font-semibold text-slate-300 hover:text-white';
         }
       });
 
@@ -257,8 +309,9 @@
 
     function setMode(mode) {
       currentMode = mode;
-      document.getElementById('btnRent').className = mode === 'Rent' ? 'px-4 py-1.5 bg-[#0f52ba] text-white' : 'px-4 py-1.5 bg-gray-100 text-gray-700';
-      document.getElementById('btnSale').className = mode === 'Sale' ? 'px-4 py-1.5 bg-[#0f52ba] text-white' : 'px-4 py-1.5 bg-gray-100 text-gray-700';
+      document.body.className = mode === 'Sale' ? 'mode-sale antialiased' : 'mode-rent antialiased';
+      document.getElementById('btnRent').className = mode === 'Rent' ? 'pill-btn px-4 py-1.5 pill-active' : 'pill-btn px-4 py-1.5 text-slate-300 hover:text-white';
+      document.getElementById('btnSale').className = mode === 'Sale' ? 'pill-btn px-4 py-1.5 pill-active' : 'pill-btn px-4 py-1.5 text-slate-300 hover:text-white';
       renderListings();
     }
 
@@ -312,7 +365,7 @@
       const container = document.getElementById('listingsContainer');
 
       if (filtered.length === 0) {
-        container.innerHTML = `<div class="p-10 text-center text-xs text-gray-500">No matching listings found. Try clearing filters or switching Rent/Sale.</div>`;
+        container.innerHTML = `<div class="p-10 text-center text-xs text-slate-400">No matching listings found. Try clearing filters or switching Rent/Sale.</div>`;
         return;
       }
 
@@ -324,29 +377,29 @@
           : (item.sourceUrl || '#');
 
         const phoneHtml = (item.phones && item.phones.length > 0)
-          ? item.phones.map(p => `<a href="tel:+91${p.replace(/\s+/g,'')}" class="hover:underline">${p}</a>`).join(' / ')
-          : (item.sourceUrl ? `<a href="${item.sourceUrl}" target="_blank" rel="noopener" class="text-[#0f52ba] underline">View ${item.source || 'Source'} Post ↗</a>` : 'Contact via Source');
+          ? item.phones.map(p => `<a href="tel:+91${p.replace(/\s+/g,'')}" class="hover:underline text-white">${p}</a>`).join(' / ')
+          : (item.sourceUrl ? `<a href="${item.sourceUrl}" target="_blank" rel="noopener" class="underline" style="color: var(--accent)">View ${item.source || 'Source'} Post ↗</a>` : 'Contact via Source');
 
         return `
-          <article class="px-4 py-3.5 hover:bg-slate-50 transition-colors">
+          <article class="px-4 py-3.5 hover:bg-white/[0.04] transition-colors">
             <div class="flex items-baseline justify-between gap-2 text-xs">
               <div class="truncate">
-                <span class="text-gray-400">#${item.id} · ${item.date}</span>
-                <span class="font-bold text-gray-900 ml-1.5 text-[13px]">${item.neighborhood}</span>
-                <span class="text-gray-600">· ${item.bhk}${item.sqft ? ' · ' + item.sqft : ''}</span>
+                <span class="text-slate-500">#${item.id} · ${item.date}</span>
+                <span class="font-bold text-white ml-1.5 text-[13px]">${item.neighborhood}</span>
+                <span class="text-slate-400">· ${item.bhk}${item.sqft ? ' · ' + item.sqft : ''}</span>
               </div>
-              <div class="font-extrabold text-sm text-gray-900 shrink-0">${item.price}</div>
+              <div class="font-extrabold text-sm shrink-0" style="color: var(--accent)">${item.price}</div>
             </div>
-            <p class="text-xs text-gray-700 mt-1.5 leading-relaxed">${item.desc}</p>
+            <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">${item.desc}</p>
             <div class="flex items-center justify-between mt-2.5">
               <div class="flex items-center gap-2">
-                <span class="text-xs font-bold text-gray-900 tracking-wide">${phoneHtml}</span>
-                ${item.source ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-gray-100 text-gray-500 border border-gray-200">${item.source}</span>` : ''}
+                <span class="text-xs font-bold tracking-wide">${phoneHtml}</span>
+                ${item.source ? `<span class="pill-btn text-[10px] px-2.5 py-0.5 glass-subtle text-slate-400">${item.source}</span>` : ''}
               </div>
               <div class="flex items-center gap-1.5">
-                <a href="${waUrl}" target="_blank" rel="noopener" title="WhatsApp / Open" class="w-7 h-7 border border-gray-300 rounded flex items-center justify-center text-green-600 hover:bg-green-50 text-xs font-bold">WA</a>
-                <button onclick='shareItem(${JSON.stringify(item).replace(/'/g, "&#39;")})' title="Share" class="w-7 h-7 border border-gray-300 rounded flex items-center justify-center text-gray-600 hover:bg-gray-100 text-xs">➤</button>
-                <button onclick="toggleSave(${item.id})" title="Save" class="w-7 h-7 border ${isSaved ? 'border-[#0b2c59] bg-blue-50 text-[#0b2c59]' : 'border-gray-300 text-gray-500'} rounded flex items-center justify-center text-xs">⚑</button>
+                <a href="${waUrl}" target="_blank" rel="noopener" title="WhatsApp / Open" class="pill-btn w-7 h-7 glass-subtle flex items-center justify-center text-emerald-400 hover:border-emerald-400/50 text-[11px] font-bold">WA</a>
+                <button onclick='shareItem(${JSON.stringify(item).replace(/'/g, "&#39;")})' title="Share" class="pill-btn w-7 h-7 glass-subtle flex items-center justify-center text-slate-300 hover:text-white text-xs">➤</button>
+                <button onclick="toggleSave(${item.id})" title="Save" class="pill-btn w-7 h-7 glass-subtle ${isSaved ? 'pill-active' : 'text-slate-400 hover:text-white'} flex items-center justify-center text-xs">⚑</button>
               </div>
             </div>
           </article>
