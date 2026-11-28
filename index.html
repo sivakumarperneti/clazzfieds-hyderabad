@@ -15,15 +15,16 @@
       --bg-base: #070d19;
       --bg-grad-1: rgba(56, 189, 248, 0.16);
       --bg-grad-2: rgba(129, 140, 248, 0.16);
-      --glass-bg: rgba(15, 23, 42, 0.64);
+      --glass-bg: rgba(15, 23, 42, 0.66);
       --glass-subtle: rgba(255, 255, 255, 0.05);
       --glass-border: rgba(255, 255, 255, 0.11);
       --text-main: #f1f5f9;
       --text-muted: #94a3b8;
       --text-subtle: #64748b;
       --row-hover: rgba(255, 255, 255, 0.04);
-      --bar-bg: rgba(2, 6, 23, 0.52);
+      --bar-bg: rgba(2, 6, 23, 0.55);
       --tile-filter: brightness(0.82) contrast(1.08) saturate(0.85);
+      --option-bg: #0f172a;
     }
 
     body.mode-sale {
@@ -36,15 +37,16 @@
       --bg-base: #eef3f9;
       --bg-grad-1: rgba(14, 165, 233, 0.16);
       --bg-grad-2: rgba(99, 102, 241, 0.12);
-      --glass-bg: rgba(255, 255, 255, 0.76);
+      --glass-bg: rgba(255, 255, 255, 0.78);
       --glass-subtle: rgba(15, 23, 42, 0.04);
       --glass-border: rgba(15, 23, 42, 0.1);
       --text-main: #0f172a;
       --text-muted: #475569;
       --text-subtle: #64748b;
       --row-hover: rgba(15, 23, 42, 0.03);
-      --bar-bg: rgba(248, 250, 252, 0.85);
+      --bar-bg: rgba(248, 250, 252, 0.88);
       --tile-filter: brightness(1) contrast(1) saturate(1);
+      --option-bg: #ffffff;
     }
 
     body.theme-light.mode-rent {
@@ -68,6 +70,11 @@
       color: var(--text-main);
       min-height: 100vh;
       transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    select option {
+      background: var(--option-bg);
+      color: var(--text-main);
     }
 
     .glass {
@@ -145,7 +152,7 @@
 
       <!-- DESKTOP SEARCH PILL -->
       <div class="hidden md:flex items-center flex-1 max-w-md mx-4">
-        <input id="searchInputDesktop" oninput="syncSearch(this.value)" type="text" placeholder="Search Kondapur, Gachibowli, 2 BHK, metro..." class="w-full text-xs glass-subtle rounded-full px-4 py-2 focus:outline-none" />
+        <input id="searchInputDesktop" oninput="syncSearch(this.value)" type="text" placeholder="Search locality, 2 BHK, semi-furnished, gated, metro..." class="w-full text-xs glass-subtle rounded-full px-4 py-2 focus:outline-none" />
       </div>
 
       <div class="flex items-center gap-2">
@@ -170,78 +177,156 @@
   <!-- MAIN RESPONSIVE LAYOUT -->
   <div class="max-w-7xl mx-auto px-3 sm:px-4 py-4 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
 
-    <!-- LEFT SIDEBAR: GLASS FILTERS + MAP + AREA PILLS -->
+    <!-- LEFT SIDEBAR: FULL RENTAL & REAL ESTATE FILTER SUITE + MAP -->
     <aside class="lg:col-span-5 lg:sticky lg:top-20 glass rounded-2xl overflow-hidden">
 
-      <!-- MODE & QUICK FILTER CHIPS -->
-      <div class="p-3.5 border-b space-y-2.5" style="border-color: var(--glass-border)">
+      <!-- 1. MODE + LOCATION DROPDOWN + RESET -->
+      <div class="p-3.5 border-b space-y-3" style="border-color: var(--glass-border)">
         <div class="flex flex-wrap items-center gap-2">
           <div class="inline-flex glass-subtle rounded-full p-0.5 text-xs font-semibold">
             <button id="btnRent" onclick="setMode('Rent')" class="pill-btn px-4 py-1.5 pill-active">Rent</button>
             <button id="btnSale" onclick="setMode('Sale')" class="pill-btn px-4 py-1.5" style="color: var(--text-muted)">Sale</button>
           </div>
 
-          <button onclick="toggleMoreFilters()" class="pill-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-semibold glass-subtle">
-            <span>⚙ More</span>
-          </button>
+          <!-- Location Selector -->
+          <select id="locationSelect" onchange="selectArea(this.value)" class="glass-subtle rounded-full px-3 py-1.5 text-xs font-semibold focus:outline-none flex-1 min-w-[130px]">
+            <option value="">All Hyderabad Locations</option>
+            <option value="Gachibowli">Gachibowli</option>
+            <option value="Kondapur">Kondapur</option>
+            <option value="Madhapur">Madhapur</option>
+            <option value="Hitec City">Hitec City</option>
+            <option value="Kokapet">Kokapet</option>
+            <option value="Manikonda">Manikonda</option>
+            <option value="Narsingi">Narsingi</option>
+            <option value="Financial District">Financial District</option>
+            <option value="Nallagandla">Nallagandla / Tellapur</option>
+            <option value="Hafeezpet">Hafeezpet / Miyapur</option>
+            <option value="Kukatpally">Kukatpally / KPHB</option>
+            <option value="Kompally">Kompally / Secunderabad</option>
+            <option value="Begumpet">Begumpet / Ameerpet</option>
+            <option value="Banjara Hills">Banjara / Jubilee Hills</option>
+            <option value="Attapur">Attapur / Tolichowki</option>
+            <option value="LB Nagar">LB Nagar / Dilsukhnagar</option>
+            <option value="Uppal">Uppal / Habsiguda</option>
+            <option value="Shamshabad">Shamshabad / Adibatla</option>
+          </select>
 
-          <input id="searchInputMobile" oninput="syncSearch(this.value)" type="text" placeholder="Area, BHK..." class="md:hidden ml-auto w-32 sm:w-44 text-xs glass-subtle rounded-full px-3 py-1.5 focus:outline-none" />
+          <button onclick="resetFilters()" class="pill-btn px-3 py-1.5 glass-subtle text-xs font-semibold hover:underline" style="color: var(--accent)">Reset</button>
         </div>
 
-        <!-- 1-CLICK QUICK FILTER CHIPS -->
-        <div class="flex flex-wrap items-center gap-1.5 text-[11px] font-semibold">
-          <button onclick="toggleQuickChip('2 BHK')" id="chip-2BHK" class="pill-btn px-2.5 py-1 glass-subtle">2 BHK</button>
-          <button onclick="toggleQuickChip('3 BHK')" id="chip-3BHK" class="pill-btn px-2.5 py-1 glass-subtle">3 BHK</button>
-          <button onclick="toggleQuickChip('Flatmate')" id="chip-Flatmate" class="pill-btn px-2.5 py-1 glass-subtle">Flatmate</button>
-          <button onclick="toggleBudgetCap()" id="chip-Budget" class="pill-btn px-2.5 py-1 glass-subtle">Under ₹35K</button>
-          <button onclick="togglePhoneOnly()" id="chip-Phone" class="pill-btn px-2.5 py-1 glass-subtle">Has Phone</button>
+        <!-- Mobile Search -->
+        <input id="searchInputMobile" oninput="syncSearch(this.value)" type="text" placeholder="Search keywords, society, metro..." class="md:hidden w-full text-xs glass-subtle rounded-full px-3.5 py-1.5 focus:outline-none" />
+
+        <!-- 2. BHK / CONFIGURATION PILLS (Multi-select) -->
+        <div>
+          <div class="text-[10px] font-bold tracking-wider uppercase mb-1.5" style="color: var(--text-muted)">BHK & Property Type</div>
+          <div class="flex flex-wrap gap-1.5 text-[11px] font-semibold">
+            <button onclick="toggleBhkChip('1 BHK')" id="bhk-1BHK" class="pill-btn px-2.5 py-1 glass-subtle">1 BHK</button>
+            <button onclick="toggleBhkChip('2 BHK')" id="bhk-2BHK" class="pill-btn px-2.5 py-1 glass-subtle">2 BHK</button>
+            <button onclick="toggleBhkChip('3 BHK')" id="bhk-3BHK" class="pill-btn px-2.5 py-1 glass-subtle">3 BHK</button>
+            <button onclick="toggleBhkChip('4 BHK')" id="bhk-4BHK" class="pill-btn px-2.5 py-1 glass-subtle">4+ BHK</button>
+            <button onclick="toggleBhkChip('1 RK')" id="bhk-1RK" class="pill-btn px-2.5 py-1 glass-subtle">1 RK / Studio</button>
+            <button onclick="toggleBhkChip('Flatmate')" id="bhk-Flatmate" class="pill-btn px-2.5 py-1 glass-subtle">Flatmate</button>
+            <button onclick="toggleBhkChip('PG / Shared')" id="bhk-PGShared" class="pill-btn px-2.5 py-1 glass-subtle">PG / Hostel</button>
+            <button onclick="toggleBhkChip('Villa / Plot')" id="bhk-VillaPlot" class="pill-btn px-2.5 py-1 glass-subtle">Villa / House</button>
+            <button onclick="toggleBhkChip('Commercial')" id="bhk-Commercial" class="pill-btn px-2.5 py-1 glass-subtle">Commercial</button>
+          </div>
         </div>
-      </div>
 
-      <!-- EXPANDABLE ADVANCED FILTERS -->
-      <div id="moreFilters" class="hidden lg:flex px-3.5 py-2.5 border-b flex-wrap items-center gap-2 text-xs" style="border-color: var(--glass-border); background: var(--glass-subtle)">
-        <select id="bhkFilter" onchange="syncBhkSelect(this.value)" class="glass-subtle rounded-full px-3 py-1.5 focus:outline-none">
-          <option value="">All BHK / Types</option>
-          <option value="1 BHK">1 BHK</option>
-          <option value="2 BHK">2 BHK</option>
-          <option value="3 BHK">3 BHK</option>
-          <option value="Flatmate">Flatmate</option>
-          <option value="PG / Shared">PG / Shared</option>
-          <option value="Commercial">Commercial</option>
-          <option value="Villa / Plot">Villa / Plot</option>
-        </select>
+        <!-- 3. FURNISHING STATUS PILLS -->
+        <div>
+          <div class="text-[10px] font-bold tracking-wider uppercase mb-1.5" style="color: var(--text-muted)">Furnishing Status</div>
+          <div class="flex flex-wrap gap-1.5 text-[11px] font-semibold">
+            <button onclick="toggleFurnishChip('Furnished')" id="furn-Furnished" class="pill-btn px-3 py-1 glass-subtle">Fully Furnished</button>
+            <button onclick="toggleFurnishChip('Semi-Furnished')" id="furn-SemiFurnished" class="pill-btn px-3 py-1 glass-subtle">Semi-Furnished</button>
+            <button onclick="toggleFurnishChip('Unfurnished')" id="furn-Unfurnished" class="pill-btn px-3 py-1 glass-subtle">Unfurnished</button>
+          </div>
+        </div>
 
-        <select id="sourceFilter" onchange="renderListings()" class="glass-subtle rounded-full px-3 py-1.5 focus:outline-none">
-          <option value="">All Sources</option>
-          <option value="Telegram">Telegram</option>
-          <option value="Reddit">Reddit</option>
-          <option value="Eenadu">Eenadu</option>
-          <option value="Siasat Ads">Siasat Ads</option>
-          <option value="RealEstatee">RealEstatee</option>
-          <option value="OpenPlots">OpenPlots</option>
-          <option value="Direct">Direct</option>
-        </select>
+        <!-- 4. PRICE / BUDGET RANGE -->
+        <div>
+          <div class="flex items-center justify-between text-[10px] font-bold tracking-wider uppercase mb-1.5" style="color: var(--text-muted)">
+            <span id="priceLabel">Monthly Rent Budget</span>
+            <span id="priceReadout" style="color: var(--accent)">Any Price</span>
+          </div>
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <select id="minPriceSelect" onchange="renderListings()" class="glass-subtle rounded-full px-3 py-1.5 focus:outline-none"></select>
+            <select id="maxPriceSelect" onchange="renderListings()" class="glass-subtle rounded-full px-3 py-1.5 focus:outline-none"></select>
+          </div>
+        </div>
 
-        <label class="pill-btn inline-flex items-center gap-1.5 px-3 py-1.5 glass-subtle cursor-pointer">
-          <input type="checkbox" id="savedOnly" onchange="renderListings()" />
-          <span>Saved</span>
-        </label>
+        <!-- 5. COMMON RENTAL FILTERS (Tenant, Society, Parking, Availability, Owner/No-Brokerage, Source) -->
+        <div class="pt-1 border-t space-y-2" style="border-color: var(--glass-border)">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-bold tracking-wider uppercase" style="color: var(--text-muted)">Preferences & Amenities</span>
+            <button onclick="toggleMoreFilters()" id="toggleAdvBtn" class="text-[11px] font-semibold hover:underline" style="color: var(--accent)">More filters ▾</button>
+          </div>
 
-        <button onclick="resetFilters()" class="ml-auto text-xs font-semibold hover:underline" style="color: var(--accent)">Reset</button>
+          <!-- Always-visible top rental pills -->
+          <div class="flex flex-wrap gap-1.5 text-[11px] font-semibold">
+            <button onclick="togglePrefChip('noBrokerage')" id="pref-noBrokerage" class="pill-btn px-2.5 py-1 glass-subtle">No Brokerage / Owner</button>
+            <button onclick="togglePrefChip('gated')" id="pref-gated" class="pill-btn px-2.5 py-1 glass-subtle">Gated Community</button>
+            <button onclick="togglePrefChip('parking')" id="pref-parking" class="pill-btn px-2.5 py-1 glass-subtle">Car Parking</button>
+            <button onclick="togglePrefChip('hasPhone')" id="pref-hasPhone" class="pill-btn px-2.5 py-1 glass-subtle">Has Phone</button>
+          </div>
+
+          <!-- Expandable standard portal filters -->
+          <div id="moreFilters" class="grid grid-cols-2 gap-2 pt-1 text-xs">
+            <select id="tenantFilter" onchange="renderListings()" class="glass-subtle rounded-full px-3 py-1.5 focus:outline-none">
+              <option value="">Tenant: Family & Bachelors</option>
+              <option value="Family">Family Preferred</option>
+              <option value="Bachelors">Bachelors Allowed</option>
+              <option value="Female">Female Only</option>
+              <option value="Male">Male Only</option>
+            </select>
+
+            <select id="availFilter" onchange="renderListings()" class="glass-subtle rounded-full px-3 py-1.5 focus:outline-none">
+              <option value="">Availability: Any</option>
+              <option value="Immediate">Immediate Move-in</option>
+              <option value="This Month">Available Next Month</option>
+            </select>
+
+            <select id="facingFilter" onchange="renderListings()" class="glass-subtle rounded-full px-3 py-1.5 focus:outline-none">
+              <option value="">Facing / Floor: Any</option>
+              <option value="East">East Facing</option>
+              <option value="North">North Facing</option>
+              <option value="West">West Facing</option>
+              <option value="Ground">Ground Floor</option>
+              <option value="Lift">Lift Available</option>
+              <option value="Metro">Near Metro</option>
+            </select>
+
+            <select id="sourceFilter" onchange="renderListings()" class="glass-subtle rounded-full px-3 py-1.5 focus:outline-none">
+              <option value="">All Sources</option>
+              <option value="Telegram">Telegram</option>
+              <option value="Reddit">Reddit</option>
+              <option value="Eenadu">Eenadu</option>
+              <option value="Siasat Ads">Siasat Ads</option>
+              <option value="RealEstatee">RealEstatee</option>
+              <option value="OpenPlots">OpenPlots</option>
+              <option value="Direct">Direct</option>
+            </select>
+
+            <label class="pill-btn col-span-2 inline-flex items-center justify-center gap-1.5 px-3 py-1.5 glass-subtle cursor-pointer">
+              <input type="checkbox" id="savedOnly" onchange="renderListings()" />
+              <span>Show Saved / Bookmarked Only</span>
+            </label>
+          </div>
+        </div>
       </div>
 
       <!-- INTERACTIVE HYDERABAD MAP -->
       <div class="relative border-b" style="border-color: var(--glass-border)">
-        <div id="map" class="h-44 lg:h-68 w-full z-10"></div>
+        <div id="map" class="h-40 lg:h-56 w-full z-10"></div>
         <div class="absolute top-2.5 right-2.5 z-20 flex flex-col glass rounded-xl overflow-hidden">
           <button onclick="map.zoomIn()" class="w-7 h-7 font-bold hover:bg-white/10 border-b" style="border-color: var(--glass-border)">+</button>
           <button onclick="map.zoomOut()" class="w-7 h-7 font-bold hover:bg-white/10">−</button>
         </div>
       </div>
 
-      <!-- LOCALITY FILTER PILLS -->
+      <!-- QUICK LOCALITY PILLS -->
       <div class="p-3.5">
-        <div class="text-[10px] font-bold tracking-widest uppercase mb-2" style="color: var(--text-muted)">Tap a Hyderabad Locality</div>
+        <div class="text-[10px] font-bold tracking-widest uppercase mb-2" style="color: var(--text-muted)">Quick Locality Tap</div>
         <div id="quickAreaPills" class="flex flex-wrap gap-1.5"></div>
       </div>
     </aside>
@@ -249,24 +334,33 @@
     <!-- RIGHT COLUMN: CLASSIFIEDS FEED -->
     <section class="lg:col-span-7 glass rounded-2xl overflow-hidden">
 
-      <!-- FEED SUMMARY BAR -->
-      <div class="px-4 py-3 border-b flex items-center justify-between text-xs" style="border-color: var(--glass-border); background: var(--bar-bg)">
+      <!-- FEED SUMMARY & SORT BAR -->
+      <div class="px-4 py-3 border-b flex flex-wrap items-center justify-between gap-2 text-xs" style="border-color: var(--glass-border); background: var(--bar-bg)">
         <div class="font-bold tracking-wide">
           <span id="activeAreaLabel">All neighborhoods</span>
           <span class="mx-1.5" style="color: var(--text-subtle)">·</span>
           <span id="listingCount" style="color: var(--accent)">0 listings</span>
         </div>
+
         <div class="flex items-center gap-2">
-          <button id="unhideBtn" onclick="clearHidden()" class="hidden pill-btn px-2.5 py-1 glass-subtle text-[11px]" style="color: var(--text-muted)">Restore reported (<span id="hiddenCount">0</span>)</button>
-          <button id="clearAreaBtn" onclick="selectArea('')" class="hidden pill-btn px-3 py-1 glass-subtle text-xs font-semibold">Show all</button>
+          <select id="sortSelect" onchange="renderListings()" class="glass-subtle rounded-full px-2.5 py-1 text-[11px] font-semibold focus:outline-none">
+            <option value="newest">Sort: Newest</option>
+            <option value="priceAsc">Price: Low → High</option>
+            <option value="priceDesc">Price: High → Low</option>
+          </select>
+          <button id="unhideBtn" onclick="clearHidden()" class="hidden pill-btn px-2.5 py-1 glass-subtle text-[11px]" style="color: var(--text-muted)">Restore (<span id="hiddenCount">0</span>)</button>
+          <button id="clearAreaBtn" onclick="selectArea('')" class="hidden pill-btn px-2.5 py-1 glass-subtle text-[11px] font-semibold">Clear area</button>
         </div>
       </div>
+
+      <!-- ACTIVE FILTER SUMMARY CHIPS BAR -->
+      <div id="activeFiltersBar" class="hidden px-4 py-2 border-b flex flex-wrap items-center gap-1.5 text-[11px]" style="border-color: var(--glass-border); background: var(--glass-subtle)"></div>
 
       <!-- LISTINGS CONTAINER -->
       <main id="listingsContainer" class="divide-y" style="border-color: var(--glass-border)"></main>
 
       <!-- TRANSPARENT DISCLAIMER FOOTER -->
-      <footer class="px-4 py-3.5 border-t text-[11px] leading-relaxed flex flex-col sm:flex-row sm:items-center justify-between gap-2" style="border-color: var(--glass-border); background: var(--bar-bg); color: var(--text-muted)">
+      <footer class="px-4 py-3.5 border-t text-[11px] leading-relaxed" style="border-color: var(--glass-border); background: var(--bar-bg); color: var(--text-muted)">
         <p>
           <strong>Disclaimer:</strong> Aggregated listings are collected automatically from public Hyderabad channels and direct user submissions. Always inspect properties in person and verify ownership documents before paying any deposit or token advance.
         </p>
@@ -275,7 +369,7 @@
 
   </div>
 
-  <!-- POST AD MODAL (WITH ANTI-SPAM VALIDATION & HONEYPOT) -->
+  <!-- POST AD MODAL -->
   <div id="postModal" class="hidden fixed inset-0 bg-black/70 backdrop-blur-sm z-50 flex items-center justify-center p-4">
     <div class="glass rounded-2xl max-w-md w-full p-5">
       <div class="flex justify-between items-center border-b pb-2.5 mb-3" style="border-color: var(--glass-border)">
@@ -283,9 +377,7 @@
         <button onclick="closePostModal()" style="color: var(--text-muted)" class="font-bold">✕</button>
       </div>
       <form onsubmit="submitListing(event)" class="space-y-3 text-xs">
-        <!-- Hidden Honeypot Field for Bot Prevention -->
         <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;">
-          <label for="website_url_hp">Leave this blank</label>
           <input type="text" id="website_url_hp" name="website_url_hp" tabindex="-1" autocomplete="off" />
         </div>
 
@@ -297,20 +389,42 @@
           <input id="pArea" required minlength="3" maxlength="35" placeholder="Locality (e.g. Kondapur)" class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
         </div>
         <div class="grid grid-cols-3 gap-2.5">
-          <input id="pBhk" required maxlength="20" placeholder="2 BHK" class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
-          <input id="pSqft" maxlength="15" placeholder="1200 sq.ft." class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
+          <select id="pBhk" class="glass-subtle rounded-xl p-2.5 focus:outline-none">
+            <option value="1 BHK">1 BHK</option>
+            <option value="2 BHK" selected>2 BHK</option>
+            <option value="3 BHK">3 BHK</option>
+            <option value="4 BHK">4 BHK</option>
+            <option value="1 RK">1 RK</option>
+            <option value="Flatmate">Flatmate</option>
+            <option value="PG / Shared">PG / Shared</option>
+            <option value="Villa / Plot">Villa / Plot</option>
+            <option value="Commercial">Commercial</option>
+          </select>
+          <select id="pFurnish" class="glass-subtle rounded-xl p-2.5 focus:outline-none">
+            <option value="Semi-Furnished">Semi-Furnished</option>
+            <option value="Furnished">Furnished</option>
+            <option value="Unfurnished">Unfurnished</option>
+          </select>
           <input id="pPrice" required maxlength="15" placeholder="₹35K or ₹85L" class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
         </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <input id="pSqft" maxlength="15" placeholder="Area (e.g. 1250 sq.ft.)" class="glass-subtle rounded-xl p-2.5 focus:outline-none" />
+          <select id="pTenant" class="glass-subtle rounded-xl p-2.5 focus:outline-none">
+            <option value="Family / Bachelors">Family / Bachelors</option>
+            <option value="Family Only">Family Only</option>
+            <option value="Bachelors Allowed">Bachelors Allowed</option>
+            <option value="Female Only">Female Only</option>
+          </select>
+        </div>
         <div>
-          <input id="pDesc" required minlength="12" maxlength="140" oninput="document.getElementById('descCounter').textContent = this.value.length + '/140'" placeholder="Floor, lift, furnishing, metro proximity..." class="w-full glass-subtle rounded-xl p-2.5 focus:outline-none" />
+          <input id="pDesc" required minlength="12" maxlength="140" oninput="document.getElementById('descCounter').textContent = this.value.length + '/140'" placeholder="Floor, lift, car parking, gated community, metro proximity..." class="w-full glass-subtle rounded-xl p-2.5 focus:outline-none" />
           <div class="flex justify-between text-[10px] mt-1 px-1" style="color: var(--text-subtle)">
-            <span>Min 12 characters · No all-caps spam</span>
+            <span>Min 12 characters</span>
             <span id="descCounter">0/140</span>
           </div>
         </div>
         <div>
           <input id="pPhone" required placeholder="10-digit Indian Mobile (e.g. 98490 12345)" class="w-full glass-subtle rounded-xl p-2.5 focus:outline-none" />
-          <div class="text-[10px] mt-1 px-1" style="color: var(--text-subtle)">Must be a valid 10-digit Indian mobile number starting with 6–9.</div>
         </div>
         <button type="submit" class="pill-btn w-full py-2.5 font-bold border pill-active">Publish to Feed</button>
       </form>
@@ -324,19 +438,16 @@
         <h3 class="font-bold text-sm">Report or Flag Listing <span id="reportTargetId" style="color: var(--accent)"></span></h3>
         <button onclick="closeReportModal()" style="color: var(--text-muted)" class="font-bold">✕</button>
       </div>
-      <p class="text-xs mb-3" style="color: var(--text-muted)">Select a reason to immediately prune this listing from your feed and log it for review:</p>
+      <p class="text-xs mb-3" style="color: var(--text-muted)">Select a reason to immediately prune this listing from your feed:</p>
       <div class="space-y-2 text-xs">
-        <button onclick="confirmReport('Already Rented / Sold')" class="w-full text-left px-3.5 py-2.5 rounded-xl glass-subtle hover:border-sky-400 font-semibold flex items-center justify-between">
-          <span>Already Rented / Sold</span>
-          <span style="color: var(--text-subtle)">→</span>
+        <button onclick="confirmReport('Already Rented / Sold')" class="w-full text-left px-3.5 py-2.5 rounded-xl glass-subtle font-semibold flex items-center justify-between">
+          <span>Already Rented / Sold</span><span>→</span>
         </button>
-        <button onclick="confirmReport('Wrong / Unreachable Number')" class="w-full text-left px-3.5 py-2.5 rounded-xl glass-subtle hover:border-sky-400 font-semibold flex items-center justify-between">
-          <span>Wrong / Unreachable Number</span>
-          <span style="color: var(--text-subtle)">→</span>
+        <button onclick="confirmReport('Wrong / Unreachable Number')" class="w-full text-left px-3.5 py-2.5 rounded-xl glass-subtle font-semibold flex items-center justify-between">
+          <span>Wrong / Unreachable Number</span><span>→</span>
         </button>
-        <button onclick="confirmReport('Spam / Fake / Duplicate')" class="w-full text-left px-3.5 py-2.5 rounded-xl glass-subtle hover:border-sky-400 font-semibold flex items-center justify-between">
-          <span>Spam / Fake / Duplicate</span>
-          <span style="color: var(--text-subtle)">→</span>
+        <button onclick="confirmReport('Spam / Fake / Duplicate')" class="w-full text-left px-3.5 py-2.5 rounded-xl glass-subtle font-semibold flex items-center justify-between">
+          <span>Spam / Fake / Duplicate</span><span>→</span>
         </button>
       </div>
     </div>
@@ -346,9 +457,9 @@
     let currentMode = 'Rent';
     let selectedArea = '';
     let searchQuery = '';
-    let quickBhk = '';
-    let under35kOnly = false;
-    let phoneOnly = false;
+    let selectedBhks = [];
+    let selectedFurnishings = [];
+    let prefs = { noBrokerage: false, gated: false, parking: false, hasPhone: false };
     let activeReportItem = null;
     let postModalOpenedAt = 0;
 
@@ -357,10 +468,84 @@
     let isLightTheme = localStorage.getItem('hyd_theme') === 'light';
 
     let listings = [
-      { id: 1003, date: '28 Nov', neighborhood: 'Kondapur', mode: 'Rent', bhk: '2 BHK', sqft: '1250 sq.ft.', price: '₹32K', desc: '2nd floor, lift, semi-furnished, covered car park, near Botanical Garden', phones: ['98490 12345'], source: 'Direct', sourceUrl: '' },
-      { id: 1002, date: '28 Nov', neighborhood: 'Gachibowli', mode: 'Rent', bhk: '3 BHK', sqft: '1680 sq.ft.', price: '₹48K', desc: 'Gated community, clubhouse, 100% power backup, 5 mins to Financial District', phones: ['99891 54321'], source: 'Direct', sourceUrl: '' },
-      { id: 1001, date: '27 Nov', neighborhood: 'Kukatpally', mode: 'Sale', bhk: '2 BHK', sqft: '1140 sq.ft.', price: '₹78L', desc: 'East facing, HMDA approved, 1st floor, walkable to KPHB Metro station', phones: ['90001 22334'], source: 'Direct', sourceUrl: '' }
+      { id: 1003, date: '28 Nov', neighborhood: 'Kondapur', mode: 'Rent', bhk: '2 BHK', sqft: '1250 sq.ft.', price: '₹32K', desc: 'Semi-furnished, 2nd floor, lift, covered car park, family or bachelors, near Botanical Garden', phones: ['98490 12345'], source: 'Direct', sourceUrl: '' },
+      { id: 1002, date: '28 Nov', neighborhood: 'Gachibowli', mode: 'Rent', bhk: '3 BHK', sqft: '1680 sq.ft.', price: '₹48K', desc: 'Fully furnished, gated community, clubhouse, 100% power backup, immediate move-in, 5 mins to Financial District', phones: ['99891 54321'], source: 'Direct', sourceUrl: '' },
+      { id: 1001, date: '27 Nov', neighborhood: 'Kukatpally', mode: 'Sale', bhk: '2 BHK', sqft: '1140 sq.ft.', price: '₹78L', desc: 'Unfurnished, East facing, HMDA approved, 1st floor, car parking, walkable to KPHB Metro station', phones: ['90001 22334'], source: 'Direct', sourceUrl: '' }
     ];
+
+    function populatePriceDropdowns() {
+      const minSel = document.getElementById('minPriceSelect');
+      const maxSel = document.getElementById('maxPriceSelect');
+      if (currentMode === 'Rent') {
+        document.getElementById('priceLabel').textContent = 'Monthly Rent Budget';
+        minSel.innerHTML = `
+          <option value="0">Min Rent: Any</option>
+          <option value="8000">₹8,000 / mo</option>
+          <option value="12000">₹12,000 / mo</option>
+          <option value="15000">₹15,000 / mo</option>
+          <option value="20000">₹20,000 / mo</option>
+          <option value="25000">₹25,000 / mo</option>
+          <option value="30000">₹30,000 / mo</option>
+          <option value="40000">₹40,000 / mo</option>
+          <option value="50000">₹50,000 / mo</option>
+        `;
+        maxSel.innerHTML = `
+          <option value="0">Max Rent: Any</option>
+          <option value="15000">Up to ₹15K</option>
+          <option value="20000">Up to ₹20K</option>
+          <option value="25000">Up to ₹25K</option>
+          <option value="30000">Up to ₹30K</option>
+          <option value="35000">Up to ₹35K</option>
+          <option value="45000">Up to ₹45K</option>
+          <option value="60000">Up to ₹60K</option>
+          <option value="100000">Up to ₹1L</option>
+        `;
+      } else {
+        document.getElementById('priceLabel').textContent = 'Purchase Budget';
+        minSel.innerHTML = `
+          <option value="0">Min Budget: Any</option>
+          <option value="3000000">₹30 Lakhs</option>
+          <option value="5000000">₹50 Lakhs</option>
+          <option value="7500000">₹75 Lakhs</option>
+          <option value="10000000">₹1 Crore</option>
+          <option value="15000000">₹1.5 Crore</option>
+          <option value="20000000">₹2 Crore</option>
+        `;
+        maxSel.innerHTML = `
+          <option value="0">Max Budget: Any</option>
+          <option value="5000000">Up to ₹50L</option>
+          <option value="7500000">Up to ₹75L</option>
+          <option value="10000000">Up to ₹1 Cr</option>
+          <option value="15000000">Up to ₹1.5 Cr</option>
+          <option value="25000000">Up to ₹2.5 Cr</option>
+          <option value="50000000">Up to ₹5 Cr</option>
+        `;
+      }
+    }
+
+    // Parse any price string (₹32K, ₹78L, ₹1.4Cr, ₹25,000) into numeric INR
+    function parsePriceInr(priceStr) {
+      if (!priceStr) return null;
+      const clean = priceStr.replace(/,/g, '').trim();
+      const cr = clean.match(/([0-9]+(?:\.[0-9]+)?)\s*cr/i);
+      if (cr) return parseFloat(cr[1]) * 10000000;
+      const lakh = clean.match(/([0-9]+(?:\.[0-9]+)?)\s*l(?:akh)?/i);
+      if (lakh) return parseFloat(lakh[1]) * 100000;
+      const k = clean.match(/([0-9]+(?:\.[0-9]+)?)\s*k/i);
+      if (k) return parseFloat(k[1]) * 1000;
+      const num = clean.match(/([0-9]{4,9})/);
+      if (num) return parseFloat(num[1]);
+      return null;
+    }
+
+    // Infer Furnishing status from listing description text
+    function detectFurnishing(text) {
+      const lower = (text || '').toLowerCase();
+      if (/unfurnished|un-furnished|bare shell/.test(lower)) return 'Unfurnished';
+      if (/semi[\s\-]?furnished|semi|woodwork|wardrobes?|modular kitchen/.test(lower)) return 'Semi-Furnished';
+      if (/fully[\s\-]?furnished|furnished|ac|sofa|fridge|washing machine|bed/.test(lower)) return 'Furnished';
+      return 'Unspecified';
+    }
 
     function applyTheme() {
       document.body.classList.toggle('theme-light', isLightTheme);
@@ -413,7 +598,7 @@
       const btn = document.createElement('button');
       btn.textContent = a.name;
       btn.id = 'pill-' + a.name.replace(/\s+/g, '');
-      btn.className = 'pill-btn px-3 py-1 glass-subtle text-[11px] font-semibold';
+      btn.className = 'pill-btn px-2.5 py-1 glass-subtle text-[11px] font-semibold';
       btn.onclick = () => selectArea(selectedArea === a.name ? '' : a.name);
       pillsContainer.appendChild(btn);
     });
@@ -427,13 +612,14 @@
 
     function selectArea(area) {
       selectedArea = area;
+      document.getElementById('locationSelect').value = area;
       document.querySelectorAll('.area-label').forEach(el => el.classList.remove('active'));
       areas.forEach(a => {
         const pill = document.getElementById('pill-' + a.name.replace(/\s+/g, ''));
         if (pill) {
           pill.className = (area === a.name)
-            ? 'pill-btn px-3 py-1 text-[11px] font-semibold border pill-active'
-            : 'pill-btn px-3 py-1 glass-subtle text-[11px] font-semibold';
+            ? 'pill-btn px-2.5 py-1 text-[11px] font-semibold border pill-active'
+            : 'pill-btn px-2.5 py-1 glass-subtle text-[11px] font-semibold';
         }
       });
 
@@ -455,49 +641,81 @@
       document.body.classList.toggle('mode-rent', mode !== 'Sale');
       document.getElementById('btnRent').className = mode === 'Rent' ? 'pill-btn px-4 py-1.5 pill-active' : 'pill-btn px-4 py-1.5';
       document.getElementById('btnSale').className = mode === 'Sale' ? 'pill-btn px-4 py-1.5 pill-active' : 'pill-btn px-4 py-1.5';
-      document.getElementById('chip-Budget').style.display = mode === 'Rent' ? 'inline-block' : 'none';
+      populatePriceDropdowns();
       renderListings();
     }
 
-    function toggleQuickChip(bhkVal) {
-      quickBhk = (quickBhk === bhkVal) ? '' : bhkVal;
-      document.getElementById('bhkFilter').value = quickBhk;
-      updateChipStyles();
+    function toggleBhkChip(val) {
+      if (selectedBhks.includes(val)) selectedBhks = selectedBhks.filter(x => x !== val);
+      else selectedBhks.push(val);
+      updateAllChipStyles();
       renderListings();
     }
 
-    function syncBhkSelect(val) {
-      quickBhk = val;
-      updateChipStyles();
+    function toggleFurnishChip(val) {
+      if (selectedFurnishings.includes(val)) selectedFurnishings = selectedFurnishings.filter(x => x !== val);
+      else selectedFurnishings.push(val);
+      updateAllChipStyles();
       renderListings();
     }
 
-    function toggleBudgetCap() { under35kOnly = !under35kOnly; updateChipStyles(); renderListings(); }
-    function togglePhoneOnly() { phoneOnly = !phoneOnly; updateChipStyles(); renderListings(); }
+    function togglePrefChip(key) {
+      prefs[key] = !prefs[key];
+      updateAllChipStyles();
+      renderListings();
+    }
 
-    function updateChipStyles() {
-      ['2 BHK', '3 BHK', 'Flatmate'].forEach(label => {
-        const id = 'chip-' + label.replace(/\s+/g, '');
+    function updateAllChipStyles() {
+      const bhkMap = {
+        '1 BHK': 'bhk-1BHK', '2 BHK': 'bhk-2BHK', '3 BHK': 'bhk-3BHK', '4 BHK': 'bhk-4BHK',
+        '1 RK': 'bhk-1RK', 'Flatmate': 'bhk-Flatmate', 'PG / Shared': 'bhk-PGShared',
+        'Villa / Plot': 'bhk-VillaPlot', 'Commercial': 'bhk-Commercial'
+      };
+      Object.entries(bhkMap).forEach(([k, id]) => {
         const el = document.getElementById(id);
-        if (el) el.className = (quickBhk === label) ? 'pill-btn px-2.5 py-1 border pill-active' : 'pill-btn px-2.5 py-1 glass-subtle';
+        if (el) el.className = selectedBhks.includes(k) ? 'pill-btn px-2.5 py-1 border pill-active' : 'pill-btn px-2.5 py-1 glass-subtle';
       });
-      document.getElementById('chip-Budget').className = under35kOnly ? 'pill-btn px-2.5 py-1 border pill-active' : 'pill-btn px-2.5 py-1 glass-subtle';
-      document.getElementById('chip-Phone').className = phoneOnly ? 'pill-btn px-2.5 py-1 border pill-active' : 'pill-btn px-2.5 py-1 glass-subtle';
+
+      const furnMap = {
+        'Furnished': 'furn-Furnished',
+        'Semi-Furnished': 'furn-SemiFurnished',
+        'Unfurnished': 'furn-Unfurnished'
+      };
+      Object.entries(furnMap).forEach(([k, id]) => {
+        const el = document.getElementById(id);
+        if (el) el.className = selectedFurnishings.includes(k) ? 'pill-btn px-3 py-1 border pill-active' : 'pill-btn px-3 py-1 glass-subtle';
+      });
+
+      Object.keys(prefs).forEach(k => {
+        const el = document.getElementById('pref-' + k);
+        if (el) el.className = prefs[k] ? 'pill-btn px-2.5 py-1 border pill-active' : 'pill-btn px-2.5 py-1 glass-subtle';
+      });
     }
 
-    function toggleMoreFilters() { document.getElementById('moreFilters').classList.toggle('hidden'); }
+    function toggleMoreFilters() {
+      const box = document.getElementById('moreFilters');
+      const isHidden = box.classList.toggle('hidden');
+      document.getElementById('toggleAdvBtn').textContent = isHidden ? 'More filters ▾' : 'Less filters ▴';
+    }
+
     function toggleInfoBanner() { document.getElementById('infoBanner').classList.toggle('hidden'); }
 
     function resetFilters() {
       selectedArea = '';
-      quickBhk = '';
-      under35kOnly = false;
-      phoneOnly = false;
+      selectedBhks = [];
+      selectedFurnishings = [];
+      prefs = { noBrokerage: false, gated: false, parking: false, hasPhone: false };
       syncSearch('');
-      document.getElementById('bhkFilter').value = '';
+      document.getElementById('locationSelect').value = '';
+      document.getElementById('minPriceSelect').value = '0';
+      document.getElementById('maxPriceSelect').value = '0';
+      document.getElementById('tenantFilter').value = '';
+      document.getElementById('availFilter').value = '';
+      document.getElementById('facingFilter').value = '';
       document.getElementById('sourceFilter').value = '';
       document.getElementById('savedOnly').checked = false;
-      updateChipStyles();
+      document.getElementById('sortSelect').value = 'newest';
+      updateAllChipStyles();
       selectArea('');
     }
 
@@ -513,7 +731,6 @@
       renderListings();
     }
 
-    // Report / Outdated Workflow
     function openReportModal(item) {
       activeReportItem = item;
       document.getElementById('reportTargetId').textContent = '#' + item.id;
@@ -558,47 +775,145 @@
       else { navigator.clipboard.writeText(text); showToast('Listing copied to clipboard'); }
     }
 
-    function parseRentK(priceStr) {
-      const m = (priceStr || '').match(/₹\s*([0-9]+)\s*K/i);
-      return m ? parseInt(m[1], 10) : null;
+    function updatePriceReadout(minP, maxP) {
+      const fmt = v => v >= 10000000 ? `₹${(v/10000000).toFixed(1)}Cr` : (v >= 100000 ? `₹${(v/100000).toFixed(0)}L` : `₹${(v/1000).toFixed(0)}K`);
+      if (!minP && !maxP) document.getElementById('priceReadout').textContent = 'Any Price';
+      else if (minP && !maxP) document.getElementById('priceReadout').textContent = `${fmt(minP)}+`;
+      else if (!minP && maxP) document.getElementById('priceReadout').textContent = `Up to ${fmt(maxP)}`;
+      else document.getElementById('priceReadout').textContent = `${fmt(minP)} – ${fmt(maxP)}`;
+    }
+
+    function renderActiveChips(minP, maxP, tenant, avail, facing, source, savedOnly) {
+      const chips = [];
+      if (selectedArea) chips.push({ label: selectedArea, clear: () => selectArea('') });
+      selectedBhks.forEach(b => chips.push({ label: b, clear: () => toggleBhkChip(b) }));
+      selectedFurnishings.forEach(f => chips.push({ label: f, clear: () => toggleFurnishChip(f) }));
+      if (minP || maxP) chips.push({ label: document.getElementById('priceReadout').textContent, clear: () => { document.getElementById('minPriceSelect').value='0'; document.getElementById('maxPriceSelect').value='0'; renderListings(); } });
+      if (prefs.noBrokerage) chips.push({ label: 'No Brokerage', clear: () => togglePrefChip('noBrokerage') });
+      if (prefs.gated) chips.push({ label: 'Gated Community', clear: () => togglePrefChip('gated') });
+      if (prefs.parking) chips.push({ label: 'Car Parking', clear: () => togglePrefChip('parking') });
+      if (prefs.hasPhone) chips.push({ label: 'Has Phone', clear: () => togglePrefChip('hasPhone') });
+      if (tenant) chips.push({ label: 'Tenant: ' + tenant, clear: () => { document.getElementById('tenantFilter').value=''; renderListings(); } });
+      if (avail) chips.push({ label: avail, clear: () => { document.getElementById('availFilter').value=''; renderListings(); } });
+      if (facing) chips.push({ label: facing, clear: () => { document.getElementById('facingFilter').value=''; renderListings(); } });
+      if (source) chips.push({ label: 'Source: ' + source, clear: () => { document.getElementById('sourceFilter').value=''; renderListings(); } });
+      if (savedOnly) chips.push({ label: 'Saved Only', clear: () => { document.getElementById('savedOnly').checked=false; renderListings(); } });
+
+      const bar = document.getElementById('activeFiltersBar');
+      if (chips.length === 0) {
+        bar.classList.add('hidden');
+        bar.innerHTML = '';
+        return;
+      }
+      bar.classList.remove('hidden');
+      bar.innerHTML = chips.map((c, idx) =>
+        `<button onclick="window._activeChipHandlers[${idx}]()" class="pill-btn px-2.5 py-0.5 border pill-active font-semibold">${c.label} ✕</button>`
+      ).join('') + `<button onclick="resetFilters()" class="ml-auto text-[11px] font-semibold underline" style="color: var(--text-muted)">Clear all</button>`;
+      window._activeChipHandlers = chips.map(c => c.clear);
     }
 
     function renderListings() {
       const q = searchQuery.trim().toLowerCase();
-      const bhk = document.getElementById('bhkFilter').value;
+      const minP = parseInt(document.getElementById('minPriceSelect').value || '0', 10);
+      const maxP = parseInt(document.getElementById('maxPriceSelect').value || '0', 10);
+      const tenant = document.getElementById('tenantFilter').value;
+      const avail = document.getElementById('availFilter').value;
+      const facing = document.getElementById('facingFilter').value;
       const source = document.getElementById('sourceFilter').value;
       const savedOnly = document.getElementById('savedOnly').checked;
-      const hiddenSet = new Set(reportedRecords.map(r => r.id));
+      const sortBy = document.getElementById('sortSelect').value;
 
+      updatePriceReadout(minP, maxP);
+      renderActiveChips(minP, maxP, tenant, avail, facing, source, savedOnly);
+
+      const hiddenSet = new Set(reportedRecords.map(r => r.id));
       document.getElementById('hiddenCount').textContent = hiddenSet.size;
       document.getElementById('unhideBtn').classList.toggle('hidden', hiddenSet.size === 0);
 
-      const filtered = listings.filter(item => {
+      let filtered = listings.filter(item => {
         if (hiddenSet.has(item.id)) return false;
         if (item.mode !== currentMode) return false;
         if (selectedArea && item.neighborhood.toLowerCase() !== selectedArea.toLowerCase()) return false;
-        if (bhk && item.bhk !== bhk) return false;
+
+        // Multi-BHK match (supports 4+ BHK matching 4 BHK or 5 BHK)
+        if (selectedBhks.length > 0) {
+          const matchesBhk = selectedBhks.some(b => {
+            if (b === '4 BHK') return /^4(\.5)?\s*BHK$|^5\s*BHK$/i.test(item.bhk);
+            return item.bhk.toLowerCase() === b.toLowerCase();
+          });
+          if (!matchesBhk) return false;
+        }
+
+        const fullText = `${item.neighborhood} ${item.bhk} ${item.desc} ${item.price}`.toLowerCase();
+        const itemFurnish = item.furnishing || detectFurnishing(item.desc);
+
+        // Furnishing match
+        if (selectedFurnishings.length > 0 && !selectedFurnishings.includes(itemFurnish)) {
+          return false;
+        }
+
+        // Price range match
+        if (minP > 0 || maxP > 0) {
+          const val = parsePriceInr(item.price);
+          if (val === null) return false;
+          if (minP > 0 && val < minP) return false;
+          if (maxP > 0 && val > maxP) return false;
+        }
+
+        // Preferences & Amenities
+        if (prefs.noBrokerage && !/(owner|no brokerage|zero brokerage|direct)/i.test(fullText) && item.source !== 'Direct') return false;
+        if (prefs.gated && !/(gated|society|clubhouse|apartment|community|apts)/i.test(fullText)) return false;
+        if (prefs.parking && !/(parking|car park|covered park|2 wheeler)/i.test(fullText)) return false;
+        if (prefs.hasPhone && (!item.phones || item.phones.length === 0)) return false;
+
+        // Tenant preference
+        if (tenant) {
+          if (tenant === 'Family' && !/family|families/i.test(fullText)) return false;
+          if (tenant === 'Bachelors' && !/bachelor|flatmate|working professional|sharing/i.test(fullText)) return false;
+          if (tenant === 'Female' && !/female|girl|girls|ladies|women/i.test(fullText)) return false;
+          if (tenant === 'Male' && !/male|boy|boys|gents|men/i.test(fullText)) return false;
+        }
+
+        // Availability
+        if (avail) {
+          if (avail === 'Immediate' && !/(immediate|immediately|ready to move|ready|available now|from today)/i.test(fullText)) return false;
+          if (avail === 'This Month' && !/(1st|next month|dec|jan|from)/i.test(fullText)) return false;
+        }
+
+        // Facing / Floor / Metro
+        if (facing) {
+          if (facing === 'East' && !/east/i.test(fullText)) return false;
+          if (facing === 'North' && !/north/i.test(fullText)) return false;
+          if (facing === 'West' && !/west/i.test(fullText)) return false;
+          if (facing === 'Ground' && !/(ground floor|gf)/i.test(fullText)) return false;
+          if (facing === 'Lift' && !/lift|elevator/i.test(fullText)) return false;
+          if (facing === 'Metro' && !/metro/i.test(fullText)) return false;
+        }
+
         if (source && item.source !== source) return false;
         if (savedOnly && !savedIds.includes(item.id)) return false;
-        if (phoneOnly && (!item.phones || item.phones.length === 0)) return false;
-        if (under35kOnly && currentMode === 'Rent') {
-          const k = parseRentK(item.price);
-          if (k === null || k > 35) return false;
-        }
-        if (q && !`${item.neighborhood} ${item.bhk} ${item.desc} ${item.price}`.toLowerCase().includes(q)) return false;
+        if (q && !fullText.includes(q)) return false;
         return true;
       });
+
+      // Sorting
+      if (sortBy === 'priceAsc') {
+        filtered.sort((a, b) => (parsePriceInr(a.price) ?? Infinity) - (parsePriceInr(b.price) ?? Infinity));
+      } else if (sortBy === 'priceDesc') {
+        filtered.sort((a, b) => (parsePriceInr(b.price) ?? -1) - (parsePriceInr(a.price) ?? -1));
+      }
 
       document.getElementById('listingCount').textContent = `${filtered.length} listing${filtered.length === 1 ? '' : 's'}`;
       const container = document.getElementById('listingsContainer');
 
       if (filtered.length === 0) {
-        container.innerHTML = `<div class="p-10 text-center text-xs" style="color: var(--text-muted)">No matching listings found. Try clearing filters or switching Rent/Sale.</div>`;
+        container.innerHTML = `<div class="p-10 text-center text-xs" style="color: var(--text-muted)">No matching listings found. Try relaxing price, furnishing, or BHK filters.</div>`;
         return;
       }
 
       container.innerHTML = filtered.map(item => {
         const isSaved = savedIds.includes(item.id);
+        const furnishTag = item.furnishing || detectFurnishing(item.desc);
         const primaryPhone = (item.phones && item.phones[0]) ? item.phones[0].replace(/\s+/g, '') : '';
         const waUrl = primaryPhone
           ? `https://wa.me/91${primaryPhone}?text=${encodeURIComponent(`Hi, inquiring about #${item.id} (${item.bhk} in ${item.neighborhood} for ${item.price}) on Clazzifieds Hyderabad.`)}`
@@ -622,8 +937,9 @@
             </div>
             <p class="text-xs mt-1.5 leading-relaxed" style="color: var(--text-muted)">${item.desc}</p>
             <div class="flex items-center justify-between mt-2.5 gap-2">
-              <div class="flex items-center gap-2 flex-wrap">
-                <span class="text-xs">${phoneHtml}</span>
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <span class="text-xs mr-1">${phoneHtml}</span>
+                ${furnishTag !== 'Unspecified' ? `<span class="pill-btn text-[10px] px-2.5 py-0.5 glass-subtle font-medium" style="color: var(--accent)">${furnishTag}</span>` : ''}
                 ${item.source ? `<span class="pill-btn text-[10px] px-2.5 py-0.5 glass-subtle" style="color: var(--text-muted)">${item.source}</span>` : ''}
               </div>
               <div class="flex items-center gap-1.5 shrink-0">
@@ -644,25 +960,20 @@
     }
     function closePostModal() { document.getElementById('postModal').classList.add('hidden'); }
 
-    // Anti-Spam & Validation on + Post Ad
     function submitListing(e) {
       e.preventDefault();
-
-      // 1. Honeypot & instant-bot submission check (< 1.5s)
       if (document.getElementById('website_url_hp').value) return;
       if (Date.now() - postModalOpenedAt < 1500) {
         showToast('Please review your listing before submitting');
         return;
       }
 
-      // 2. Strict Indian 10-digit mobile validation (starts with 6-9, not repeating digits)
       const cleanedDigits = document.getElementById('pPhone').value.replace(/\D/g, '').replace(/^91(?=[6-9]\d{9}$)/, '');
       if (!/^(?!(\d)\1{9})[6-9]\d{9}$/.test(cleanedDigits)) {
         showToast('Enter a valid 10-digit Indian mobile number (6–9)');
         return;
       }
 
-      // 3. Sensible price & description validation
       const priceVal = document.getElementById('pPrice').value.trim();
       if (!/\d/.test(priceVal) || priceVal.length > 15) {
         showToast('Enter a valid price (e.g. ₹28K or ₹85L)');
@@ -670,11 +981,8 @@
       }
 
       const descVal = document.getElementById('pDesc').value.trim();
-      if (descVal.length < 12 || descVal.length > 140) {
-        showToast('Description must be between 12 and 140 characters');
-        return;
-      }
-
+      const furnishVal = document.getElementById('pFurnish').value;
+      const tenantVal = document.getElementById('pTenant').value;
       const formattedPhone = `${cleanedDigits.slice(0, 5)} ${cleanedDigits.slice(5)}`;
       const formattedPrice = priceVal.startsWith('₹') ? priceVal : `₹${priceVal}`;
       const newId = listings.reduce((m, x) => Math.max(m, x.id), 1000) + 1;
@@ -684,10 +992,11 @@
         date: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }),
         neighborhood: document.getElementById('pArea').value.trim(),
         mode: document.getElementById('pMode').value,
-        bhk: document.getElementById('pBhk').value.trim(),
+        bhk: document.getElementById('pBhk').value,
+        furnishing: furnishVal,
         sqft: document.getElementById('pSqft').value.trim(),
         price: formattedPrice,
-        desc: descVal,
+        desc: `${furnishVal}, ${tenantVal} — ${descVal}`,
         phones: [formattedPhone],
         source: 'Direct',
         sourceUrl: ''
@@ -732,6 +1041,7 @@
     }
 
     applyTheme();
+    populatePriceDropdowns();
     renderListings();
     loadCachedListings();
   </script>
